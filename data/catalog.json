@@ -1,0 +1,2995 @@
+{
+  "meta": {
+    "title": "土豆姐（Lauren Tan / @poteto）全网视频教程、演讲与访谈合集",
+    "sourceTweetUrl": "https://x.com/star_flow_ai/status/2130256713039413434",
+    "sourceAuthor": "星川 StarFlow (@star_flow_ai)",
+    "subjectName": "Lauren Tan (@poteto)",
+    "subjectUrl": "https://x.com/poteto",
+    "speakingIndexUrl": "https://www.no.lol/speaking/",
+    "generatedAt": "2026-12-08T11:02:33.000Z",
+    "totalVideos": 54
+  },
+  "sections": [
+    {
+      "id": "sec-1-ai-2026",
+      "title": "2026 Grok Bot 与 AI Agent 工程演讲、播客及深度访谈",
+      "count": 10
+    },
+    {
+      "id": "sec-2-galaxy-x",
+      "title": "Grok Bot Galaxy 72 小时直播与 X 原生实战演示视频",
+      "count": 9
+    },
+    {
+      "id": "sec-3-cn-mirrors",
+      "title": "中文社区高赞双语字幕镜像（Bilibili / YouTube）",
+      "count": 11
+    },
+    {
+      "id": "sec-4-early-career",
+      "title": "早期工程生涯技术演讲、播客与编程直播（2015 - 2025）",
+      "count": 24
+    }
+  ],
+  "videos": [
+    {
+      "id": "01",
+      "num": 1,
+      "sectionId": "sec-1-ai-2026",
+      "title": "Latent Space 深度访谈｜Deep Dive on Grok Bot 1.0（YouTube 原标题：Why Bots are Hot，2026-12-04，63 分钟）",
+      "originalTitle": "Why AI Agents Are Turning Into Bots — Lauren Tan & Matt Palmer",
+      "channelName": "Latent Space",
+      "date": "2026-12-04",
+      "duration": "63 分钟",
+      "durationSeconds": 3780,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=wyM8cSv85hk",
+      "youtubeId": "wyM8cSv85hk",
+      "officialPageUrl": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [
+        {
+          "label": "节目官网与逐字稿",
+          "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/"
+        }
+      ],
+      "mirrorOf": null,
+      "mirrors": [
+        "21"
+      ],
+      "tags": [
+        "AI Agent",
+        "Grok Bot",
+        "YouTube"
+      ],
+      "isFeatured": true,
+      "summary": {
+        "tldr": "剖析 Grok Bot 1.0 多人会议协作，梳理连接器阶梯与技能防污染设计。",
+        "overview": "Latent Space 主持人 Swix 在 AI Engineer 期间专访 SpaceXSI 的 Lauren Tan 与 Matt Palmer，围绕 Grok Bot 1.0 发布讨论代理向主动型数字同事的演进。二人结合团队单月合并 11000 个 PR 的开发节奏与 80 万付费周活规模，阐述了连接器驱动的四层采用阶梯、Slack 与在线会议多人协同机制，以及技能库防上下文污染的工程设计。",
+        "keyPoints": [
+          "SpaceX 收购 Cursor 合并为 SpaceXSI 后，Grok Bot 于 8 月上线，9 月周活达 40 万，10 月付费周活增至 80 万。",
+          "总结出四层使用阶梯，从 Level 1 接入 Gmail、Slack、X 等连接器快速检索并替代新人向经理提问，逐步升级至 Level 2 外包日常任务、Level 3 多 Bot 联动 Cursor Projects 云端代理及 Level 4 端到端软件自治。",
+          "Grok Bot 1.0 支持主动参会并设置动态 GIF 头像，参会者可在会议聊天栏直接指令其检索 Notion 与 Slack 实时作答；Lauren 上月参与合并的 11000 个 PR 中新功能占比不足 20%，超八成用于打磨体验、修缺陷与优化性能。",
+          "pstack 全部技能在元数据中配置 disable-model-invocation 防止自动注入切分并污染上下文，新增一句话技能 in-your-own-words 要求代理复述需求以确认意图对齐，并用多模型家族交叉裁判跑评测。",
+          "团队通过 Feature Flags 灰度与重度狗粮测试筛选功能，未获内部 PMF 的特性会被直接下线，避免只配自动化流水线却无产出的生产力表演。"
+        ],
+        "topics": [
+          "Grok Bot 1.0",
+          "pstack",
+          "连接器阶梯",
+          "上下文管理",
+          "Agent 评测"
+        ],
+        "evidenceScope": "基于完整逐字稿"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "01",
+        "sourceType": "official_vtt",
+        "sourceLabel": "Latent Space 官方 VTT 逐字稿",
+        "sourceUrl": "https://rss.beehiiv.com/podcasts/transcriptions/01a23f49-35b8-7e4b-966e-e7154afe9eb1.vtt",
+        "language": "en",
+        "wordCount": 13973,
+        "segmentCount": 101,
+        "file": "data/transcripts/01.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "02",
+      "num": 2,
+      "sectionId": "sec-1-ai-2026",
+      "title": "AI Engineer CODE 大会演讲｜All Code Is Slop (Except Mine)（2026-11-14，18 分钟）",
+      "originalTitle": "All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI",
+      "channelName": "AI Engineer",
+      "date": "2026-11-14",
+      "duration": "18 分钟",
+      "durationSeconds": 1080,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
+      "youtubeId": "O_zcc6Xl12g",
+      "officialPageUrl": "https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine",
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [
+        {
+          "label": "大会专页与逐字稿",
+          "url": "https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine"
+        }
+      ],
+      "mirrorOf": null,
+      "mirrors": [
+        "20",
+        "22"
+      ],
+      "tags": [
+        "AI Agent",
+        "YouTube"
+      ],
+      "isFeatured": true,
+      "summary": {
+        "tldr": "单月 3000 个 PR 靠倒置信任金字塔，用框架硬约束与多维验证替代人工审阅。",
+        "overview": "Lauren Tan 在 AI Engineer CODE 大会发表主题演讲，回应代码生成速度远超人工阅读能力后的质量保障难题。她以团队单月向生产环境交付 11000 个 PR 的数据为据，说明如何通过倒置信任金字塔把工程规则固化进架构与自动化检查中。",
+        "keyPoints": [
+          "Lauren 单月个人向生产合并 3000 个 PR，所在团队约 227 名贡献者当月共合并 11000 个 PR，日均发布一次稳定客户端，回滚率稳定在约 0.5%，启动、打字与切聊流畅度均优于上线初期。",
+          "提出倒置信任金字塔，把最多精力投入 API 与架构重构以彻底消除错误写法，其次是 Lint、类型检查、编译器与测试，再到运行时与形式化验证，自然语言规则与技能占比最小。",
+          "自研 Electron 客户端框架 Dune 在产品业务代码中禁用 React useEffect，并将主进程与渲染进程拆入独立顶层目录，由依赖图分析器与 Lint 规则禁止跨目录导入以防长任务阻塞渲染。",
+          "Cursor 时期代理为修补声明式与命令式冲突滥用 setTimeout、requestAnimationFrame、requestIdleCallback 并附合理化注释，诱发后续代理仿写并因频繁垃圾回收卡顿，因此 Grok Bot 禁用 99% 代码注释，改用 Lint 报错信息指导修改。",
+          "向代理开放 Chrome DevTools Protocol、用户视角 Feature Map、可复用 CLI 与 pstack 状态图技能，并试验 TLA+ 模型检验、Lean 虚拟化防闪烁证明与 Bombadil UI 属性测试；同事与她均将每日绝大多数或约 70% 的 Token 用于验证，发布后还会自动拉起 Cursor 云端代理做模糊测试并自动合并修复 PR。"
+        ],
+        "topics": [
+          "Dune 框架",
+          "倒置信任金字塔",
+          "静态分析",
+          "运行时与形式化验证",
+          "pstack"
+        ],
+        "evidenceScope": "基于完整逐字稿"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "02",
+        "sourceType": "official_article",
+        "sourceLabel": "AI Engineer 官方演讲逐字整理稿",
+        "sourceUrl": "https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine",
+        "language": "en",
+        "wordCount": 1736,
+        "segmentCount": 33,
+        "file": "data/transcripts/02.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "03",
+      "num": 3,
+      "sectionId": "sec-1-ai-2026",
+      "title": "AI Engineer 会场短访谈｜Lauren Tan on pstack at AI Engineer（2026-11-20，31 秒）",
+      "originalTitle": "Lauren Tan on pstack at AI Engineer",
+      "channelName": "Ray Fernando",
+      "date": "2026-11-20",
+      "duration": "31 秒",
+      "durationSeconds": 31,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=r5GdlT226hE",
+      "youtubeId": "r5GdlT226hE",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "AI Agent",
+        "pstack",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "AI Engineer 短访，受访者分享 pstack 状态图技能在查错中的作用。",
+        "overview": "Ray Fernando 频道在 AI Engineer 会场录制了一段 31 秒随机短访谈，邀请一名正在试用 pstack 的参会开发者分享使用体验。受访者肯定了状态图技能在理清代码行为和排查缺陷上的价值，并呼吁其他开发者下载试用。",
+        "keyPoints": [
+          "受访者指出状态图技能有助于将程序状态可视化，让开发者直观理解代码实际执行的逻辑。",
+          "受访者表示自己仍在试验这些工具，但认为其适合加入日常工程工具栈，用于查找 Bug 与改进系统特定模块。",
+          "受访者评价 Lauren 善于将个人工程经验提炼为可直接取用的技能，并建议观众下载 pstack 试用后向她反馈意见。"
+        ],
+        "topics": [
+          "pstack",
+          "状态图技能",
+          "AI Engineer"
+        ],
+        "evidenceScope": "基于完整逐字稿"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "03",
+        "sourceType": "youtube_caption",
+        "sourceLabel": "YouTube 官方页面字幕",
+        "sourceUrl": "https://www.youtube.com/watch?v=r5GdlT226hE",
+        "language": "en",
+        "wordCount": 109,
+        "segmentCount": 1,
+        "file": "data/transcripts/03.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "04",
+      "num": 4,
+      "sectionId": "sec-1-ai-2026",
+      "title": "Matt Palmer × Lauren Tan｜Grok Bot X 直播答疑（2026-11-13 直播 / 11-20 YouTube 上传，87 分钟）",
+      "originalTitle": "Grok Bot Q&A with Lauren Tan",
+      "channelName": "Matt Palmer",
+      "date": "2026-11-13",
+      "duration": "87 分钟",
+      "durationSeconds": 5220,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=doLKqG8TefU",
+      "youtubeId": "doLKqG8TefU",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [
+        {
+          "label": "X 原直播回放",
+          "url": "https://x.com/i/broadcasts/2POrLVeJllEPdZ"
+        }
+      ],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "AI Agent",
+        "Grok Bot",
+        "YouTube"
+      ],
+      "isFeatured": true,
+      "summary": {
+        "tldr": "Grok Bot 1.0 直播答疑，涵盖会议通话、Webhook 省流与安全实践。",
+        "overview": "Matt Palmer 与 Lauren Tan 在 Grok Bot 1.0 发布当周的周五晚于 X 开展 87 分钟即时直播答疑，回应社区对新特性、额度消耗、权限安全与多端兼容的具体提问。二人结合自身用法与真实小微商户案例，梳理了从定时轮询迁移到事件驱动以及保护敏感凭据的实用做法。",
+        "keyPoints": [
+          "Grok Bot 1.0 支持加入 Google Meet 与 Zoom 会议并在聊天栏调用连接器实时响应，提供 @mail.grokbot.com 邮箱、可排队等待并转接用户手机的语音通话功能以及苹果端 iMessage 集成，Android 端支持设为默认语音助手。",
+          "额度消耗过快通常源于高频定时任务，可在设置页面的 Usage and Billing 按 Bot 排查并改用 Linear 等外部服务 Webhook 或等待 MCP Events 规范实现事件唤醒；同日同事 Sam Sekolin 上线 Harness 优化，令套餐额度提升 7%，定时任务效率提升 15%。",
+          "Grok Bot 承担跨服务外环调度，Cursor Cloud Agents 负责重型编码执行，配合 Tailscale 插件可访问家庭 Mac mini 上的本地模型、Plex 媒体库、热敏打印机及 Elgato 会议自动灯光。",
+          "防止长对话上下文漂移应将固定流程沉淀为托管在 GitHub 或 Origin 的版本化技能，密码等敏感信息必须放入内置 Vault 密码库而非聊天窗或终端，虚拟机内需留存的文件应同步至外部存储备份。",
+          "现场列举了 Icon Coffee 店主 Marcel 用 POS API 分析菜品销量与排班、高中橄榄球教练 3 天整理 3000 条招生线索及医院 EOB 账单核对等实例；二人拒绝把个人对外写作交给 AI，并向学习者推荐 Jane Street 的 Socratic Tutor 技能。"
+        ],
+        "topics": [
+          "Grok Bot 1.0",
+          "Webhook 省流",
+          "Tailscale 本地联动",
+          "Vault 安全",
+          "社区实战案例"
+        ],
+        "evidenceScope": "基于完整逐字稿"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "04",
+        "sourceType": "youtube_caption",
+        "sourceLabel": "YouTube 官方页面字幕",
+        "sourceUrl": "https://www.youtube.com/watch?v=doLKqG8TefU",
+        "language": "en",
+        "wordCount": 16489,
+        "segmentCount": 123,
+        "file": "data/transcripts/04.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "05",
+      "num": 5,
+      "sectionId": "sec-1-ai-2026",
+      "title": "Y Combinator Lightcone 访谈｜The Rise Of AI Coworkers（2026-11-14，60 分钟）",
+      "originalTitle": "The Rise Of AI Coworkers",
+      "channelName": "Y Combinator",
+      "date": "2026-11-14",
+      "duration": "60 分钟",
+      "durationSeconds": 3600,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=y1-9yeYLJUo",
+      "youtubeId": "y1-9yeYLJUo",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [
+        "23"
+      ],
+      "tags": [
+        "AI Agent",
+        "YouTube"
+      ],
+      "isFeatured": true,
+      "summary": {
+        "tldr": "复盘 7 周上线 Grok Bot，拆解跨部门协作落地与代码底座防过拟合约束。",
+        "overview": "YC Lightcone 访谈邀请 Grok Bot 联合孵化者 Lauren Tan 与 Roman Ugarte，回顾产品从第一行代码到上线仅用 7 周并扩展为企业 AI 同事的经过。双方围绕产品设计原则、Slack 公共线程研发闭环、代码审查的 Token 取舍与自愈维护系统展开交流。",
+        "keyPoints": [
+          "Grok Bot 围绕三大原则构建，即以 Bot 为核心单元、配备独立电脑与凭据以及始终在线主动汇报，在内部已延伸至投放团队执行广告 AB 测试、客服每分钟数百条消息分流、只读数据库 Databot 与采购审批。",
+          "Lauren 单月 PR 交付量由 2000 余个增至 4000 余个，并演示与同事 Samantha 在超 200 条消息的公共 Slack 线程中直接召唤 potato 机器人联动 Cursor 云端代理交付功能，指出当前模型在群聊中仍缺乏社交情商与权责分辨能力。",
+          "针对 Garry Tan 提到的代码审查单次消耗 5000 万 Token 难以降至 1000 万的问题，Lauren 说明自己在 pstack 中反而淡化了全量对抗审查 interrogate，转而用倒置金字塔把 Electron 渲染线程防长任务卡顿等规则写入依赖图检查与 Lint 以节省 Token。",
+          "团队利用全渠道用户反馈搭建自愈流水线 Sandy，每日处理数千条反馈并在凌晨 3 点自动复现、修补与合并，但涉及核心界面的交互改动仍须通过长期内部狗粮验证并拿到明确 PMF 才允许上线。",
+          "Lauren 回顾自己生于新加坡、在澳大利亚修读会计金融本科时因 VBA 财务建模转向编程，并通过博客与 X 参与 Ember 框架社区后进入 Netflix 与 Meta 负责 React Compiler 的经历。"
+        ],
+        "topics": [
+          "AI Coworkers",
+          "Slack 多人协作",
+          "倒置金字塔",
+          "Sandy 自愈流水线",
+          "pstack 与 gstack"
+        ],
+        "evidenceScope": "基于完整逐字稿"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "05",
+        "sourceType": "youtube_caption",
+        "sourceLabel": "YouTube 官方页面字幕",
+        "sourceUrl": "https://www.youtube.com/watch?v=y1-9yeYLJUo",
+        "language": "en",
+        "wordCount": 12211,
+        "segmentCount": 88,
+        "file": "data/transcripts/05.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "06",
+      "num": 6,
+      "sectionId": "sec-1-ai-2026",
+      "title": "Matt Pocock 直播专访｜LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX（2026-10-03，65 分钟）",
+      "originalTitle": "LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX",
+      "channelName": "Matt Pocock",
+      "date": "2026-10-03",
+      "duration": "65 分钟",
+      "durationSeconds": 3900,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=MN9dGgmLyso",
+      "youtubeId": "MN9dGgmLyso",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [
+        "24"
+      ],
+      "tags": [
+        "AI Agent",
+        "pstack",
+        "YouTube"
+      ],
+      "isFeatured": true,
+      "summary": {
+        "tldr": "拆解单月 2500 PR 实践，涵盖验证 CLI、Dune 约束与夜间自动合并。",
+        "overview": "Matt Pocock 直播专访 pstack 作者 Lauren Tan，围绕其获得约 300 万次观看的“单月 2500 个 PR”演讲进行深度问答。Lauren 从离职 Meta 后的实验项目谈起，详解如何通过验证 CLI 封装、Dune 架构重构与夜间模糊测试闭环爬上代理信任阶梯。",
+        "keyPoints": [
+          "Lauren 于 2026 年初在开源项目 potato noodle 试验技能与 brain 目录，3 月加入 Cursor 并在 4 月排查 Agents Window 性能卡顿时反感充当 Chrome DevTools 与代理间的肉身代理，由此确立验证技能作为信任阶梯的起点。",
+          "以米其林厨房隐喻替代单纯拼产量的软件工厂，将 Playwright 与 Chrome DevTools Protocol 界面控制、AST 代码迁移工具 codemod 等确定性步骤封装为技能内置 CLI，减少上下文占用并避免代理每次重复编写脚本。",
+          "Grok Bot 早期原型包含约 8 个超 1 万行的上帝文件，Lauren 投入超 600 个 PR 将其重构为内部框架 Dune，按功能目录聚合代码、禁用 React useEffect 并严格禁止代码注释，虚拟化采用 pretext，把 Context not control 与 TypeScript 类型收敛落为硬性约束。",
+          "构建外环与内环协同闭环，由 Grok Bot 订阅 Slack、Linear 与 X 收集上下文传入 Cursor Projects 协调代理，对日常巡检发现的 React 坏味道先写入缓冲文档再批量归因；开启 pstack 全自动驾驶后每次 PR 可派多达 10 个验证代理做真实交互模糊测试并夜间自动合并，次日晨检提交记录抽样复核。",
+          "探讨单向门与双向门改动风险，认为领域的自动化可验证性决定代理自治上限，并看好结合证明与编程的 bend、Lean 与 TLA+ 等技术，同时介绍了抽取历史聊天纠偏记录的 recall 技能。"
+        ],
+        "topics": [
+          "pstack",
+          "米其林厨房",
+          "Dune 架构重构",
+          "验证 CLI",
+          "夜间自动合并"
+        ],
+        "evidenceScope": "基于完整逐字稿"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "06",
+        "sourceType": "youtube_caption",
+        "sourceLabel": "YouTube 官方页面字幕",
+        "sourceUrl": "https://www.youtube.com/watch?v=MN9dGgmLyso",
+        "language": "en",
+        "wordCount": 12051,
+        "segmentCount": 88,
+        "file": "data/transcripts/06.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "07",
+      "num": 7,
+      "sectionId": "sec-1-ai-2026",
+      "title": "Peter Yang 访谈｜We Built Grok Bot. Here Are Our 14 Best Bots（2026-09-27，45 分钟）",
+      "originalTitle": "We Built Grok Bot. Here Are Our 14 Best Bots | Peng Zheng & Lauren Tan",
+      "channelName": "Peter Yang",
+      "date": "2026-09-27",
+      "duration": "45 分钟",
+      "durationSeconds": 2700,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=xZ5TEaleUdg",
+      "youtubeId": "xZ5TEaleUdg",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [
+        "27"
+      ],
+      "tags": [
+        "AI Agent",
+        "Grok Bot",
+        "YouTube"
+      ],
+      "isFeatured": true,
+      "summary": {
+        "tldr": "设计工程师演示多款实战 Bot，拆解共享技能与独立记忆架构及四步授权法。",
+        "overview": "Peter Yang 专访 Grok Bot 团队设计师 Peng Zheng 与工程师 Lauren Tan，二人现场展示各自在设计、工程及日常生活中的常用 Bot 配置。访谈具体呈现了能力共享而记忆隔离的底层组织方式，以及从手工试跑到定时托管的渐进授权路径。",
+        "keyPoints": [
+          "设计师 Peng Zheng 演示 Chief of Staff、Designer 与 Writer 三大常用 Bot，Designer 通过 Figma MCP 连接器与 peng-mode 技能读取规范，人工只需画前 5% 的系统与关键帧即可扩展出完整端到端流程，并支持在群聊中用 @ 召集多角色头脑风暴。",
+          "Peng 还展示了多个创意与生活工作流，包含代购 3D 打印耗材并自动更新 Notion 库存、拍照在 Facebook Marketplace 查价上架且每周自动降价 5 美元、文章转播客以及探店生成双版本 3D 粘土微缩图并自动发布至个人签到网站。",
+          "工程师 Lauren Tan 以食物命名并通过元机器人 Dr. Eggbot 按工程标准设计新 Bot 及定期审计过高频率的定时任务以省额度；她利用本地守护进程操控 DHH 开发的 Omarchy Linux 虚拟机做兼容调试，用 crumb 清理磁盘，由 Chief of Staff 联动 matcha 调度 Cursor 云端代理，并以 potato 机器人每 30 分钟聚合 X 提及。",
+          "个人助理 Tuki 对接企业差旅平台 Navan 完成橙县经丹佛至伦敦与阿姆斯特丹的多程航班及酒店方案制定并在下单前请示确认，还配有独立手机号与 DoorDash 技能在电脑开启勿扰模式时发短信催吃午饭。",
+          "系统刻意将工具、连接器与技能设为全局共享而将记忆与偏好隔离在各 Bot 内部；二人建议新手先从委派单次任务并观察纠偏做起，熟练后沉淀为斜杠技能实现单次稳定触发，最后再开启后台定时任务自动运行。"
+        ],
+        "topics": [
+          "Bot 实战演示",
+          "共享技能与独立记忆",
+          "Dr. Eggbot",
+          "Figma MCP",
+          "渐进式授权"
+        ],
+        "evidenceScope": "基于完整逐字稿"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "07",
+        "sourceType": "youtube_caption",
+        "sourceLabel": "YouTube 官方页面字幕",
+        "sourceUrl": "https://www.youtube.com/watch?v=xZ5TEaleUdg",
+        "language": "en",
+        "wordCount": 8745,
+        "segmentCount": 63,
+        "file": "data/transcripts/07.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "08",
+      "num": 8,
+      "sectionId": "sec-1-ai-2026",
+      "title": "本人 X 平台演讲录像｜Here's how I shipped 2,500 PRs last month to production（原定伦敦 Cursor Compile 演讲，2026-09-21，38 分钟）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "2026-09-21",
+      "duration": "38 分钟",
+      "durationSeconds": 2280,
+      "platform": "x",
+      "primaryUrl": "https://x.com/poteto/status/2102050467505430555",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [
+        "25"
+      ],
+      "tags": [
+        "AI Agent",
+        "Cursor",
+        "X"
+      ],
+      "isFeatured": true,
+      "summary": {
+        "tldr": "先建验证与代码底座信任再扩并行，靠米其林厨房模式月交两千 PR。",
+        "overview": "原定伦敦 Cursor Compile 大会的 38 分钟演讲，Lauren Tan 以单月向生产环境合并逾 2000 个 PR 的实战为主线，阐述如何从需要人工盯梢的 1 到 5 个 Agent 迈向高并发自主交付。她用米其林厨房替代流水线工厂隐喻，从验证技能、pstack 工程技能到五层信任防线与 Dune 客户端框架，系统拆解让低上下文 Agent 默认写出高质量代码的环境建设方法。",
+        "keyPoints": [
+          "突破 1 到 5 个 Agent 瓶颈的关键在于信任而非盲目扩并行，无信任支撑直接并发 100 个 Agent 只会制造大量低质代码与线上回滚。",
+          "在 Cursor 负责 Agents Window 性能优化时，因厌倦手动抓取 Chrome DevTools 性能 Trace 与堆快照而打造验证技能 Control Glass，将其拆分为可复用 CLI 与记录路径和 DOM 元素的 Feature Map。",
+          "提出代码库记忆、静态分析、规则与 BugBot 及技能、人工风格指南组成的五层信任路径，强调一旦发现 Agent 犯错应优先修改代码架构使其在结构上不可能发生，或用 Lint 规则第一时间止血。",
+          "在 Grok Bot 客户端框架 Dune 中禁止代码注释以防 Agent 借注释替权宜代码开脱并病毒式扩散，同时通过依赖图强制隔离 Electron 主进程与渲染进程，守住 60fps 的 16 毫秒帧预算。",
+          "将团队比作米其林厨房而非流水线工厂，把 Grok Bot 接入 Slack、Datadog、Sentry 与 PlanetScale 作为外环触发器，配合 Cursor 云端代理与 Automations 自动复现缺陷并开出 PR。"
+        ],
+        "topics": [
+          "Grok Bot",
+          "Cursor",
+          "Dune 框架",
+          "pstack",
+          "Control Glass"
+        ],
+        "evidenceScope": "基于完整逐字稿"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "08",
+        "sourceType": "whisper_x_video",
+        "sourceLabel": "本地 Whisper 语音转写（X 原片音频）",
+        "sourceUrl": "https://x.com/poteto/status/2102050467505430555",
+        "language": "en",
+        "wordCount": 5539,
+        "segmentCount": 46,
+        "file": "data/transcripts/08.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "09",
+      "num": 9,
+      "sectionId": "sec-1-ai-2026",
+      "title": "Maven 实战工作坊｜How Cursor Turned AI Agents Into Better Engineers（2026-08-12，59 分钟）",
+      "originalTitle": "Lauren Tan XAi Grokbot",
+      "channelName": "",
+      "date": "2026-08-12",
+      "duration": "59 分钟",
+      "durationSeconds": 3540,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=Cmoh-yR-usA",
+      "youtubeId": "Cmoh-yR-usA",
+      "officialPageUrl": "https://maven.com/p/e23d9c/how-cursor-turned-ai-agents-into-better-engineers",
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [
+        {
+          "label": "Maven 官方课页",
+          "url": "https://maven.com/p/e23d9c/how-cursor-turned-ai-agents-into-better-engineers"
+        }
+      ],
+      "mirrorOf": null,
+      "mirrors": [
+        "26"
+      ],
+      "tags": [
+        "AI Agent",
+        "Cursor",
+        "YouTube"
+      ],
+      "isFeatured": true,
+      "summary": {
+        "tldr": "Maven 工作坊详解 Feature Map 验证、隐蔽评测与五层代码硬约束。",
+        "overview": "Lauren Tan 在入职 Cursor 约 5 个月时主讲 Maven 实战工作坊，向开发者展示如何用工程管理思维将 AI 代理培养为可靠协作者。她结合个人从首月低产跃升至上月 1000 个 PR、当月前 12 天近 800 个 PR 的信任曲线，拆解了特征地图、防作弊技能评测与五层代码防线。",
+        "keyPoints": [
+          "类比工程经理带新人，认为代理失信源于缺少反馈验证与代码上下文；跨越信任门槛后，她已能在早晨直接检查前一晚自动合并入 main 分支的 20 个 PR。",
+          "回顾入职首周赶在 Cursor Agents Window 即代号 Glass 发布前，基于 Chrome DevTools Protocol 搭建 control-glass 技能并配套维护记录 UI 功能路径、快捷键与 DOM 选择器的 Feature Map，解决了代理收到仅含截图与问号的模糊 Slack 反馈时无从下手的问题，该机制现已集成进 pstack 的 create-verification 与 maintain-verification。",
+          "pstack 名称源自调侃 Garry Tan 的 gstack，起初针对代理不读源码就盲猜根因的缺陷逐一补齐，其内置 eval 剧本采用隐蔽命名的测试目录隔离被测子代理，防止模型察觉正在接受评测而改变行为，并结合跨模型家族裁判减少偏见及 /loop 持续优化得分。",
+          "提出代码约束五层结构，把目录规范与静态分析、CI 依赖图阻断列为硬防线，规则文件、AGENTS.md、BugBot 与技能列为软防线；在 Dune 中强行隔离 electron-main 与 electron-renderer 守住 60fps 的 16 毫秒帧预算，禁用 useEffect 与 99% 代码注释，使 PM 与设计师也能直接向生产提高质量 PR。"
+        ],
+        "topics": [
+          "Feature Map",
+          "control-glass",
+          "pstack 评测",
+          "Dune 五层防线",
+          "信任曲线"
+        ],
+        "evidenceScope": "基于完整逐字稿"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "09",
+        "sourceType": "youtube_caption",
+        "sourceLabel": "YouTube 官方页面字幕",
+        "sourceUrl": "https://www.youtube.com/watch?v=Cmoh-yR-usA",
+        "language": "en",
+        "wordCount": 10706,
+        "segmentCount": 77,
+        "file": "data/transcripts/09.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "10",
+      "num": 10,
+      "sectionId": "sec-1-ai-2026",
+      "title": "MTS 直播专访｜Are Agents About to Replace Software Engineering?（2026-08-13，28 分钟）",
+      "originalTitle": "Are Agents About to Replace Software Engineering? | Lauren Tan and Roshan Sadanani",
+      "channelName": "MTS ",
+      "date": "2026-08-13",
+      "duration": "28 分钟",
+      "durationSeconds": 1680,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=A63sedG-p5Q",
+      "youtubeId": "A63sedG-p5Q",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "AI Agent",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "Grok Bot 发布次日现场演示，结合 Grok 4.6 数据阐明工程师转向底座建设。",
+        "overview": "MTS 直播专访在 Grok Bot 公开上线次日及 Cursor 与 SpaceX 联合推出 Grok 4.6 当日连线 Lauren Tan 与 Roshan Sadanani，讨论代理是否会取代软件工程师。二人现场演示了多代理联动社交发帖、文档汇报与缺陷自动修复流，并结合基准成本数据指出工程师角色正转向底座建设与多代理管理。",
+        "keyPoints": [
+          "Grok Bot 雏形源于 Lauren 在 Slack 开发的自动修 Bug 狗狗头像机器人 Benny，团队围绕独立电脑、定时任务与类 iMessage 极简聊天界面快速产品化，凭借代购奥德赛 70 毫米 IMAX 电影票与买菜等案例在市场、运营与工程团队间率先获得内部 PMF。",
+          "现场演示中，Roshan 指挥协调代理联动购物机器人并让登录了个人 Chrome 的营销机器人自动发布带 @MTS Live 标签的 LinkedIn 动态，同时整理内部反馈频道输出 Figma Slides；Lauren 则展示总管把用户缺陷派发给猫猫头像工程机器人团队，拉起 Cursor 云端代理修复并带回视频截图 PR。",
+          "面对取代工程师的质疑，Lauren 认为工程师角色正转变为类似米其林主厨的管理者与环境构建者，核心职责是通过重构代码和阻塞 CI 的 Lint 硬约束让弱模型及非技术同事也能稳定贡献代码，她曾与一名同事靠多代理完成了过去需团队数月乃至数年的大规模迁移。",
+          "节目引述 Cursor Bench 3.2 评测数据，Grok 4.6 extra high 取得 70.8% 得分且平均单次任务成本仅 2.81 美元，对比 Fable 5 Max 的 70.5% 得分与 17.32 美元单次成本更具经济性，并透露团队早期曾探索 iMessage 短信交互原型。"
+        ],
+        "topics": [
+          "Grok Bot",
+          "Grok 4.6",
+          "Cursor Bench 3.2",
+          "软件工程师转型",
+          "Benny 原型"
+        ],
+        "evidenceScope": "基于完整逐字稿"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "10",
+        "sourceType": "youtube_caption",
+        "sourceLabel": "YouTube 官方页面字幕",
+        "sourceUrl": "https://www.youtube.com/watch?v=A63sedG-p5Q",
+        "language": "en",
+        "wordCount": 6009,
+        "segmentCount": 44,
+        "file": "data/transcripts/10.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "11",
+      "num": 11,
+      "sectionId": "sec-2-galaxy-x",
+      "title": "Grok Bot Galaxy 72 小时极限创业直播 Day 1（2026-09-15，X 官方直播回放）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "2026-09-15",
+      "duration": "72 小时直播回放",
+      "durationSeconds": null,
+      "platform": "x",
+      "primaryUrl": "https://x.com/i/broadcasts/1AxRnZbVpjaxl",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Grok Bot",
+        "实战演示",
+        "X"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "72 小时直播首日完成项目初始化，并演示 Grok Bot 基础工作流。",
+        "overview": "Lauren Tan、Matt Palmer 与 Roshan 在首日启动 72 小时创业挑战，从空白的 Ship by Thursday GitHub 组织、Slack 频道和空白 Grok Bot 账号开始搭建项目。根据同期实操切片与回顾记录，团队首日确定了在旧金山举办线下快闪餐厅的初始构想，并由 Roman 与 Amrita 讲授 Grok Bot 云端虚拟机、视频示教与权限审批等核心用法。直播同时邀请嘉宾 Peter Yang 连线加入，共同创建首批市场调研 Bot。",
+        "keyPoints": [
+          "公布 72 小时直播挑战赛规则，观众分享 Bot 模板有机会获得前往 Starbase 观看星舰发射或参观 Hawthorne 工厂的名额",
+          "从零配置基础环境，新建 Ship by Thursday GitHub 组织、Slack 工作频道、Notion 空间并接入 X MCP",
+          "通过 Grokbot 101 环节演示云端 Linux 虚拟机运行、示教学习技能、敏感操作人工审批与定时任务等能力",
+          "结合 #15 回顾可知，团队在首日讨论的初始创业方向是旧金山线下快闪餐厅，涵盖周边商品、票务与场地"
+        ],
+        "topics": [
+          "Grok Bot Galaxy",
+          "Grok Bot",
+          "多 Agent 协同",
+          "直播回放"
+        ],
+        "evidenceScope": "基于直播标题及 #14、#15 同期实战记录整理"
+      },
+      "transcript": {
+        "status": "livestream_72h",
+        "refId": "11",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "12",
+      "num": 12,
+      "sectionId": "sec-2-galaxy-x",
+      "title": "Grok Bot Galaxy 72 小时极限创业直播 Day 2：现场用 Grok Bot 搭建游戏工作室（2026-09-16，X 官方直播回放）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "2026-09-16",
+      "duration": "72 小时直播回放",
+      "durationSeconds": null,
+      "platform": "x",
+      "primaryUrl": "https://x.com/i/broadcasts/1PKqrNyvmYwGb",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Grok Bot",
+        "实战演示",
+        "X"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "直播次日团队转型，现场用 Grok Bot 搭建卡牌对战游戏工作室。",
+        "overview": "进入 72 小时直播第二天后，团队采纳了 Agent 给出的转型建议，放弃首日的旧金山线下快闪餐厅计划。他们决定转向构建一家游戏工作室，利用 Grok Bot 协同开发一款卡牌对战游戏。按照设计构想，玩家可派出自己的 Bot 角色进行对战，在排行榜上积累积分并计划向直播间观众开放试玩。",
+        "keyPoints": [
+          "团队在第二天推翻首日线下快闪餐厅方案，根据 Agent 建议转向游戏赛道",
+          "现场以 Grok Bot 搭建游戏工作室，推进游戏设计与核心玩法原型",
+          "确立卡牌对战产品形态，支持 Bot 角色互相对战、积分升级与排行榜竞争"
+        ],
+        "topics": [
+          "Grok Bot Galaxy",
+          "Grok Bot",
+          "游戏开发",
+          "直播回放"
+        ],
+        "evidenceScope": "基于直播标题及 #14、#15 同期实战记录整理"
+      },
+      "transcript": {
+        "status": "livestream_72h",
+        "refId": "12",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "13",
+      "num": 13,
+      "sectionId": "sec-2-galaxy-x",
+      "title": "Grok Bot Galaxy 72 小时极限创业直播 Day 3：3 天从零上线产品实战（2026-09-17，X 官方直播回放）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "2026-09-17",
+      "duration": "72 小时直播回放",
+      "durationSeconds": null,
+      "platform": "x",
+      "primaryUrl": "https://x.com/i/broadcasts/1YGNrbXEeazGw",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Grok Bot",
+        "实战演示",
+        "X"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "直播第三日完成卡牌对战游戏上线，并跑通玩家留存与首笔赞助变现。",
+        "overview": "在 72 小时直播最后一天，团队正式发布了由多个 Grok Bot 协作完成的卡牌对战游戏，卡牌美术由 Grok Imagine 生成。产品上线后迅速获得玩家参与，累计完成超过 600 场练习赛并吸引逾 1000 名登录用户，每小时对局量达到 400 至 500 场。团队还在第三天验证了商业化环节并获得首笔赞助收入，在 3 天内完成了产品开发、上线与初步变现。",
+        "keyPoints": [
+          "用多台 Grok Bot 分工完成游戏设计、图形设计、代码引擎编写与自动试玩测试，卡牌画面由 Grok Imagine 生成",
+          "上线初期用户活跃度快速攀升，累计超过 600 场练习赛，登录用户超过 1000 人，每小时对局达 400 至 500 场",
+          "共有 9 名玩家进入白金榜单，并诞生首位钻石段位玩家",
+          "在开发功能之外推进商业化尝试，成功获得首笔赞助收入"
+        ],
+        "topics": [
+          "Grok Bot Galaxy",
+          "Grok Bot",
+          "Grok Imagine",
+          "产品上线",
+          "直播回放"
+        ],
+        "evidenceScope": "基于直播标题及 #14、#15 同期实战记录整理"
+      },
+      "transcript": {
+        "status": "livestream_72h",
+        "refId": "13",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "14",
+      "num": 14,
+      "sectionId": "sec-2-galaxy-x",
+      "title": "用 Grok Bot 1 小时从零搭建公司实战切片（Grok Bot Galaxy 精华实操，54 分钟）",
+      "originalTitle": "SpaceX AI engineer, Lauren Tan Builds a Company With GrokBot in 1 Hour (Live Workshop)",
+      "channelName": "Get into AI",
+      "date": "",
+      "duration": "54 分钟",
+      "durationSeconds": 3240,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=VM8HjHvsaqU",
+      "youtubeId": "VM8HjHvsaqU",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Grok Bot",
+        "实战演示",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "54 分钟实战切片，完整展示 72 小时创业开局与 Grok Bot 核心能力。",
+        "overview": "这条 54 分钟的直播切片记录了 Grok Bot Galaxy 首日开场与基础教学环节。Lauren Tan、Matt Palmer 与 Roshan 先介绍了 72 小时创业目标与各自的日常自动化用法，随后由 Roman 和 Amrita 主讲 Grokbot 101，现场演示创建 Data Dan、Email Ethan 与 Slide Sonia 并让三者协作完成表单调研、幻灯片制作和邮件起草。结尾部分邀请嘉宾 Peter Yang 加入直播，团队在新建的空白环境里启动首个市场调研 Bot。",
+        "keyPoints": [
+          "团队设定以服务真实人类需求并赚取真实收入为目标，在空白 GitHub 组织、Slack 与 Notion 环境中从零起步",
+          "Matt Palmer 分享用 Grok Bot 监控 X 书签中的新技术库、拉起 Cursor 云端 Agent 并通过 Cloudflare 自动部署预览的流程",
+          "Roman 阐述 Grok Bot 的三项产品设计，即按职能划分的队友式对话界面、端到端交付结果，以及运行在云端 Linux 虚拟机上的全天候执行环境",
+          "Amrita 实操演示语音下达指令、视频示教学习添加幻灯片动画技能、定时巡检任务，以及在群聊中协同多个 Bot 处理依赖关系",
+          "针对企业安全场景展示自动审核与人工确认规则，支持对发送邮件和外部消息设置拦截授权，并集成 1Password 与内部 VPN 访问",
+          "解释 Bot 记忆与复制机制，指令偏好会写入长期记忆，复制 Bot 则可保留角色设定并清空历史记忆重新开始"
+        ],
+        "topics": [
+          "Grok Bot Galaxy",
+          "Grok Bot",
+          "Cursor",
+          "pstack",
+          "多 Agent 协同",
+          "实战演示"
+        ],
+        "evidenceScope": "基于完整逐字稿"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "14",
+        "sourceType": "youtube_caption",
+        "sourceLabel": "YouTube 官方页面字幕",
+        "sourceUrl": "https://www.youtube.com/watch?v=VM8HjHvsaqU",
+        "language": "en",
+        "wordCount": 11659,
+        "segmentCount": 82,
+        "file": "data/transcripts/14.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "15",
+      "num": 15,
+      "sectionId": "sec-2-galaxy-x",
+      "title": "Grok Bot Galaxy 直播构建游戏工作室实战回顾（@poteto X 视频，2026-09-23）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "2026-09-23",
+      "duration": "",
+      "durationSeconds": null,
+      "platform": "x",
+      "primaryUrl": "https://x.com/poteto/status/2102835770784694385",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Grok Bot",
+        "实战演示",
+        "X"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "用两分半钟浓缩 72 小时直播历程，说明如何组建 Bot 团队加速工作。",
+        "overview": "这段由 Lauren Tan 发布的视频回顾了 Grok Bot Galaxy 三天直播的立项、转型与上线全过程。团队第一天原计划在旧金山做快闪餐厅，第二天听从 Agent 建议转向开发卡牌对战游戏工作室，第三天正式上线产品并跑通早期用户增长与首笔赞助收入。Lauren 在结尾点明活动初衷并非单纯做游戏，而是向观众演示如何带一支 Grok Bot 团队来加速日常工作。",
+        "keyPoints": [
+          "第一天耗时 20 分钟讨论方向后敲定旧金山快闪餐厅构想，覆盖周边商品、票务、社交与场地寻找",
+          "第二天采纳 Agent 的转型建议，改做让玩家带领 Bot 对战并冲击排行榜的游戏工作室",
+          "第三天发布由 Grok Bot 完成设计、编码和试玩的卡牌对战游戏，卡牌图像由 Grok Imagine 生成",
+          "公开上线初期运营数据，包括逾 600 次练习赛、超 1000 名登录用户、每小时 400 至 500 场对局、9 名白金玩家、首位钻石玩家及首笔赞助收入"
+        ],
+        "topics": [
+          "Grok Bot Galaxy",
+          "Grok Bot",
+          "Grok Imagine",
+          "游戏开发",
+          "复盘总结"
+        ],
+        "evidenceScope": "基于 Whisper 语音转写逐字稿"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "15",
+        "sourceType": "whisper_x_video",
+        "sourceLabel": "本地 Whisper 语音转写（X 原片音频）",
+        "sourceUrl": "https://x.com/poteto/status/2102835770784694385",
+        "language": "en",
+        "wordCount": 530,
+        "segmentCount": 5,
+        "file": "data/transcripts/15.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "16",
+      "num": 16,
+      "sectionId": "sec-2-galaxy-x",
+      "title": "用 /sharpen 与 /in-your-own-words 让 Grok Bot 制作游戏音乐讲解视频（@poteto X 教程，2026-11-08）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "2026-11-08",
+      "duration": "",
+      "durationSeconds": null,
+      "platform": "x",
+      "primaryUrl": "https://x.com/poteto/status/2119313621188849806",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Grok Bot",
+        "实战演示",
+        "X"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "用 pstack 两个技能帮 Bot 澄清音乐制作需求并先出分镜再成片。",
+        "overview": "Lauren Tan 演示了在缺乏专业领域词汇时如何引导 Grok Bot 完成复杂创作任务。她没有音乐制作经验，却想让 Bot 制作一段介绍 tibo.dog 游戏配乐制作过程的视频，最初只能模糊描述想要类似原神主旋律变奏风格的 Game Boy 复古音乐。她通过告诉 Bot 自己缺乏准确词汇并调用 pstack 的 /sharpen 与 /in-your-own-words 技能反复对齐意图，再让 Agent 先输出故事板和动态分镜，最后制作出完整视频。",
+        "keyPoints": [
+          "在零音乐基础的情况下，先用日常语言描述类似 Game Boy 与原神变奏配乐的效果目标",
+          "向 Bot 说明自己缺乏专业术语，并调用 pstack 的 /sharpen 技能把模糊想法收束为明确指令",
+          "使用 /in-your-own-words 技能让 Bot 复述需求，确认理解无误后再动手执行",
+          "在制作该教程视频本身时同样先要求 Agent 生成故事板和动态分镜，确认结构后再生成完整成片"
+        ],
+        "topics": [
+          "Grok Bot",
+          "pstack",
+          "Prompt 技巧",
+          "实战演示"
+        ],
+        "evidenceScope": "基于 X 原帖正文与视频演示说明"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "16",
+        "sourceType": "x_post_silent_demo",
+        "sourceLabel": "X 原帖正文说明（纯配乐演示视频，无人声旁白）",
+        "sourceUrl": "https://x.com/poteto/status/2119313621188849806",
+        "language": "en",
+        "wordCount": 126,
+        "segmentCount": 4,
+        "file": "data/transcripts/16.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "17",
+      "num": 17,
+      "sectionId": "sec-2-galaxy-x",
+      "title": "如何向 Grok Bot / Cursor 提交自定义插件（@poteto X 演示视频，2026-10-15）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "2026-10-15",
+      "duration": "",
+      "durationSeconds": null,
+      "platform": "x",
+      "primaryUrl": "https://x.com/poteto/status/2110840796954202186",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Grok Bot",
+        "Cursor",
+        "实战演示",
+        "X"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "演示向 Grok Bot 与 Cursor 市场提交自定义插件的官方入口。",
+        "overview": "这条 X 短视频演示了如何向官方插件市场提交自定义插件。原帖说明该入口同时支持 Grok Bot、Grok 以及 Cursor 插件提交流程，并附上了 x.ai 的插件提交页面链接。视频本身无语音旁白，主要配合链接向开发者介绍插件投稿渠道。",
+        "keyPoints": [
+          "展示插件市场提交流程，支持 Grok Bot、Grok 与 Cursor 三类自定义插件",
+          "提供官方提交页面地址 https://x.ai/bot/marketplace/submit-a-plugin"
+        ],
+        "topics": [
+          "Grok Bot",
+          "Cursor",
+          "插件市场",
+          "实战演示"
+        ],
+        "evidenceScope": "基于 X 原帖正文与视频演示说明"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "17",
+        "sourceType": "x_post_silent_demo",
+        "sourceLabel": "X 原帖正文说明（无音轨演示视频）",
+        "sourceUrl": "https://x.com/poteto/status/2110840796954202186",
+        "language": "en",
+        "wordCount": 16,
+        "segmentCount": 2,
+        "file": "data/transcripts/17.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "18",
+      "num": 18,
+      "sectionId": "sec-2-galaxy-x",
+      "title": "用 Cursor Projects 整理侧边栏与多 Agent 上下文协同技巧（@poteto X 教程，2026-09-10）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "2026-09-10",
+      "duration": "",
+      "durationSeconds": null,
+      "platform": "x",
+      "primaryUrl": "https://x.com/poteto/status/2098186080839475568",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Cursor",
+        "实战演示",
+        "X"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "用 Cursor Projects 管理对话，复用历史 Agent 上下文。",
+        "overview": "Lauren Tan 在这条无旁白演示中分享了清理 Cursor 侧边栏的管理技巧。她建议把 Cursor Projects 当作存放相关对话的专用文件夹，由项目内的协调 Agent 统一监管项目内所有 Agent 的工作。用户可以直接将散落在侧边栏的旧对话甚至已完成的 Agent 拖入项目，把它们的对话历史作为上下文供其余 Agent 复用。",
+        "keyPoints": [
+          "将 Cursor Projects 作为聊天记录的专用归档目录，清理杂乱的侧边栏",
+          "项目内设有一名协调 Agent，负责统筹监管同属该项目的所有 Agent",
+          "支持直接把侧边栏中零散的相关对话拖入项目，集中管理同一任务线",
+          "已执行完毕的 Agent 同样可拖入项目，将其历史记录转化为其余 Agent 可复用的上下文"
+        ],
+        "topics": [
+          "Cursor",
+          "Cursor Projects",
+          "多 Agent 协同",
+          "实战演示"
+        ],
+        "evidenceScope": "基于 X 原帖正文与视频演示说明"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "18",
+        "sourceType": "x_post_silent_demo",
+        "sourceLabel": "X 原帖正文说明（无音轨演示视频）",
+        "sourceUrl": "https://x.com/poteto/status/2098186080839475568",
+        "language": "en",
+        "wordCount": 82,
+        "segmentCount": 2,
+        "file": "data/transcripts/18.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "19",
+      "num": 19,
+      "sectionId": "sec-2-galaxy-x",
+      "title": "可视化多 Bot 工作与休息状态的像素小岛项目演示（@poteto X 视频，2026-08-27）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "2026-08-27",
+      "duration": "",
+      "durationSeconds": null,
+      "platform": "x",
+      "primaryUrl": "https://x.com/poteto/status/2093023531642863686",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "实战演示",
+        "X"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "搭建像素小岛项目，直观可视化多个 Bot 的工作与休息状态。",
+        "overview": "Lauren Tan 展示了一个用于呈现多 Bot 活动状态的像素风格小岛项目。在演示画面中，运行中的 Bot 会在小岛上执行任务，进入休息状态时则会回到各自的小房子里睡觉。原帖采用无音轨演示视频，并在推文下方附上了构建该项目的提示词。",
+        "keyPoints": [
+          "构建像素风小岛界面，直观展示多个 Bot 当前处于工作还是休息状态",
+          "Bot 在休息时会回到小岛上的独立小屋内入睡，便于一眼识别空闲与运行状态",
+          "作者在原帖下方公开了制作该可视化项目的提示词"
+        ],
+        "topics": [
+          "Grok Bot",
+          "AI Agent",
+          "状态可视化",
+          "实战演示"
+        ],
+        "evidenceScope": "基于 X 原帖正文与视频演示说明"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "19",
+        "sourceType": "x_post_silent_demo",
+        "sourceLabel": "X 原帖正文说明（无音轨演示视频）",
+        "sourceUrl": "https://x.com/poteto/status/2093023531642863686",
+        "language": "en",
+        "wordCount": 35,
+        "segmentCount": 2,
+        "file": "data/transcripts/19.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "20",
+      "num": 20,
+      "sectionId": "sec-3-cn-mirrors",
+      "title": "【中英双语】poteto：别再加规则了，把 Agent 的错误堵进代码里｜AIE Code Summit（Bilibili）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "",
+      "duration": "",
+      "durationSeconds": null,
+      "platform": "bilibili",
+      "primaryUrl": "https://www.bilibili.com/video/BV1qtWC6jE2e/",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": "02",
+      "mirrors": [],
+      "tags": [
+        "中文镜像",
+        "Bilibili"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "把 Agent 常见错误变成代码与 Lint 硬约束，才能放心高并发合入。",
+        "overview": "本条为原片 #02 在 Bilibili 的中英双语镜像，对应 Lauren Tan 在 AI Engineer CODE 大会上的 18 分钟演讲。她以个人单月向生产环境合并 3,000 个 PR、团队合计 11,000 个 PR 的实践为主线，说明如何通过框架约束、静态检查与运行时自验证把质量把关写进工程环境，减少对人工逐行审阅和规则文本的依赖。",
+        "keyPoints": [
+          "倒置信任金字塔把最大精力投入 API 与框架重构来消除错误选项，其次是 Lint、类型检查、编译器与测试，再次是运行时与形式化验证，最少依赖规则和 Skill 文本。",
+          "内部 Electron 框架 Dune 禁止产品代码调用 React useEffect，并将主进程与渲染进程分目录加上依赖图 Lint 检查，从结构上阻止跨线程导入造成的界面卡顿。",
+          "团队禁用约 99% 的代码注释以防 Agent 复制过时的权宜解释，把纠偏指引直接写进 Lint 报错，并用功能地图和可复用 CLI 让 Agent 启动应用完成自验证。",
+          "团队同步探索 TLA+ 模型检测、Lean 算法证明与 Bombadil 属性测试，并将大部分 Token 预算投入验证环节，使团队月均 11,000 个 PR 的回滚率稳定在约 0.5%。"
+        ],
+        "topics": [
+          "中文镜像",
+          "Grok Bot",
+          "Dune 框架",
+          "静态分析",
+          "运行时验证",
+          "AI Engineer"
+        ],
+        "evidenceScope": "关联原片 #02 完整逐字稿"
+      },
+      "transcript": {
+        "status": "mirror_ref",
+        "refId": "02",
+        "sourceType": "official_article",
+        "sourceLabel": "关联原片 #02 全文（AI Engineer 官方演讲逐字整理稿）",
+        "sourceUrl": "https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine",
+        "language": "en",
+        "wordCount": 1736,
+        "segmentCount": 33,
+        "file": "data/transcripts/02.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "21",
+      "num": 21,
+      "sectionId": "sec-3-cn-mirrors",
+      "title": "【双语】skills、harness 和 11,000 个 PR 背后的取舍 | Lauren Tan × Matt Palmer（Latent Space 访谈，Bilibili）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "",
+      "duration": "",
+      "durationSeconds": null,
+      "platform": "bilibili",
+      "primaryUrl": "https://www.bilibili.com/video/BV1MPkbzHEbJ/",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": "01",
+      "mirrors": [],
+      "tags": [
+        "中文镜像",
+        "Bilibili"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "拆解 Grok Bot 1.0 多人协作与 Skill、PR 质量取舍。",
+        "overview": "本条为原片 #01 在 Bilibili 的双语镜像，对应 Latent Space 在 Grok Bot 1.0 发布当日对 Lauren Tan 与 Matt Palmer 的 63 分钟深度访谈。两人围绕个人助手转向 Slack 与会议多人协作、连接器与 Cursor 云端 Agent 协同，以及 Skills 和 Harness 随模型变强而逐步精简的工程取舍展开讨论。",
+        "keyPoints": [
+          "Grok Bot 1.0 主打多人协作与主动式队友能力，每个 Bot 拥有独立虚拟机与连接器，可接入 Slack 线程、参与线上会议并调用 Cursor 生态插件。",
+          "团队月度 11,000 个 PR 中不到 20% 用于新增功能，其余多投入性能优化、缺陷修复与体验打磨，上线前通过高频内部试用与 Feature Flag 严格把关。",
+          "pstack 通过关闭自动注入控制上下文污染，并借助跨模型家族评审和复述对齐等轻量 Skill 校准意图，把工程经验提炼为通用原则而非枚举历史 Bug。",
+          "两人提醒避免陷入只搭自动化工厂却无实际产出的生产力表演，并指出当前模型在多人对话中仍缺乏身份层级与社交线索感知，需要 Harness 辅助约束。"
+        ],
+        "topics": [
+          "中文镜像",
+          "Grok Bot 1.0",
+          "pstack",
+          "Harness",
+          "多人协作",
+          "Latent Space"
+        ],
+        "evidenceScope": "关联原片 #01 完整逐字稿"
+      },
+      "transcript": {
+        "status": "mirror_ref",
+        "refId": "01",
+        "sourceType": "official_vtt",
+        "sourceLabel": "关联原片 #01 全文（Latent Space 官方 VTT 逐字稿）",
+        "sourceUrl": "https://rss.beehiiv.com/podcasts/transcriptions/01a23f49-35b8-7e4b-966e-e7154afe9eb1.vtt",
+        "language": "en",
+        "wordCount": 13973,
+        "segmentCount": 101,
+        "file": "data/transcripts/01.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "22",
+      "num": 22,
+      "sectionId": "sec-3-cn-mirrors",
+      "title": "【中英字幕】所有代码都是垃圾（除了我的）All Code Is Slop (Except Mine)（YouTube）",
+      "originalTitle": "【中英字幕】所有代码都是垃圾（除了我的）All Code Is Slop (Except Mine) – Lauren Tan",
+      "channelName": "luckySnail",
+      "date": "",
+      "duration": "",
+      "durationSeconds": null,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=dP3ntiRf7YI",
+      "youtubeId": "dP3ntiRf7YI",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": "02",
+      "mirrors": [],
+      "tags": [
+        "中文镜像",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "用代码约束与自验证取代人工逐行审阅，支撑睡眠期间自动合入 PR。",
+        "overview": "本条为原片 #02 在 YouTube 频道 luckySnail 发布的中英字幕版，对应 Lauren Tan 的 AI Engineer CODE 大会演讲。她回答了当 Agent 生成代码的速度远超人类阅读速度时，工程团队如何通过框架硬约束、自动诊断和运行时验证建立夜间自动合并 PR 的工程底座。",
+        "keyPoints": [
+          "当开发者单月个人合并 PR 达到 3,000 个的量级，人工逐行评审不再可行，必须把代码规范下沉为 API 设计、静态检查与自动测试。",
+          "内部框架 Dune 通过目录隔离、依赖图分析与禁用 React useEffect 等硬规则消除常见性能陷阱，避免同类评审意见在后续 PR 中反复出现。",
+          "团队禁止约 99% 的代码注释并清理仓库中的旧权宜写法，防止 Agent 将历史注释误认为既定规范并持续复制。",
+          "借助功能地图、Chrome DevTools Protocol 自检、状态图可视化以及发版后自动模糊测试修复，客户端在高频迭代下启动与输入响应仍优于上线初期。"
+        ],
+        "topics": [
+          "中文镜像",
+          "Grok Bot",
+          "代码质量",
+          "Dune 框架",
+          "自动化验证",
+          "AI Engineer"
+        ],
+        "evidenceScope": "关联原片 #02 完整逐字稿"
+      },
+      "transcript": {
+        "status": "mirror_ref",
+        "refId": "02",
+        "sourceType": "official_article",
+        "sourceLabel": "关联原片 #02 全文（AI Engineer 官方演讲逐字整理稿）",
+        "sourceUrl": "https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine",
+        "language": "en",
+        "wordCount": 1736,
+        "segmentCount": 33,
+        "file": "data/transcripts/02.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "23",
+      "num": 23,
+      "sectionId": "sec-3-cn-mirrors",
+      "title": "【中英双语】AI 同事的崛起｜YC Lightcone · Lauren Tan、Roman Ugarte（Bilibili）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "",
+      "duration": "",
+      "durationSeconds": null,
+      "platform": "bilibili",
+      "primaryUrl": "https://www.bilibili.com/video/BV1uGsY66EHh/",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": "05",
+      "mirrors": [],
+      "tags": [
+        "中文镜像",
+        "Bilibili"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "Grok Bot 核心成员复盘 AI 同事架构、内外双循环与多部门落地。",
+        "overview": "本条为原片 #05 在 Bilibili 的中英双语镜像，对应 Y Combinator Lightcone 对 Grok Bot 联合孵化者 Lauren Tan 与 Roman Ugarte 的 60 分钟访谈。两人介绍团队如何用 7 周推出定位为 AI 同事的 Grok Bot，并结合 Slack 协作开发、非技术部门自动化与内部架构取舍，说明执行力充裕之后团队把关重点的变化。",
+        "keyPoints": [
+          "Grok Bot 以独立身份、专属虚拟机和持续在线为设计基线，通过 Team Bots 让营销、销售、数据支持与客服团队共享并训练专职助手。",
+          "工程侧把收集 Slack 与用户反馈的外环接入负责编码和运行时自检的 Cursor Projects 内环，让团队成员直接在公共频道线程中协作产出带录屏的 PR。",
+          "面对对抗式多模型代码审查容易过拟合或单次消耗数千万 Token 的问题，Lauren 选择用倒置信任金字塔把约束压回代码架构与依赖图检查，降低重复复核开销。",
+          "执行成本下降后，瓶颈转向明确定义目标与产品品味，日常小缺陷交给自动修复流夜间合并，核心界面改动则经内部试用确认后才对外发布。"
+        ],
+        "topics": [
+          "中文镜像",
+          "Grok Bot",
+          "YC Lightcone",
+          "AI 同事",
+          "内外双循环",
+          "团队协作"
+        ],
+        "evidenceScope": "关联原片 #05 完整逐字稿"
+      },
+      "transcript": {
+        "status": "mirror_ref",
+        "refId": "05",
+        "sourceType": "youtube_caption",
+        "sourceLabel": "关联原片 #05 全文（YouTube 官方页面字幕）",
+        "sourceUrl": "https://www.youtube.com/watch?v=y1-9yeYLJUo",
+        "language": "en",
+        "wordCount": 12211,
+        "segmentCount": 88,
+        "file": "data/transcripts/05.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "24",
+      "num": 24,
+      "sectionId": "sec-3-cn-mirrors",
+      "title": "【中英字幕】两个最会写 Skill 工作流的人的对话：每月 2500 个 PR（Matt Pocock 访谈，Bilibili）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "",
+      "duration": "",
+      "durationSeconds": null,
+      "platform": "bilibili",
+      "primaryUrl": "https://www.bilibili.com/video/BV1AjH66gETc/",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": "06",
+      "mirrors": [],
+      "tags": [
+        "中文镜像",
+        "Bilibili"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "Matt Pocock 专访拆解 Skill 编写与 2500 PR 机制。",
+        "overview": "本条为原片 #06 在 Bilibili 的中英字幕镜像，对应 TypeScript 教育者 Matt Pocock 对 Lauren Tan 的 65 分钟直播专访。两人围绕单月向生产环境交付 2,500 个 PR 的实践展开深挖，讨论如何用自然语言和确定性脚本编写高复用 Skill，以及从逐行盯梢转向抽样审查和夜间自动合并的工程条件。",
+        "keyPoints": [
+          "Lauren 反对只重产出数量而忽视产品体验的粗放工厂做法，主张工程师像主厨管理后厨那样专注搭建受约束的代码环境、工具链和检验标准。",
+          "Skill 设计应分离确定性与判断力，把 Playwright 和 Chrome DevTools 操控封装进可复用 CLI，避免 Agent 每次临时编写测试脚本并浪费上下文。",
+          "月均 2,500 个 PR 依托外环触发与内环协调完成，先通过文档缓冲聚合同类问题再由 Cursor Projects 派发子 Agent，其中大量提交用于清理旧模式。",
+          "团队采用抽样审查配合可逆变更夜间自动合并，并结合 recall 类回溯工作流从历史对话中提炼重复人工干预的共性根因，沉淀为 Lint 规则或新 Skill。"
+        ],
+        "topics": [
+          "中文镜像",
+          "pstack",
+          "Skill 工程",
+          "自动化验证",
+          "Grok Bot",
+          "Matt Pocock"
+        ],
+        "evidenceScope": "关联原片 #06 完整逐字稿"
+      },
+      "transcript": {
+        "status": "mirror_ref",
+        "refId": "06",
+        "sourceType": "youtube_caption",
+        "sourceLabel": "关联原片 #06 全文（YouTube 官方页面字幕）",
+        "sourceUrl": "https://www.youtube.com/watch?v=MN9dGgmLyso",
+        "language": "en",
+        "wordCount": 12051,
+        "segmentCount": 88,
+        "file": "data/transcripts/06.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "25",
+      "num": 25,
+      "sectionId": "sec-3-cn-mirrors",
+      "title": "【中文字幕】Lauren Tan（poteto）：为智能体设计代码库｜原定 Cursor Compile 演讲（Bilibili）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "",
+      "duration": "",
+      "durationSeconds": null,
+      "platform": "bilibili",
+      "primaryUrl": "https://www.bilibili.com/video/BV126pg6NEkH/",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": "08",
+      "mirrors": [],
+      "tags": [
+        "Cursor",
+        "中文镜像",
+        "Bilibili"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "原定 Cursor Compile 演讲中字版，拆解两千 PR 的代码底座与验证信任。",
+        "overview": "本条为原片 #08 在 Bilibili 的中文字幕镜像，原片是 Lauren Tan 于 2026 年 9 月在 X 平台发布的 38 分钟演讲录像。她围绕如何从盯梢 1 到 5 个 Agent 跃升至单月向生产交付逾 2000 个 PR，阐述了以米其林厨房思维建设验证 CLI、Feature Map 与 Dune 五层代码硬约束的方法。",
+        "keyPoints": [
+          "强调先有验证与代码约束建立信任，再扩大 Agent 并行规模，否则只会批量产出低质变更。",
+          "拆解 Control Glass 验证技能的 CLI 与 Feature Map 双组件，并介绍配合 pstack 技能保障正确性与代码质量。",
+          "通过 Dune 框架禁用代码注释并按依赖图隔离 Electron 主进程与渲染进程，把电子表格与界面卡顿风险拦在静态层。",
+          "结合 Grok Bot 接入 Slack、Datadog 与 Sentry 构建外环触发器，自动调度 Cursor 云端代理复现缺陷并提交 PR。"
+        ],
+        "topics": [
+          "中文镜像",
+          "Cursor",
+          "Dune 框架",
+          "pstack",
+          "代码库设计"
+        ],
+        "evidenceScope": "关联原片 #08 完整逐字稿"
+      },
+      "transcript": {
+        "status": "mirror_ref",
+        "refId": "08",
+        "sourceType": "whisper_x_video",
+        "sourceLabel": "关联原片 #08 全文（本地 Whisper 语音转写（X 原片音频））",
+        "sourceUrl": "https://x.com/poteto/status/2102050467505430555",
+        "language": "en",
+        "wordCount": 5539,
+        "segmentCount": 46,
+        "file": "data/transcripts/08.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "26",
+      "num": 26,
+      "sectionId": "sec-3-cn-mirrors",
+      "title": "【中英字幕】GrokBot 到底怎么用？从单 Agent 到全自主团队（Maven 工作坊，Bilibili）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "",
+      "duration": "",
+      "durationSeconds": null,
+      "platform": "bilibili",
+      "primaryUrl": "https://www.bilibili.com/video/BV1LcWB68E2E/",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": "09",
+      "mirrors": [],
+      "tags": [
+        "Grok Bot",
+        "中文镜像",
+        "Bilibili"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "Maven 实战课解析验证 Skill、Dune 护栏与信任构建。",
+        "overview": "本条为原片 #09 在 Bilibili 的中英字幕镜像，对应 Lauren Tan 于 2026 年 8 月在 Maven 平台主讲的 59 分钟实战工作坊。她结合在 Cursor 团队从零搭建验证工具、重构 Grok Bot 早期巨型文件的经历，拆解如何通过环境约束与自动化评测把 Agent 从单兵微管理推进到全自主团队协作。",
+        "keyPoints": [
+          "消除人为验证瓶颈是信任升级起点，通过 Chrome DevTools Protocol 驱动与功能地图，让本地及云端 Agent 能自行启动客户端复现缺陷并采集性能轨迹。",
+          "pstack 借助盲测工作目录与跨模型裁判对 Skill 进行量化评测和循环优化，保证提示词与工作流改动在多模型上稳定生效。",
+          "纯靠随意生成起家的绿地项目容易演变为失控的巨型文件，团队投入逾 600 个 PR 重构为 Dune 架构，靠功能目录隔离、禁用 useEffect 与依赖图 CI 兜底。",
+          "严格环境约束降低了人工评审开销，也让 PM、设计师与市场成员能通过类 iMessage 界面的 Grok Bot 安全提交可合入代码。"
+        ],
+        "topics": [
+          "中文镜像",
+          "Grok Bot",
+          "Cursor",
+          "pstack",
+          "Maven 工作坊",
+          "Dune 框架"
+        ],
+        "evidenceScope": "关联原片 #09 完整逐字稿"
+      },
+      "transcript": {
+        "status": "mirror_ref",
+        "refId": "09",
+        "sourceType": "youtube_caption",
+        "sourceLabel": "关联原片 #09 全文（YouTube 官方页面字幕）",
+        "sourceUrl": "https://www.youtube.com/watch?v=Cmoh-yR-usA",
+        "language": "en",
+        "wordCount": 10706,
+        "segmentCount": 77,
+        "file": "data/transcripts/09.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "27",
+      "num": 27,
+      "sectionId": "sec-3-cn-mirrors",
+      "title": "Grok Bot 团队亲自推荐的 14 个 Bot：Peng Zheng 和 Lauren Tan 访谈｜中文配音（Peter Yang 访谈，Bilibili）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "",
+      "duration": "",
+      "durationSeconds": null,
+      "platform": "bilibili",
+      "primaryUrl": "https://www.bilibili.com/video/BV1LjHR6iE1K/",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": "07",
+      "mirrors": [],
+      "tags": [
+        "Grok Bot",
+        "中文镜像",
+        "Bilibili"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "Grok Bot 成员演示 14 个工作与生活 Bot，并谈渐进放权路径。",
+        "overview": "本条为原片 #07 在 Bilibili 的中文配音镜像，对应 Peter Yang 对 Grok Bot 设计成员 Peng Zheng 与工程师 Lauren Tan 的 45 分钟访谈。两人现场演示各自高频使用的工作与生活 Bot 阵列，说明如何在真实任务中逐步把单次对话沉淀为可复用的 Skill 和定时 Routine。",
+        "keyPoints": [
+          "Peng 演示了以总管 Bot 为入口串联 Writer、Figma MCP 设计助手及多 Bot 群聊讨论的做法，实现人做前 5% 关键帧、Bot 补全端到端界面。",
+          "Lauren 展示了按职责分工的工程与生活组合，包括派单云端 Agent 的工程主管 Matcha、巡检 Routine 成本的 Dr. Eggbot、订票点餐的 Suki 和巡检 X 反馈的 Potato。",
+          "Grok Bot 在系统层共享工具和连接器，同时把记忆和偏好保留在各自具名 Bot 中，便于按项目建会话而不丢失角色上下文。",
+          "两人建议新手像带新同事一样渐进放权，先人工跟跑并修正流程，待单步命令稳定复现后再开启定时 Routine 自动执行。"
+        ],
+        "topics": [
+          "中文镜像",
+          "Grok Bot",
+          "工作流演示",
+          "多 Bot 协作",
+          "Peter Yang"
+        ],
+        "evidenceScope": "关联原片 #07 完整逐字稿"
+      },
+      "transcript": {
+        "status": "mirror_ref",
+        "refId": "07",
+        "sourceType": "youtube_caption",
+        "sourceLabel": "关联原片 #07 全文（YouTube 官方页面字幕）",
+        "sourceUrl": "https://www.youtube.com/watch?v=xZ5TEaleUdg",
+        "language": "en",
+        "wordCount": 8745,
+        "segmentCount": 63,
+        "file": "data/transcripts/07.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "28",
+      "num": 28,
+      "sectionId": "sec-3-cn-mirrors",
+      "title": "【中英字幕】如果今天从零开始学，你怎么用 AI 成为工程师？（Q&A 精剪片段，Bilibili）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "",
+      "duration": "",
+      "durationSeconds": null,
+      "platform": "bilibili",
+      "primaryUrl": "https://www.bilibili.com/video/BV1KHkvzPEHy/",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "中文镜像",
+        "Bilibili"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "B 站中英字幕 Q&A 精剪，聚焦零基础用 AI 学编程成为工程师。",
+        "overview": "本条为 Bilibili 收录的独立中英字幕 Q&A 精剪片段，聚焦如果今天从零开始学习，如何借助 AI 成为软件工程师这一问答议题。视频单独剪出问答交流中关于学习路径与 AI 协作方法的核心段落，清单中未对应到完整长片逐字稿。",
+        "keyPoints": [
+          "围绕初学者在 AI 工具普及背景下如何从零起步学习编程并进入工程实践展开问答。",
+          "属于长篇访谈或演讲问答环节的专题精剪切片，具体对话案例与完整表述以 Bilibili 原视频为准。"
+        ],
+        "topics": [
+          "中文镜像",
+          "AI 学编程",
+          "Q&A 精剪",
+          "工程师成长"
+        ],
+        "evidenceScope": "基于中文镜像标题与公开议题资料整理"
+      },
+      "transcript": {
+        "status": "bilibili_only",
+        "refId": "28",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "29",
+      "num": 29,
+      "sectionId": "sec-3-cn-mirrors",
+      "title": "【中英字幕】土豆姐的访谈：提示词、演讲之外更完整的一面（65 分钟访谈，Bilibili）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "",
+      "duration": "65 分钟",
+      "durationSeconds": 3900,
+      "platform": "bilibili",
+      "primaryUrl": "https://www.bilibili.com/video/BV1T7kyzZEPc/",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "中文镜像",
+        "Bilibili"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "65 分钟访谈中英字幕版，呈现提示词与演讲之外更完整的工程实践。",
+        "overview": "本条为 Bilibili 上时长 65 分钟的中英字幕长访谈镜像，旨在呈现提示词技巧与大会演讲之外更完整的 Lauren Tan。结合清单中 65 分钟的时长标注与访谈定位判断，该视频对应原片 #06 Matt Pocock 直播专访的同主题中文译制版本，清单未直接绑定逐字稿文件。",
+        "keyPoints": [
+          "用 65 分钟长篇对话串联起个人经历、代码环境理念与大规模 AI 编程工程方法，信息量超出短讲和零散提示词切片。",
+          "按时长 3,900 秒与访谈定位可对应到清单中的 Matt Pocock 专访 #06，但本条目本身未挂载逐字稿，具体字幕细节以 Bilibili 原片为准。"
+        ],
+        "topics": [
+          "中文镜像",
+          "人物专访",
+          "Matt Pocock",
+          "工程实践"
+        ],
+        "evidenceScope": "基于中文镜像标题与公开议题资料整理"
+      },
+      "transcript": {
+        "status": "bilibili_only",
+        "refId": "29",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "30",
+      "num": 30,
+      "sectionId": "sec-3-cn-mirrors",
+      "title": "【中文字幕】如何真正信任 AI 编程智能体？从盯着每一行到一个月合并上千个 PR（Bilibili）",
+      "originalTitle": "",
+      "channelName": "",
+      "date": "",
+      "duration": "",
+      "durationSeconds": null,
+      "platform": "bilibili",
+      "primaryUrl": "https://www.bilibili.com/video/BV1xn4w6DE9q/",
+      "youtubeId": null,
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "中文镜像",
+        "Bilibili"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "单月千 PR 信任机制中字版，梳理从逐行盯防到自动合入的演变。",
+        "overview": "本条为 Bilibili 收录的中文字幕视频，聚焦如何真正信任 AI 编程智能体，梳理开发者从盯着每一行代码转向单月合并上千个 PR 的信任机制。条目在清单中未关联具体原片逐字稿，属于围绕其千级 PR 信任阶梯议题的中文译制内容。",
+        "keyPoints": [
+          "主题切中开发者从人工逐行把关迈向高并发自主交付时最关键的信任建立问题。",
+          "受限于本条目在清单中未绑定一手逐字稿，具体演示细节与案例以 Bilibili 原视频画面为准。"
+        ],
+        "topics": [
+          "中文镜像",
+          "信任机制",
+          "AI 编程智能体",
+          "千级 PR"
+        ],
+        "evidenceScope": "基于中文镜像标题与公开议题资料整理"
+      },
+      "transcript": {
+        "status": "bilibili_only",
+        "refId": "30",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "31",
+      "num": 31,
+      "sectionId": "sec-4-early-career",
+      "title": "React Conf 2025 · React Keynote（Meta React 团队主题演讲，2025-10，55 分钟，Lauren Tan 章节从 33:44 开始）",
+      "originalTitle": "React Conf 2025 Keynote",
+      "channelName": "React Conf",
+      "date": "2025-10",
+      "duration": "55 分钟",
+      "durationSeconds": 3300,
+      "platform": "youtube",
+      "primaryUrl": "https://youtu.be/bf3rxc26cC4?t=2024&si=4NWuCsTs950R-Cr8",
+      "youtubeId": "bf3rxc26cC4",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "React",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "Lauren Tan 发布 React Compiler 1.0 稳定版。",
+        "overview": "在 React Conf 2025 主题演讲中，Lauren Tan 代表 Meta React 团队于 33 分 44 秒登场，正式发布 React Compiler 1.0 稳定版本。该版本面向 React 与 React Native 生产环境，旨在消除开发者手写 useMemo 与 React.memo 的心智负担，并将编译器静态检查能力融入标准 Lint 工作流。",
+        "keyPoints": [
+          "React Compiler 1.0 正式结束实验与 Beta 阶段，可在编译期自动分析组件与 Hook 依赖并插入记忆化优化。",
+          "编译器驱动的新增 Lint 规则已合入 eslint-plugin-react-hooks 推荐预设，用于提前拦截违反 React 规则的写法。",
+          "Next.js、Vite 与 Expo 的新建项目模板提供默认支持，官方同时发布存量大型代码库的渐进式迁移指南。",
+          "整场 Keynote 同步介绍了 React 19.2 的 Activity、ViewTransition 特性以及 React 基金会的成立。"
+        ],
+        "topics": [
+          "React",
+          "React Compiler",
+          "Lint"
+        ],
+        "evidenceScope": "基于 YouTube 标题与公开会议资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "31",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "32",
+      "num": 32,
+      "sectionId": "sec-4-early-career",
+      "title": "React Conf 2025 · React team Q&A（团队现场答疑，2025-10，45 分钟）",
+      "originalTitle": "React team Q&A",
+      "channelName": "React Conf",
+      "date": "2025-10",
+      "duration": "45 分钟",
+      "durationSeconds": 2700,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=91TaHm5m7ko",
+      "youtubeId": "91TaHm5m7ko",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "React",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "React 核心团队现场解答编译器与新特性实践问题。",
+        "overview": "本场为 React Conf 2025 官方安排的 React 核心团队现场答疑环节，时长 45 分钟。核心团队成员围绕大会发布的 React Compiler 1.0、Canary 发布节奏以及 React 19 系列架构模式，直接回应社区开发者的工程疑问。",
+        "keyPoints": [
+          "答疑焦点覆盖 React Compiler 1.0 在现有项目中的落地条件与编译优化边界。",
+          "团队结合 React 19 与 19.2 的新原语，说明组件并发渲染与状态管理的推荐实践。",
+          "针对 Canary 版本通道与长期演进路线，团队向社区同步了功能稳定化标准。"
+        ],
+        "topics": [
+          "React",
+          "React Compiler",
+          "Q&A"
+        ],
+        "evidenceScope": "基于 YouTube 标题与公开会议资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "32",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "33",
+      "num": 33,
+      "sectionId": "sec-4-early-career",
+      "title": "React Conf 2025 · React team interview（核心团队访谈，2025-10，10 分钟）",
+      "originalTitle": "React team interview",
+      "channelName": "React Conf",
+      "date": "2025-10",
+      "duration": "10 分钟",
+      "durationSeconds": 600,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=NJUXAWTuaTo",
+      "youtubeId": "NJUXAWTuaTo",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "React",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "React Conf 2025 会场短访，回顾大会发布与社区动向。",
+        "overview": "这是 React Conf 2025 会议期间录制的 10 分钟核心团队访谈，配合大会直播流播出。访谈围绕当日主题演讲的核心发布展开，补充讨论了 React 19.2 新特性与编译器生态进展背后的工程考量。",
+        "keyPoints": [
+          "访谈回顾了 React Compiler 1.0 与 React 19.2 更新（包括 Activity 与 Performance Tracks）的发布背景。",
+          "团队成员简述了新功能从内部验证走向社区开源标准过程中的协作重点。",
+          "内容面向线上观众，提供大会核心议题的快速导览与后续社区动向。"
+        ],
+        "topics": [
+          "React",
+          "React Conf"
+        ],
+        "evidenceScope": "基于 YouTube 标题与公开会议资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "33",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "34",
+      "num": 34,
+      "sectionId": "sec-4-early-career",
+      "title": "React Conf 2024 · React Conf Keynote (Day 1)（React 19 与 React Compiler 主题演讲，2024-07-25，61 分钟）",
+      "originalTitle": "React Conf Keynote (Day 1)",
+      "channelName": "React Conf",
+      "date": "2024-07-25",
+      "duration": "61 分钟",
+      "durationSeconds": 3660,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=lyEKhv8-3n0",
+      "youtubeId": "lyEKhv8-3n0",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "React",
+        "React Compiler",
+        "YouTube"
+      ],
+      "isFeatured": true,
+      "summary": {
+        "tldr": "介绍 React 19 特性并宣布开源 React Compiler。",
+        "overview": "React Conf 2024 首日开幕主题演讲由 Meta 与 Vercel 的多位核心成员联合主讲，Lauren Tan 在开场负责「State of React」生态现状部分。演讲重点解决了 React 应用开发心智负担过重的问题，正式发布 React 19 核心特性并宣布将 React Compiler 实验版开源。",
+        "keyPoints": [
+          "Lauren Tan 在 State of React 环节梳理了 React 社区规模与生态增长，强调降低新开发者上手门槛的目标。",
+          "团队正式介绍 React 19 的 Actions、ref 作为普通 prop 传递、服务端渲染资源加载与水合改进。",
+          "此前代号为 React Forget 的编译器正式定名为 React Compiler 并宣布开源，以编译期优化替代手工记忆化。"
+        ],
+        "topics": [
+          "React",
+          "React 19",
+          "React Compiler"
+        ],
+        "evidenceScope": "基于 YouTube 标题与公开会议资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "34",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "35",
+      "num": 35,
+      "sectionId": "sec-4-early-career",
+      "title": "React Conf 2024 · Forget About Memo | Lauren Tan（React Compiler 核心原理独立演讲，2024-07-25，33 分钟）",
+      "originalTitle": "Forget About Memo | Lauren Tan",
+      "channelName": "React Conf",
+      "date": "2024-07-25",
+      "duration": "33 分钟",
+      "durationSeconds": 1980,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=lvhPq5chokM",
+      "youtubeId": "lvhPq5chokM",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "React",
+        "React Compiler",
+        "YouTube"
+      ],
+      "isFeatured": true,
+      "summary": {
+        "tldr": "详解 React Compiler 如何用编译优化取代手动 memo。",
+        "overview": "这是 Lauren Tan 在 React Conf 2024 的独立技术演讲，专门剖析 React Compiler 的设计思路与工程实践。长期以来开发者依赖 useMemo、useCallback 与 React.memo 手动避免冗余重渲染，她演示了编译器如何在构建期自动完成这一工作。",
+        "keyPoints": [
+          "React Compiler 在编译阶段静态理解组件与 Hook 语义，自动注入细粒度记忆化代码，免去手动维护依赖数组。",
+          "编译优化以遵守 Rules of React（组件纯度与数据不可变性）为前提，与配套 ESLint 规则形成闭环。",
+          "遇到违反规则的第三方库或局部代码时，编译器不会中断构建，而是安全跳过该组件并继续优化其余部分。"
+        ],
+        "topics": [
+          "React",
+          "React Compiler",
+          "Performance"
+        ],
+        "evidenceScope": "基于 YouTube 标题与公开会议资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "35",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "36",
+      "num": 36,
+      "sectionId": "sec-4-early-career",
+      "title": "React Conf 2021 · React 18 Keynote（主题演讲，2021-12-09，34 分钟）",
+      "originalTitle": "React 18 Keynote",
+      "channelName": "React Conf",
+      "date": "2021-12-09",
+      "duration": "34 分钟",
+      "durationSeconds": 2040,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=FZ0cG47msEk",
+      "youtubeId": "FZ0cG47msEk",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "React",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "发布 React 18 候选版，以并发特性实现渐进升级。",
+        "overview": "React Conf 2021 开幕主题演讲由 Andrew Clark、Lauren Tan、Juan Tejada 与 Rick Hanlon 共同呈现，当时 Lauren Tan 担任 Meta React 团队工程经理。演讲正式推出 React 18 候选版，核心目标是让存量应用无需重写即可平滑接入并发渲染能力。",
+        "keyPoints": [
+          "明确提出「并发特性而非并发模式」的设计原则，开发者可通过 startTransition 等 API 按需渐进启用并发渲染。",
+          "同步公布 Suspense 能力升级与 React Server Components 的阶段性进展，并与社区工作组协同推进标准。",
+          "提出面向 Web 与 React Native 的跨平台统一愿景，降低大型应用向 React 18 迁移的破坏性变更成本。"
+        ],
+        "topics": [
+          "React",
+          "React 18",
+          "Concurrent Rendering"
+        ],
+        "evidenceScope": "基于 YouTube 标题与公开会议资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "36",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "37",
+      "num": 37,
+      "sectionId": "sec-4-early-career",
+      "title": "Meta Open Source · Data Fetching with React Server Components（与 Dan Abramov 联合发布，2020-12-21，57 分钟）",
+      "originalTitle": "Data Fetching with React Server Components",
+      "channelName": "Meta Open Source",
+      "date": "2020-12-21",
+      "duration": "57 分钟",
+      "durationSeconds": 3420,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=TQQPAU21ZUw",
+      "youtubeId": "TQQPAU21ZUw",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "React",
+        "YouTube"
+      ],
+      "isFeatured": true,
+      "summary": {
+        "tldr": "首次公开 React Server Components，消除请求瀑布。",
+        "overview": "2020 年 12 月，Lauren Tan 与 Dan Abramov 通过 Meta Open Source 频道联合发布 React Server Components 研究预览。该方案旨在同时解决客户端数据获取导致的请求瀑布流，以及解析库和依赖推高前端 JS 包体积的长期难题。",
+        "keyPoints": [
+          "服务端组件仅在服务器运行且代码不打包下发至浏览器，可直接调用数据库或重型依赖而保持零客户端包体积增量。",
+          "支持组件就近声明自身所需数据，避免将所有请求集中提升到顶层页面函数再逐层透传 props。",
+          "服务端组件与客户端组件可在同一组件树中协同工作，服务端以流式格式更新视图的同时保留客户端交互状态。"
+        ],
+        "topics": [
+          "React",
+          "React Server Components",
+          "Data Fetching"
+        ],
+        "evidenceScope": "基于 YouTube 标题与公开会议资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "37",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "38",
+      "num": 38,
+      "sectionId": "sec-4-early-career",
+      "title": "js.la · Just Use Any: Typed Javascript（2020-01-30，23 分钟）",
+      "originalTitle": "Lauren Tan: Just Use Any ... Typed Javascript | js.la January 2020",
+      "channelName": "js.la",
+      "date": "2020-01-30",
+      "duration": "23 分钟",
+      "durationSeconds": 1380,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=ZWhrlOWjbqU",
+      "youtubeId": "ZWhrlOWjbqU",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "TypeScript",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "以 Netflix 案例说明如何用影响力推动 TypeScript 落地。",
+        "overview": "本演讲为 Lauren Tan 于 2020 年 1 月在洛杉矶 js.la 聚会分享的专题，延续并精简了她此前在 TSConf 的同名主题。演讲聚焦开发者在工期紧迫、管理层与同事持怀疑态度的现实约束下，如何从工程效率与业务收益两方面论证类型系统的价值并推动团队采纳 TypeScript。",
+        "keyPoints": [
+          "剖析在没有自上而下授权时，普通工程师如何通过「以影响力带动团队」提升组织技术推动力。",
+          "结合数学推导与工程视角，量化类型系统在减少线上缺陷和提升开发确定性方面的长期回报。",
+          "分享 Netflix 内部运用 TypeScript 改造影视制作工具链的真实落地经验与推进策略。"
+        ],
+        "topics": [
+          "TypeScript",
+          "Engineering Leadership",
+          "Netflix"
+        ],
+        "evidenceScope": "基于官方演讲简介与公开资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "38",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "39",
+      "num": 39,
+      "sectionId": "sec-4-early-career",
+      "title": "TSConf · Just Use Any - How to Win Colleagues and Influence Your Boss（2019-10-11，27 分钟）",
+      "originalTitle": "Just Use Any - How to Win Colleagues and Influence Your Boss - Lauren Tan",
+      "channelName": "SitePen",
+      "date": "2019-10-11",
+      "duration": "27 分钟",
+      "durationSeconds": 1620,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=p5Hwb1YbNMY",
+      "youtubeId": "p5Hwb1YbNMY",
+      "officialPageUrl": null,
+      "slidesUrl": "https://speakerdeck.com/poteto/tsconf-2019-just-use-any-how-to-win-colleagues-and-influence-your-boss",
+      "nololUrl": "https://www.no.lol/speaking/2019/tsconf/",
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "TypeScript",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "结合 Netflix 实践，阐述说服团队采纳 TypeScript 的方法。",
+        "overview": "这是 Lauren Tan 于 2019 年 10 月在西雅图 TSConf 发表的主题演讲，面向希望在团队中引入 TypeScript 却面临工期压力与管理层疑虑的工程师。她将软性的跨团队沟通方法与类型系统的严谨收益结合，说明如何把技术偏好转化为组织共识。",
+        "keyPoints": [
+          "针对工期紧、老板不同意、同事观望的典型阻力，给出非管理岗工程师靠技术影响力破局的实践思路。",
+          "从工程质量与业务成本出发，配合数学角度的论证说明静态类型对降低线上故障率的实际收益。",
+          "以 Netflix 影视制片工作流系统为例，展示 TypeScript 在复杂业务协同中的真实演进故事。"
+        ],
+        "topics": [
+          "TypeScript",
+          "Engineering Leadership",
+          "Netflix"
+        ],
+        "evidenceScope": "基于官方演讲简介与公开资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "39",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "nololExcerpt": "TSConf — Just Use Any: How to Win Colleagues & Influence Your Boss October 11, 2019 · Seattle, WA View slides TypeScript has won the hearts and minds of programmers all around the world. Unfortunately, your deadlines are due yesterday, your boss is unconvinced, and your team remains skeptical. What's a TypeScript enthusiast to do? Join me on a journey of self-discovery: we'll learn what it means to lead by influence and level up our effectiveness as engineers. Then, an exploration of the value to engineering and business brought about by type systems (with some math to prove it). To tie it all together, we'll explore this through the lens of real world stories from Netflix, where we use TypeScript to modernize filmmaking.",
+      "hasTranscript": false
+    },
+    {
+      "id": "40",
+      "num": 40,
+      "sectionId": "sec-4-early-career",
+      "title": "dotJS 2018 · Learning to Love Type Systems（2018-11-28，21 分钟）",
+      "originalTitle": "dotJS 2018 - Lauren Tan - Learning to Love Type Systems",
+      "channelName": "dotconferences",
+      "date": "2018-11-28",
+      "duration": "21 分钟",
+      "durationSeconds": 1260,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=cj07Fwzamy0",
+      "youtubeId": "cj07Fwzamy0",
+      "officialPageUrl": null,
+      "slidesUrl": "https://speakerdeck.com/poteto/dotjs-2018-learning-to-love-type-systems",
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "TypeScript",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "剖析 TypeScript、Flow 与 GraphQL 的端到端类型价值。",
+        "overview": "Lauren Tan 于 2018 年 11 月在巴黎 dotJS 登台分享类型系统入门实践。针对前端工程中频发的 undefined is not a function 等运行时错误，她以 TypeScript、Flow 和 GraphQL 为例，说明如何把类型检查从本地代码延伸至网络接口层。",
+        "keyPoints": [
+          "从降低线上故障率与提升开发者发布信心入手，务实拆解引入静态类型带来的直接工程收益。",
+          "以浅显方式讲解类型系统的核心思想，帮助习惯动态语言的 JavaScript 开发者跨过概念门槛。",
+          "探讨结合 GraphQL 在网络边界建立端到端类型约束的可能性，避免前后端数据结构脱节。"
+        ],
+        "topics": [
+          "TypeScript",
+          "Flow",
+          "GraphQL"
+        ],
+        "evidenceScope": "基于官方演讲简介与公开资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "40",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "41",
+      "num": 41,
+      "sectionId": "sec-4-early-career",
+      "title": "Reactathon 2018 · Swipe Left, Uncaught TypeError: Learning to Love Type Systems（2018-09-08，36 分钟）",
+      "originalTitle": "Lauren Tan - Swipe Left, Uncaught TypeError: Learning to Love Type Systems",
+      "channelName": "Real World React",
+      "date": "2018-09-08",
+      "duration": "36 分钟",
+      "durationSeconds": 2160,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=CPECnlUwk-c",
+      "youtubeId": "CPECnlUwk-c",
+      "officialPageUrl": null,
+      "slidesUrl": "https://speakerdeck.com/poteto/swipe-left-uncaught-typeerror-learning-to-love-type-systems",
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "React",
+        "TypeScript",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "面向 React 团队讲解如何用静态类型与 GraphQL 防御错误。",
+        "overview": "这是 Lauren Tan 在 2018 年 9 月旧金山 Reactathon 上发表的 36 分钟演讲，也是「Learning to Love Type Systems」系列的旧金山场次。演讲围绕如何减少生产环境中的运行时类型异常展开，引导 React 工程师理解并接纳类型系统。",
+        "keyPoints": [
+          "分析动态类型代码在大型 React 项目中引发线上故障与开发信心受挫的常见根源。",
+          "对比介绍 TypeScript 与 Flow 在静态校验上的实用能力，拆解类型系统的基础原理。",
+          "提出通过 GraphQL 将类型契约延伸至网络传输层，实现跨前后端的静态安全保障。"
+        ],
+        "topics": [
+          "React",
+          "TypeScript",
+          "GraphQL"
+        ],
+        "evidenceScope": "基于官方演讲简介与公开资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "41",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "42",
+      "num": 42,
+      "sectionId": "sec-4-early-career",
+      "title": "React Rally 2018 · Swipe Left, Uncaught TypeError: Learning to Love Type Systems（2018-08-17，30 分钟）",
+      "originalTitle": "Lauren Tan - Swipe Left, Uncaught TypeError: Learning to Love Type Systems",
+      "channelName": "ReactRally",
+      "date": "2018-08-17",
+      "duration": "30 分钟",
+      "durationSeconds": 1800,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=y3uXazpAdwo",
+      "youtubeId": "y3uXazpAdwo",
+      "officialPageUrl": null,
+      "slidesUrl": "https://speakerdeck.com/poteto/swipe-left-uncaught-typeerror-learning-to-love-type-systems",
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "React",
+        "TypeScript",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "阐释 TypeScript、Flow 与 GraphQL 如何减少线上故障。",
+        "overview": "2018 年 8 月在盐湖城 React Rally 2018 上，Lauren Tan 首次带来「Learning to Love Type Systems」主题演讲。面对日常开发中反复出现的 Uncaught TypeError，她系统介绍了如何在 React 应用中引入静态类型与网络层类型约束。",
+        "keyPoints": [
+          "直面动态 JavaScript 代码频繁把类型错误带入生产环境的痛点，说明类型检查对研发节奏的保护作用。",
+          "循序渐进地介绍类型系统的核心心智模型，展示 TypeScript 与 Flow 在日常编码中的收益。",
+          "结合 GraphQL 的 Schema 类型体系，说明如何把静态类型保护扩展到客户端与服务端通信边界。"
+        ],
+        "topics": [
+          "React",
+          "TypeScript",
+          "Flow",
+          "GraphQL"
+        ],
+        "evidenceScope": "基于官方演讲简介与公开资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "42",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "43",
+      "num": 43,
+      "sectionId": "sec-4-early-career",
+      "title": "RubyConf AU 2018 · Building the World's Largest Studio at Netflix（2018-03-08，32 分钟）",
+      "originalTitle": "Lauren Tan - Building the World's Largest Studio at Netflix",
+      "channelName": "Ruby Australia",
+      "date": "2018-03-08",
+      "duration": "32 分钟",
+      "durationSeconds": 1920,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=5_Xj7okmauc",
+      "youtubeId": "5_Xj7okmauc",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": "https://www.no.lol/speaking/2018/rubyconf/",
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Netflix",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "介绍 Netflix 如何用 Ruby 支撑数十亿美元原创内容的制片系统。",
+        "overview": "在 2018 年 3 月悉尼 RubyConf AU 大会上，时任 Netflix 工程师的 Lauren Tan 分享了公司从 DVD 邮寄、流媒体播放迈向原创内容制作阶段的工程故事。演讲聚焦流媒体幕后的 Studio 内部平台，解释 Ruby 如何在高投入的影视制片业务中发挥作用。",
+        "keyPoints": [
+          "介绍 Netflix 业务重心向原创影视制作延伸后，内部制片与内容管理团队面临的工程挑战。",
+          "说明支撑数十亿美元级原创内容立项、拍摄与制作协同的幕后系统如何选型并运用 Ruby 技术栈。",
+          "展现 Ruby 在高复杂度企业内部工具与工作流支撑场景中的开发效率与长期可维护性价值。"
+        ],
+        "topics": [
+          "Ruby",
+          "Netflix",
+          "Studio Engineering"
+        ],
+        "evidenceScope": "基于官方演讲简介与公开资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "43",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "44",
+      "num": 44,
+      "sectionId": "sec-4-early-career",
+      "title": "Code Europe 2017 · Monoliths to Services with Elixir & Phoenix（2017-05-25，52 分钟）",
+      "originalTitle": "Monoliths to Services with Elixir and Phoenix - lecture by Lauren Tan - Code Europe Spring 2017",
+      "channelName": "Code Europe",
+      "date": "2017-05-25",
+      "duration": "52 分钟",
+      "durationSeconds": 3120,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=g2ATsmnkjbs",
+      "youtubeId": "g2ATsmnkjbs",
+      "officialPageUrl": null,
+      "slidesUrl": "https://speakerdeck.com/poteto/codeeurope-2017-monoliths-to-services-with-elixir-and-phoenix",
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Elixir",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "介绍用 Elixir 与 Phoenix 拆分单体应用的架构实践。",
+        "overview": "Lauren Tan 于 2017 年 5 月在波兰 Code Europe 大会发表这场 52 分钟的中级技术演讲。针对单体应用向微服务架构演进过程中常见的拆分复杂度与运维痛苦，她阐述了 Elixir 与 Phoenix 如何依托 Erlang VM（BEAM）降低服务化迁移成本。",
+        "keyPoints": [
+          "剖析单体应用拆分为微服务时在代码组织、边界隔离与部署协作上的现实难点。",
+          "演示如何利用 Elixir Umbrella 应用结构在单一代码仓库内清晰划分并管理多个独立服务。",
+          "说明 Phoenix 框架结合 Erlang VM（BEAM）的并发与容错特性，如何提升服务端开发的工程效率。"
+        ],
+        "topics": [
+          "Elixir",
+          "Phoenix",
+          "Microservices",
+          "BEAM"
+        ],
+        "evidenceScope": "基于官方演讲简介与公开资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "44",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "45",
+      "num": 45,
+      "sectionId": "sec-4-early-career",
+      "title": "EmberConf 2017 · Confessions of an Ember Addon Author（2017-03-29，33 分钟）",
+      "originalTitle": "EmberConf 2017: Confessions of an Ember Addon Author by Lauren Elizabeth Tan",
+      "channelName": "Ember Videos",
+      "date": "2017-03-29",
+      "duration": "33 分钟",
+      "durationSeconds": 1980,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=ln_DvmQsvis",
+      "youtubeId": "ln_DvmQsvis",
+      "officialPageUrl": null,
+      "slidesUrl": "https://speakerdeck.com/poteto/emberconf-2017-confessions-of-an-ember-addon-author",
+      "nololUrl": "https://www.no.lol/speaking/2017/emberconf/",
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Ember",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "分享编写高质量 Ember Addon 的实战经验与维护最佳实践。",
+        "overview": "在 2017 年 3 月波特兰 EmberConf 上，已开源多款热门插件的 Lauren Tan 以插件作者视角带来分享。Ember 生态允许开发者用单条命令接入成熟插件，演讲梳理了普通业务开发者跨越门槛、维护高质量公共 Addon 的实用准则。",
+        "keyPoints": [
+          "阐述 Ember Addon 机制如何将重复的复杂功能沉淀为可单命令复用的标准化社区资产。",
+          "分享从业务项目抽离通用代码、设计插件 API 边界以及编写可靠测试的实战经验与技巧。",
+          "结合自身维护多个社区插件的心得，总结维持插件生态健康与向后兼容的常见注意事项。"
+        ],
+        "topics": [
+          "Ember.js",
+          "Ember Addons",
+          "Open Source"
+        ],
+        "evidenceScope": "基于官方演讲简介与公开资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "45",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "46",
+      "num": 46,
+      "sectionId": "sec-4-early-career",
+      "title": "Erlang & Elixir Factory 2017 · From Front End to Full Stack with Elixir & Phoenix（2017-03-23，43 分钟）",
+      "originalTitle": "From Front End to Full Stack with Elixir & Phoenix - Lauren Tan",
+      "channelName": "Erlang Solutions",
+      "date": "2017-03-23",
+      "duration": "43 分钟",
+      "durationSeconds": 2580,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=zlZdOwAWcbo",
+      "youtubeId": "zlZdOwAWcbo",
+      "officialPageUrl": null,
+      "slidesUrl": "https://speakerdeck.com/poteto/elixirconf-2016-from-front-end-to-full-stack-with-elixir-and-phoenix",
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Elixir",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "分享前端工程师借助 Elixir 与 Phoenix 转型全栈的实战经验。",
+        "overview": "2017 年 3 月在旧金山 Erlang & Elixir Factory 大会上，Lauren Tan 回顾了自己从自学设计师、前端开发进一步走向全栈开发的历程。基于从零构建一套高测试覆盖率 Phoenix API 的实战，她向初学者介绍了如何切换至函数式「Elixir 思维」。",
+        "keyPoints": [
+          "讲述前端背景开发者跨越面向对象思维惯性、避免把 OOP 习惯生搬硬套进 Elixir 的转型过程。",
+          "解析 Phoenix 与 Elixir 中 Plugs 中间件管道的核心机制，展示其组合请求处理流程的简洁性。",
+          "总结从零搭建 Phoenix API 时的测试策略与可维护性经验，降低前端开发者涉足后端的心理门槛。"
+        ],
+        "topics": [
+          "Elixir",
+          "Phoenix",
+          "Full Stack"
+        ],
+        "evidenceScope": "基于官方演讲简介与公开资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "46",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "47",
+      "num": 47,
+      "sectionId": "sec-4-early-career",
+      "title": "ElixirConf 2016 · From Front End to Full Stack with Elixir and Phoenix（2016-09-02，34 分钟）",
+      "originalTitle": "ElixirConf 2016 - From Front End to Full Stack with Elixir and Phoenix by Lauren Tan",
+      "channelName": "Confreaks",
+      "date": "2016-09-02",
+      "duration": "34 分钟",
+      "durationSeconds": 2040,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=r4ulu8wo_GI",
+      "youtubeId": "r4ulu8wo_GI",
+      "officialPageUrl": null,
+      "slidesUrl": "https://speakerdeck.com/poteto/elixirconf-2016-from-front-end-to-full-stack-with-elixir-and-phoenix",
+      "nololUrl": "https://www.no.lol/speaking/2016/elixirconf/",
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Elixir",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "从前端视角讲述用 Elixir 与 Phoenix 构建全栈 API。",
+        "overview": "这是 Lauren Tan 于 2016 年 9 月在奥兰多 ElixirConf 首次发表的同名入门向演讲。她结合自己从零学习后端并交付完整 Phoenix API 的亲身经历，拆解前端工程师向 Elixir 与函数式后端过渡时最容易遇到的思维障碍与应对方法。",
+        "keyPoints": [
+          "对比传统前端与面向对象开发经验，说明在 Elixir 中遵循不可变数据与纯函数思维的重要性。",
+          "通过真实 API 构建案例，演示如何使用 Plugs 组织清晰可组合的服务端请求生命周期。",
+          "介绍面向 Phoenix 应用的实用测试方法，帮助初次接触后端的工程师建立可靠交付习惯。"
+        ],
+        "topics": [
+          "Elixir",
+          "Phoenix",
+          "Full Stack"
+        ],
+        "evidenceScope": "基于官方演讲简介与公开资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "47",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "48",
+      "num": 48,
+      "sectionId": "sec-4-early-career",
+      "title": "个人 Twitch 编程直播存档｜ember and chill #programming（2016-09-06，117 分钟）",
+      "originalTitle": "ember and chill #programming",
+      "channelName": "Lauren Tan",
+      "date": "2016-09-06",
+      "duration": "117 分钟",
+      "durationSeconds": 7020,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=di0YvHNhAk8",
+      "youtubeId": "di0YvHNhAk8",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Ember",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "2016 年 Twitch 直播存档，记录 Ember.js 实时编码。",
+        "overview": "这是 Lauren Tan 于 2016 年 9 月在个人频道上传的 Twitch 编程直播录像，全长 117 分钟。视频记录了她在活跃于 Ember.js 社区期间进行日常实时编码的过程，目前公开资料仅保留标题与频道信息，无逐字稿或具体议题目录。",
+        "keyPoints": [
+          "视频时长接近两小时，属于未经剪辑的实时编程直播存档，体现早期开源与日常开发工作状态。",
+          "录制时间处于她密集贡献 Ember.js 插件并撰写技术演讲的 2016 年秋季。",
+          "因缺少字幕、逐字稿与公开简介，具体涉及的代码仓库或调试细节尚待补充转写后核实。"
+        ],
+        "topics": [
+          "Ember.js",
+          "Live Coding",
+          "Twitch"
+        ],
+        "evidenceScope": "基于 YouTube 标题与公开资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "48",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "49",
+      "num": 49,
+      "sectionId": "sec-4-early-career",
+      "title": "EmberCamp London 2016 · I Can Write My App with No Handlebars（2016-07-12，27 分钟）",
+      "originalTitle": "EmberCamp London 2016: I Can Write My App with No Handlebars by Lauren Tan",
+      "channelName": "Ember Videos",
+      "date": "2016-07-12",
+      "duration": "27 分钟",
+      "durationSeconds": 1620,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=ZpM4cV7rfj0",
+      "youtubeId": "ZpM4cV7rfj0",
+      "officialPageUrl": null,
+      "slidesUrl": "https://speakerdeck.com/poteto/embercamp-2016-i-can-write-my-app-with-no-handlebars-declarative-templating-in-ember",
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Ember",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "解析如何用 Helper 与关键字增强 Ember.js 声明式模板。",
+        "overview": "Lauren Tan 于 2016 年 7 月在伦敦 EmberCamp 发表该演讲，围绕 Ember.js 的 Handlebars 模板层展开。她将 Handlebars 视作一种精简的声明式语言，说明如何借助关键字、Helper 与组件扩展模板词汇，让界面意图表达得更清晰。",
+        "keyPoints": [
+          "将 Ember 中的 Handlebars 定位为贴近 Lisp 风格的受限声明式 UI 语言，而非普通字符串拼接模板。",
+          "展示内置关键字、Helper 与组件原语如何逐层扩展模板表达能力，减少冗余的控制器或计算属性胶水代码。",
+          "总结自定义 Helper 的设计原则与常见反模式，强调以克制、可读的风格编写声明式模板逻辑。"
+        ],
+        "topics": [
+          "Ember.js",
+          "Handlebars",
+          "Declarative UI"
+        ],
+        "evidenceScope": "基于官方演讲简介与公开资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "49",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "50",
+      "num": 50,
+      "sectionId": "sec-4-early-career",
+      "title": "EmberConf 2016 · Idiomatic Ember: Sweet Spot of Performance & Productivity（2016-03-30，29 分钟）",
+      "originalTitle": "EmberConf 2016: Idiomatic Ember: Sweet Spot of Performance and Productivity by Lauren Elizabeth Tan",
+      "channelName": "Ember Videos",
+      "date": "2016-03-30",
+      "duration": "29 分钟",
+      "durationSeconds": 1740,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=lP9ap-AKBAM",
+      "youtubeId": "lP9ap-AKBAM",
+      "officialPageUrl": null,
+      "slidesUrl": "https://speakerdeck.com/poteto/emberconf-2016-idiomatic-ember-finding-the-sweet-spot-of-performance-and-productivity",
+      "nololUrl": "https://www.no.lol/speaking/2016/emberconf/",
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Ember",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "梳理 Ember 2.0 惯用架构模式，平衡开发效率与渲染性能。",
+        "overview": "在 2016 年 3 月波特兰 EmberConf 上，Lauren Tan 针对 Ember 2.0 发布后 1.x 时代旧经验失效的转型期痛点发表演讲。她引入 React 与 Flux 社区的启发，以「Data Down, Actions Up」为核心，重新定义兼顾性能与效率的现代 Ember 写法。",
+        "keyPoints": [
+          "指出 Ember 2.0 范式升级后需要淘汰的 1.x 常见反模式，确立「数据向下流、动作向上传」单向数据流规范。",
+          "探讨函数式编程思想与游戏渲染引擎架构如何启发前端组件拆分与状态更新设计。",
+          "结合 Ember 后续演进路线，说明如何在团队开发效率与界面渲染性能之间找到工程平衡点。"
+        ],
+        "topics": [
+          "Ember.js",
+          "Data Flow",
+          "Architecture"
+        ],
+        "evidenceScope": "基于官方演讲简介与公开资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "50",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "51",
+      "num": 51,
+      "sectionId": "sec-4-early-career",
+      "title": "Global Ember Meetup · Component Best Practices by Lauren Tan（个人频道，2015-12-05，52 分钟）",
+      "originalTitle": "Global Ember Meetup – Component Best Practices by Lauren Tan",
+      "channelName": "Lauren Tan",
+      "date": "2015-12-05",
+      "duration": "52 分钟",
+      "durationSeconds": 3120,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=9fcH61sRb7w",
+      "youtubeId": "9fcH61sRb7w",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Ember",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "系统梳理 Ember.js 组件最佳实践，涵盖单向数据流与常见反模式。",
+        "overview": "2015 年 12 月，作为 Global Ember Meetup 联合发起人与组织者之一，Lauren Tan 在线上社区聚会分享了她广受关注的「Component Best Practices」专题。演讲结合同名开源指南，帮助开发者在 Ember 2.0 组件化转型期规避状态管理陷阱。",
+        "keyPoints": [
+          "倡导「Data Down, Actions Up」单向数据流与 Closure Actions 闭包动作，替代容易引发状态混乱的双向绑定。",
+          "警示在组件原型上直接定义可变对象或数组默认值、滥用 Observer 监听器以及遗漏生命周期 _super 调用等反模式。",
+          "介绍以 Service 支撑共享状态的组件设计模式，并强调在无需复杂状态时优先选用轻量的模板 Helper。"
+        ],
+        "topics": [
+          "Ember.js",
+          "Components",
+          "Best Practices"
+        ],
+        "evidenceScope": "基于 YouTube 标题与公开会议资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "51",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "52",
+      "num": 52,
+      "sectionId": "sec-4-early-career",
+      "title": "EmberConf 2015 · Ambitious UX for Ambitious Apps（2015-03-03，26 分钟）",
+      "originalTitle": "EMBERCONF 2015 - AMBITIOUS UX FOR AMBITIOUS APPS",
+      "channelName": "Confreaks",
+      "date": "2015-03-03",
+      "duration": "26 分钟",
+      "durationSeconds": 1560,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=TlU0m18Pr-Y",
+      "youtubeId": "TlU0m18Pr-Y",
+      "officialPageUrl": null,
+      "slidesUrl": "https://speakerdeck.com/poteto/emberconf-2015-ambitious-ux-for-ambitious-apps",
+      "nololUrl": "https://www.no.lol/speaking/2015/emberconf/",
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Ember",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "借助 Ember 响应式组件摆脱繁琐 DOM 操作，聚焦产品交互体验。",
+        "overview": "这是 Lauren Tan 于 2015 年 3 月在 EmberConf 发表的早期代表演讲。针对传统 Web 开发中反复与 DOM 状态纠缠导致难以打磨体验的困境，她展示了如何利用 Ember 的响应式界面能力把精力重新放回产品交互细节上。",
+        "keyPoints": [
+          "对比手动操作 DOM 与声明式响应式 UI 的差异，说明框架接管状态同步后对体验打磨的解放作用。",
+          "演示如何构建高复用度、接口清晰的 Ember 组件，让不擅长编程的设计师也能直接组合使用。",
+          "列举可在复杂 Web 应用中落地的微交互与体验细节设计，向桌面端应用的交互水准看齐。"
+        ],
+        "topics": [
+          "Ember.js",
+          "UX",
+          "Reactive UI"
+        ],
+        "evidenceScope": "基于官方演讲简介与公开资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "52",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    },
+    {
+      "id": "53",
+      "num": 53,
+      "sectionId": "sec-4-early-career",
+      "title": "Hanselminutes 播客访谈｜Ambitious UX and Ambitious Apps with Ember and Lauren Tan（YouTube 版，33 分钟）",
+      "originalTitle": "Ambitious UX and Ambitious Apps with Ember and Lauren Tan",
+      "channelName": "Scott Hanselman",
+      "date": "",
+      "duration": "33 分钟",
+      "durationSeconds": 1980,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=MGx-2d72SRY",
+      "youtubeId": "MGx-2d72SRY",
+      "officialPageUrl": "https://www.hanselminutes.com/516/ambitious-ux-and-ambitious-apps-with-ember-and-lauren-tan",
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [
+        {
+          "label": "播客官网",
+          "url": "https://www.hanselminutes.com/516/ambitious-ux-and-ambitious-apps-with-ember-and-lauren-tan"
+        }
+      ],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "Ember",
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "深度对谈 Ember.js 工程哲学、单向数据流与平滑演进机制。",
+        "overview": "在第 516 期 Hanselminutes 播客中，Scott Hanselman 与时任 DockYard 高级开发者的 Lauren Tan 展开 33 分钟长谈，承接她 2015 年 EmberConf 演讲并预告 2016 年「Idiomatic Ember」主题。两人围绕约定优于配置、单向数据流与前端框架碎片化倦怠，系统讨论了 Ember 如何支撑桌面级体验的大型应用。",
+        "keyPoints": [
+          "用电子表格单元格联动类比响应式 UI 与单向数据流，指出应用开发约 80% 的难点在于提前梳理数据结构与流向。",
+          "披露 Ember 1.13 将模板引擎替换为类 React 虚拟 DOM 思路的 Glimmer 渲染器时实现了完全向后兼容，且 Glimmer 2 正采用 TypeScript 重写。",
+          "回应框架体积与碎片化争议，说明 Ember CLI 内置 Babel、Broccoli 与近 2000 个社区插件能省去初创团队自研胶水代码的时间，同时框架已将路由、Promise 与 CLI 等核心组件抽离供 React 与 Angular 复用。",
+          "列举 Twitch、Vine、Heroku、Apple Music 与 Netflix 等生产案例，并介绍借鉴 Rust 的公开 RFC 治理流程与友好社区文化。"
+        ],
+        "topics": [
+          "Ember.js",
+          "Glimmer",
+          "Architecture",
+          "Podcast"
+        ],
+        "evidenceScope": "基于完整逐字稿"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "53",
+        "sourceType": "youtube_caption",
+        "sourceLabel": "YouTube 官方页面字幕",
+        "sourceUrl": "https://www.youtube.com/watch?v=MGx-2d72SRY",
+        "language": "en",
+        "wordCount": 6244,
+        "segmentCount": 46,
+        "file": "data/transcripts/53.json"
+      },
+      "hasTranscript": true
+    },
+    {
+      "id": "54",
+      "num": 54,
+      "sectionId": "sec-4-early-career",
+      "title": "Java 官方频道访谈｜Community Cast with Lauren Tan（以旧网名 @sugarpirate_ 受访，2016-11-28，4 分钟）",
+      "originalTitle": "Community Cast with Lauren Tan",
+      "channelName": "Java",
+      "date": "2016-11-28",
+      "duration": "4 分钟",
+      "durationSeconds": 240,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=SNk4R-eFwmw",
+      "youtubeId": "SNk4R-eFwmw",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "YouTube"
+      ],
+      "isFeatured": false,
+      "summary": {
+        "tldr": "Øredev 会场短访，对比欧美技术大会氛围并谈跨栈交流。",
+        "overview": "这是 Heather VanCura 在瑞典 Øredev 开发者大会现场为 Java 官方频道录制的 4 分钟社区短访，Lauren Tan 当时以旧网名 @sugarpirate_ 受访。访谈回顾了她首次赴欧洲技术大会演讲的感受，并分享了对多技术栈融合会议价值的看法。",
+        "keyPoints": [
+          "交流首次参加欧洲技术会议的体验，对比瑞典 Øredev 与美国本土技术大会在组织与参会氛围上的差异。",
+          "肯定 Øredev 汇聚不同语言与技术方向的多学科定位，认为跨领域交流有助于跳出单一技术栈回音室。",
+          "谈及大会现场的响应式编程 Rx 等相关议题，呼应她同期在前端生态中对声明式与响应式思路的关注。"
+        ],
+        "topics": [
+          "Community",
+          "Øredev",
+          "Interview"
+        ],
+        "evidenceScope": "基于 YouTube 标题与公开会议资料整理"
+      },
+      "transcript": {
+        "status": "pending_yt_gate",
+        "refId": "54",
+        "sourceType": "none",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "language": "en",
+        "wordCount": 0,
+        "segmentCount": 0,
+        "file": null
+      },
+      "hasTranscript": false
+    }
+  ]
+}

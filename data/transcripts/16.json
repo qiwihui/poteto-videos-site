@@ -1,0 +1,35 @@
+{
+  "id": "16",
+  "title": "用 /sharpen 与 /in-your-own-words 让 Grok Bot 制作游戏音乐讲解视频（@poteto X 教程，2026-11-08）",
+  "language": "en",
+  "sourceType": "x_post_silent_demo",
+  "sourceLabel": "X 原帖正文说明（纯配乐演示视频，无人声旁白）",
+  "sourceUrl": "https://x.com/poteto/status/2119313621188849806",
+  "wordCount": 126,
+  "paragraphs": [
+    {
+      "start": "0:00",
+      "startSec": 0,
+      "end": "",
+      "text": "i asked grok bot to make a video about how the music in http://tibo.dog was made! i started by clumsily describing something i wanted (i have 0 experience making music): gameboyish music, seamlessly transitioning between variations of a main melody like another game i had played (genshin)"
+    },
+    {
+      "start": "0:00",
+      "startSec": 0,
+      "end": "",
+      "text": "one prompt i tried that helped me communicate my goal better was telling bot \"i lack the vocabulary to describe what i want\" and using the /sharpen skill from pstack. then the /in-your-own-words skill helped me confirm whether or not it understood what i was trying to say"
+    },
+    {
+      "start": "0:00",
+      "startSec": 0,
+      "end": "",
+      "text": "i also used this same trick when making this video, so my agent produced a storyboard and animatic before working on the full thing"
+    },
+    {
+      "start": "0:00",
+      "startSec": 0,
+      "end": "",
+      "text": "knowing the right words is very powerful"
+    }
+  ]
+}

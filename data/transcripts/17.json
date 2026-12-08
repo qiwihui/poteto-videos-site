@@ -1,0 +1,23 @@
+{
+  "id": "17",
+  "title": "如何向 Grok Bot / Cursor 提交自定义插件（@poteto X 演示视频，2026-10-15）",
+  "language": "en",
+  "sourceType": "x_post_silent_demo",
+  "sourceLabel": "X 原帖正文说明（无音轨演示视频）",
+  "sourceUrl": "https://x.com/poteto/status/2110840796954202186",
+  "wordCount": 16,
+  "paragraphs": [
+    {
+      "start": "0:00",
+      "startSec": 0,
+      "end": "",
+      "text": "did you know you can submit Grok Bot (and Grok, Cursor) plugins? submit them here!"
+    },
+    {
+      "start": "0:00",
+      "startSec": 0,
+      "end": "",
+      "text": "https://x.ai/bot/marketplace/submit-a-plugin"
+    }
+  ]
+}

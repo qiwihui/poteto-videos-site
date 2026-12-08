@@ -1,0 +1,23 @@
+{
+  "id": "18",
+  "title": "用 Cursor Projects 整理侧边栏与多 Agent 上下文协同技巧（@poteto X 教程，2026-09-10）",
+  "language": "en",
+  "sourceType": "x_post_silent_demo",
+  "sourceLabel": "X 原帖正文说明（无音轨演示视频）",
+  "sourceUrl": "https://x.com/poteto/status/2098186080839475568",
+  "wordCount": 82,
+  "paragraphs": [
+    {
+      "start": "0:00",
+      "startSec": 0,
+      "end": "",
+      "text": "clean up your sidebar!\none tip I have is that you can think of Projects in cursor like a special folder for your chats! a coordinator agent supervises all the agents inside of the project, and you can drag in existing chats from your sidebar into the project"
+    },
+    {
+      "start": "0:00",
+      "startSec": 0,
+      "end": "",
+      "text": "if you have many related chats scattered everywhere, consider moving them into a project! even completed agents can be dragged in - it's a great source of context for the rest of your project"
+    }
+  ]
+}

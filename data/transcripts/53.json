@@ -1,0 +1,287 @@
+{
+  "id": "53",
+  "title": "Hanselminutes 播客访谈｜Ambitious UX and Ambitious Apps with Ember and Lauren Tan（YouTube 版，33 分钟）",
+  "language": "en",
+  "sourceType": "youtube_caption",
+  "sourceLabel": "YouTube 官方页面字幕",
+  "sourceUrl": "https://www.youtube.com/watch?v=MGx-2d72SRY",
+  "wordCount": 6244,
+  "paragraphs": [
+    {
+      "start": "0:00",
+      "startSec": 0,
+      "end": "0:53",
+      "text": "hi this is Scott I really appreciate our sponsors because they make the show possible Today's Show is sponsored by developer Express become a UI superhero with Dev Express controls and libraries deliver elegant. net solutions that address customer needs today by leveraging your existing knowledge you can build next generation touch enabled solutions for tomorrow you can download your free 30-day trial at dx. Hansel minutes.com that's DX . hansome minutes.com [Music] from Hansel minutes.com it's Hansel minutes a weekly discussion with web developer and technologist Scott Hanselman this is Lawrence Ryan announcing show number 516 in this episode Scott talks with Lauren tan a senior developer at"
+    },
+    {
+      "start": "1:02",
+      "startSec": 62,
+      "end": "1:44",
+      "text": "dockyard about the Ember framework hi this is Scott hansome and this is another episode of hansome minutes today I'm talking with Lauren tan she's a senior developer at dockyard and an an expert on Ember how are you I'm very good thank you so you did a great talk at Ember conf about ambitious ux for ambitious apps and I I really like that word ambitious like what what made you pick that word so I've been working with um Ember as a technology for almost two years now and what really drew me to the framework um from the beginning was its uh philosophy of convention over configurations and it's really really strong Community MH so the benefits of using a framework like ember mean that"
+    },
+    {
+      "start": "1:53",
+      "startSec": 113,
+      "end": "2:28",
+      "text": "um you no longer need to work with um a regular web development like uh in a very imperative fashion because in the past you know um with web development it was very much uh where you were playing around with elements in the the Dom you had to think about event lenars and stuff like that and it was very imperative and not at all a very enjoyable ergonomic developer uh ergonomics ergonomics is another interesting word you know I think about ergonomics in the context of like being friendly to my wrist or to my to my back but what do we mean when we think about ergonomics in the context of how it feels to use a development platform so with Ember it pretty much takes away a"
+    },
+    {
+      "start": "2:35",
+      "startSec": 155,
+      "end": "3:16",
+      "text": "lot of the overhead and the the not I would say the nitty-gritty decisions that don't really add any value to the product You're Building um and and and back to your first question um this this this uh ergonomics and the fact that the community is so strong and the tooling is so strong in Ember that it really allows you to focus on building ambitious user experiences that aren't just about you know like displaying form um reacting to stuff like that uh it's very much about you know bringing uh the user experience to a level that typically is seen in a desktop application I think that like even even in desktop apps I think we find ourselves so often like you said the you you said the word imperative you know you click a drop down and you set some"
+    },
+    {
+      "start": "3:23",
+      "startSec": 203,
+      "end": "3:56",
+      "text": "Boolean somewhere some flag that you have to then maintain the state of and then your app gets bigger and bigger and bigger and dependent on all these flags and you're spending a lot of time juggling State and not thinking about whether the experience is a good one correct um so Ember basically tries to get as much uh out of the way as possible so that you know you can focus on uh not trying to manipulate divs like you mentioned um like worrying about internal state but instead and has a very strong philosophy on um data flow uh that lets you build uh very reactive user interfaces that you won't normally get with uh a v Vana JavaScript or jQuery application and in my talk I describe uh"
+    },
+    {
+      "start": "4:05",
+      "startSec": 245,
+      "end": "4:37",
+      "text": "reactive user uh interfaces as things that are I guess the best analogy for that would be something like an Excel spreadsheet where you have uh two cells uh one cell uh the third cell being a function that uh you know adds the value of the first cell with the second cell now it's reactive in the sense that if you update a value in the first input you know it updates the function as well if the sum of those two c mhm uh you don't have you don't have to think about all right now that this thing has changed on this one uh Dom element I need to go update the next thing uh and then that which is a it's just the much more imperative approach with amember"
+    },
+    {
+      "start": "4:44",
+      "startSec": 284,
+      "end": "5:16",
+      "text": "with data binding with data flow uh oneway data flow you can abstract these costs away and basically um building reactive UI becomes I wouldn't say trivial but it becomes um a lot easier and it's it's some if it's if it's it's good for the developer you know if you're more likely to enjoy working in the application and build these features that your users want mhm yeah it not only makes it possible but like like it makes it possible like I wonder how you would write something like that without some of the concepts behind reactive programming I think it would become quite a tangled mess to do it you know the oldfashioned way yeah exactly definitely agreed with that so this idea of of reactive programming isn't"
+    },
+    {
+      "start": "5:24",
+      "startSec": 324,
+      "end": "6:07",
+      "text": "particularly uh a new one but is the way that ember thinks about it uh new uh no I wouldn't say ember's um philosophy on reactive user interfaces is new MH um in fact Ember one of the core strengths of Ember is that it draws a lot of inspiration from um a lot of the other popular Frameworks for example uh react when it first was launched um everyone was very excited about um its virtual Dom defin strategy which essentially means uh you compare uh react builds up a virtual representation of the Dom all the elements on the screen and then it Compares that with the actual Dom and only makes the changes that uh are necessary so this this gives you a lot of performance uh and speed and it's also quite a nice uh experience writing code like that um and"
+    },
+    {
+      "start": "6:16",
+      "startSec": 376,
+      "end": "6:56",
+      "text": "one of the core strings of Ember is that because the tooling is so strong and um there's this whole concept of con Convention of a configuration um in in Ember 1.1 uh 1.13 we actually changed the rendering engine from the old school string based uh templating engine into something very similar to react and this was all done uh with complete 100% backwards compatibility no other framework can actually uh claim make such a claim where it you know all the releasers are 100% backwards compatible there's a very clear uh commitment to semantic versioning and a very clear path for upgrading wow so they like they swapped out a fundamental you know organ or body part and and put it back in and while the patient was still alive and it"
+    },
+    {
+      "start": "7:04",
+      "startSec": 424,
+      "end": "7:37",
+      "text": "still works and nobody noticed yeah so a lot of like one of the complaints I hear a lot with Ember is that it's such a monolithic framework you know like oh it's so big but the the truth is Ember is Big because it has already made a lot of the important decisions for you if you were to build your own ad hoc framework which is something I probably wouldn't advise um you would have to spend before you could even write a line of code you would have to spend like weeks thinking about oh what kind of build pipeline should I use um should I use promises should I use this Library should I use that library and you end up you end up spending so much time writing glue code for your for your application and then now you have to maintain your"
+    },
+    {
+      "start": "7:45",
+      "startSec": 465,
+      "end": "8:18",
+      "text": "own framework um instead of having a tool like Ember which lets you out basically Outsource those decisions to the community and you can always be sure that those decisions are not taken lightly they're all good decisions and GR components to the framework so it sounds like you're a fan of what we would call an opinionated framework like you want in a a framework to you know kind of Slam its fist on the ground and say I think this is important we're doing it like this as opposed to Frameworks that are really just collections of functions that you can use any way that makes you happy like there's value in opinion there's definitely value in opinion um but I would also say like you know it's important to choose the right tool for the job mhm uh Ember is really great for"
+    },
+    {
+      "start": "8:25",
+      "startSec": 505,
+      "end": "8:58",
+      "text": "building like uh in my talk ambitious applications where um com like common use cases are dashboard or you know like big applications that aren't just marketing websites um those sorts of use cases are really great for Ember MH um so do you think that I heard uh someone say once that that you know in this kind of like this epic battle between Ember and angular you know there's always this perception that like there can be only one when there really can be actually many exactly that uh that amember is finding a lot of people excited about it inside of Enterprises and like you said dashboards and things like that so it may be uh bigger than we think it is it's just not that large large public"
+    },
+    {
+      "start": "9:06",
+      "startSec": 546,
+      "end": "9:47",
+      "text": "websites are using it as much as or maybe it's not as loud as some of the other Frameworks do you find that to be the case um I would actually disagree with that so I'm known to a lot of people actually Ember works on a huge amount of we uh public facing websites I could just list a few um pleas some of the biggest ones are twitch twitch uh which is like a streaming site for video games that runs on an ember application which faces users um Vine which is an application yeah Vine the web app for Vine is also built on Ember Yahoo uses Ember internally Heroku uh which is the platform as a service uh company they also use Ember for their dashboards and there's so many more apple apple music is actually in in Ember um Travis bule"
+    },
+    {
+      "start": "9:58",
+      "startSec": 598,
+      "end": "10:29",
+      "text": "ghost Netflix wow I could name a whole list of big big CL uh companies that use Ember so why do you think that there's that perception that that ember's like you know second or or not first you know in the in the in the contest here or is there really a contest is it is it good that we should have five or six really good Frameworks and we just picked the ones I definitely agree I mean um react alone has given Ember so much um opportunity for uh cross idea pollination angler has you know like all the Frameworks B basically have borrowed it from each other and this has only meant competition is good with with the Frameworks um some people are a bit turned off by all these Frameworks"
+    },
+    {
+      "start": "10:38",
+      "startSec": 638,
+      "end": "11:09",
+      "text": "coming up and every day you'll see someone write another JavaScript hype fatigue post like oh there's so many Fram so much stuff to do with JavaScript I'm overwhelmed I don't know what to do but the reality is Ember is so popular because um it takes the best practices from all these different approaches and it and integrates them in such a way that you can use them without having to you know C together your own ad hoc framework so I would say that ember is like it's just a really great uh tool for um building ambitious applications once again you know I I I have a talk I do on JavaScript and I talk about how funny I think it is that when someone does a startup that the first thing"
+    },
+    {
+      "start": "11:17",
+      "startSec": 677,
+      "end": "11:47",
+      "text": "they're going to do is say all right we're going to we're going to make a uber compete but first we need to write our own JavaScript framework from scratch why do people feel they need to do that I think I think fundamentally quite an exciting thing to build your own framework it's it's it feels a lot it feels very exciting as a developer it's like oh you know I'm going to build this awesome thing that I will maintain and it's going to be perfect because it's going to be made up of micr libraries um I mean there there's definitely benefits to that but at the same time it also means that um you know now you're the sole source of maintaining that ad hoc framework and I"
+    },
+    {
+      "start": "11:54",
+      "startSec": 714,
+      "end": "12:24",
+      "text": "think a lot of people get too excited with the thoughts of you know oh which parts of uh which micro Library should I use should I use this routing framework should I use a promises Library which Library should I use you you get um so caught up in all the hype with um new technologies like react and Redux and flux and like a million other new new things mhm all the shiny things that you kind of lose track and you get too caught up with just trying to make a really cool framework uh but then that comes at a cost of ignoring like your actual application you know you spend weeks deciding on a buil tool without actually writing a line of business code"
+    },
+    {
+      "start": "12:32",
+      "startSec": 752,
+      "end": "13:05",
+      "text": "which you should be focusing as a startup right that's the core thing you want to prove not really about this framework you can Cobble together do you so you you mentioned fatigue uh I've also had people talk about like Library fatigue like in order to get you know before I can get my text boxes up on the screen I've brought in you know 50 libraries or 150 libraries from from npm you know does a does an ember app does it have to be uh a huge pile of libraries or can you get a lot done with with minimal you know third party stuff so ERS um I mentioned earlier that ember has a really strong community in tooling one of these tools is called um Ember"
+    },
+    {
+      "start": "13:12",
+      "startSec": 792,
+      "end": "13:47",
+      "text": "CLI which is the Ember command line interface tool um that's a really great tool because it um it also the CLI also um adheres to this convention over configuration philosophy just like the framework which means that um as a result um we actually have um add-ons that can be very easily installed into an application so no longer do you have to like look for a jqu plugin and then figure out how to integrate it into your application with Ember CLI and it's huge uh if I'm not wrong there's almost 2,000 of these add-ons currently right uh out right now I've wrden a few of them as well the benefit of that is you know you can share code so so much quicker um and"
+    },
+    {
+      "start": "13:54",
+      "startSec": 834,
+      "end": "14:28",
+      "text": "you can uh basically rely on the community for Solutions I mean you don't you don't always want to write the same thing over and over again sometimes it's better to out say Outsource that kind of decision making to uh trusted libraries that have um established like really good practices for doing certain things for example file uploads or authentication these are things em Ember is really really strong at so you talk about being you know being trusted and being reliable and kind of like you know letting the systems do their job but at the same time it seems like everything uh everything's in beta it seems like and not I'm not saying specifically about Ember but it just feels like on the"
+    },
+    {
+      "start": "14:35",
+      "startSec": 875,
+      "end": "15:09",
+      "text": "internet today everything's 0.9 you know even nod spend a lot of time not at you know kind of 1.0 like Ember CLI uses a thing called broccoli for the asset pipeline yep but broccoli hasn't that been beta forever and aren't they very clear to say well you know it's not quite it's 0 pointx at this point you know is that you I'm not interested necessarily in broccoli as I am just in the idea of building our systems on untrusted or beta software or do you think beta is just a name I'm curious what you think I think the I mean specifically with broccoli one of the reasons it's still in beta is because uh broccoli actually evolved um mainly as a a support tool for Ember so Ember a lot"
+    },
+    {
+      "start": "15:18",
+      "startSec": 918,
+      "end": "15:59",
+      "text": "of the Ember core team contribute back to broccoli so in that sense I think it's a very safe choice but at the same time you know because Ember CLI uh is built on the here that you can swap parts in and out um you can very easily it's like you know I actually don't want to use broccoli I mean it's not recommended uh it might take a bit of glue but you can definitely make it work uh with some other build tool but I mean that's just that's ember's philosophy to begin with um something a lot of people don't realize is Ember and the CLI and all the other tools are also built on libraries that have been uh extracted into micro Library for example Ember has um one of the probably the best the hands down the best front uh client side routing"
+    },
+    {
+      "start": "16:06",
+      "startSec": 966,
+      "end": "16:46",
+      "text": "component that's been extracted and react uses de router now I think angler also uses de router Ember CI itself has been extracted and angular 2 is now going to use ship with it um there just so much more there's uh the Ember promise Library which is uh A+ compliant promise Library that's also been extracted um back burner I could go on there's a lot of these very well tested tools that have been extracted um and they're available for people to poke around or use in their own projects as a standalone Library so that's really interesting let me let me put this into a um a bit of an analogy now I I started in the net world so it's it's a little bit of a different but when net came out we had this thing called the BCL it's the Base Class library and it was this"
+    },
+    {
+      "start": "16:54",
+      "startSec": 1014,
+      "end": "17:33",
+      "text": "giant for for the most part monolithic thing that included every everything you ever wanted you know you want regular Expressions we got that you want HTTP calls we got that you know it's this big base of the pyramid and this was how it was done for a very very long time and then more recently uh net has switched to breaking things up into these micro libraries very much the way that you're you're describing so everything is is swappable and it almost seems like you know the internet right now is working as a collective ever so slowly to create this this BCL this Base Class library for the internet itself like it's all these little tiny micr libraries kind of having little fights and fighting it out until we agree that all right this is the routing library that we're all going"
+    },
+    {
+      "start": "17:40",
+      "startSec": 1060,
+      "end": "18:12",
+      "text": "to use for the for the time being and file upload that's a solved problem right does it seem like there's there's this um all these little libraries are going to eventually kind of coales into these are the expected libraries cuz right now I'm having trouble keeping track of of all the noun. JS you know I don't know what I I would be I would be sad if I picked the wrong routing Library yeah I definitely hear you on that point um I think that is something that is on a state of flux you know um there is always it's similar to J cray like J cray wasn't it the the first library to do what it did you know there are a bunch of other libraries um that"
+    },
+    {
+      "start": "18:21",
+      "startSec": 1101,
+      "end": "19:01",
+      "text": "also had similar functionality but um essentially I think you're right I think at some point will converge um whether or not it's X Library or y Library is I mean it doesn't really matter but the point is I think the web is still I mean as old as it is the web de web development is actually still kind of young uh compared to a lot of other programming Industries so there's a lot of room for um a competitor or some some sort of new way of doing things some new library to come in but I think at the end of the day um the libraries which uh focus on doing uh one thing and doing it well uh and then having a great Community around it and having it open source is the key for example low Dash is uh it's probably I think it's if I'm not wrong it's one of"
+    },
+    {
+      "start": "19:10",
+      "startSec": 1150,
+      "end": "19:42",
+      "text": "the most downloaded libraries on npm mhm um but it didn't always used to be that way you know underscore used to be the king and now low dashes and there's even talks of a merger between the two I think that's a really prime example of that kind of convergence where the best ideas get shared among all the different libraries similar to Ember angular react and eventually I mean I wouldn't be surprised in 5 years we'll see just one really good framework that takes the ideas from all the the current Frameworks we have right or even if it wasn't one some kind of a food court or you know cafeteria that I could go in and at least I know that everything here is reliable and I can count on it you know exactly cuz uh we always joke about"
+    },
+    {
+      "start": "19:50",
+      "startSec": 1190,
+      "end": "20:15",
+      "text": "noun. JS right it's like pick a n like lawn chair like that's a thing there's a JavaScript library for pretty much everything you can think of for like I'm there's we're running out of like you said back burner and I'm like wow that's a cool name like I want to go check that out you know but I don't know if that's the right thing for me and you really never know until you dig into it so then who has all the time who has the time to dig through every uh every micro library and decide so then it becomes like you said a community issue doesn't it correct def definitely Ember that's that's why Ember strongly believes in its Community because a lot of the the"
+    },
+    {
+      "start": "20:24",
+      "startSec": 1224,
+      "end": "20:56",
+      "text": "best decisions we've made have been as a result of community collaboration you know Ember is not a framework which is driven by a singular entity like um you know like one of the big I'm probably not going to name the companies but uh it's not driven by any one large company and's core team is made up of uh contributors from a wide variety of of companies and they all have interest in keeping this framework sane and it's not just driven by a single IND individual organization mhm youve brought up Community a lot and what does that what does that mean to you is it is it welcoming is it the ability to Google something and find it quickly on stack Overflow I mean what does it mean to have a welcoming Community for your"
+    },
+    {
+      "start": "21:04",
+      "startSec": 1264,
+      "end": "21:43",
+      "text": "library a welcoming uh community so ember's Community has been really I I would say there two main reasons why ember's Community is so strong first of all um the core team is committed to uh you know a wide variety of applications so again it's not just about one um organizations whims and uh that dictate the the direction of the framework it's um there Ember has a I think it's a very unique RFC process which is I believe um influenced by the rust RFC process so before any new features land in Ember um there is an RFC that will go out that's publicly accessible by anyone it's also very similar to what tc39 is doing with uh JavaScript proposals where they make these open source for uh you know like the new versions of the the uh"
+    },
+    {
+      "start": "21:52",
+      "startSec": 1312,
+      "end": "22:30",
+      "text": "JavaScript so this RFC process basically lets anyone have a have a say in in in some framework for example there was a very long discussion on whether or not Ember Ember 2.0 should support I8 or I9 that was a very long discussion I mean if it but if it were driven by some other company that might have been dropped very quickly uh and then the second thing is EMB Community has just been focused on it's just really friendly Community even the fact that you can see from EMB logo it's it's a happy logo maybe that's one of the reasons why people don't take it as seriously as the other but it also means that you know the people who end up working Ember they they're really friendly very accommodating and if you join the slack channel for example mhm there's like a"
+    },
+    {
+      "start": "22:39",
+      "startSec": 1359,
+      "end": "23:09",
+      "text": "lot of people who constantly are there I don't know I don't know if they're they're real people but because sometimes they they answer questions like 24/7 and these people are so dedicated and they will hop on board and rapidly answer your question and it's not just them because there's this strong focus on convention and configur there's usually a one right way of doing things mhm so it's not just one person who knows the answer to your question it's a lot of people it's a community problem that's cool and hopefully there are no dumb questions no there's definitely no dumb questions very cool um one of the things I wanted to dig a little bit more into is this idea of data flow because you"
+    },
+    {
+      "start": "23:16",
+      "startSec": 1396,
+      "end": "23:43",
+      "text": "said that that's so important is the flow of data and then maintaining those relationships between that data does this mean that I can't just sit down and start writing an ember app do I need to like map this out and really have a sense of what I'm writing first like is design upfront more important with an ember app uh I would yeah so the thing about Ember uh as a framework is that um because it's a such an opinionated framework there are certain there are certain recommended ways of doing things and there is definitely a lot of value in sitting down and thinking having a think about how you want to model your application uh before you actually start"
+    },
+    {
+      "start": "23:50",
+      "startSec": 1430,
+      "end": "24:28",
+      "text": "building it because EMB ships with all these things like Ember dat which is a data persistence library that helps you map um almost like an orm into Ajax calls um there are things like that where you sometimes I would say 80% of the difficulty in an application is just thinking about how data is structured and how it flows and Ember is actually designed really well to help you do that um so I would say yeah data is is becoming a more important issue with Ember and um a lot of the new features and philosophies that have come about are related to data flow and actually um this year in March the end of March I'll be giving another talk at Ember conf"
+    },
+    {
+      "start": "24:35",
+      "startSec": 1475,
+      "end": "25:10",
+      "text": "2016 about uh that topic oh is it about about data flow specifically uh well my my talk is going to be about um idiomatic Ember and uh basically the philosophy behind it about data flow about how uh in in idiomatic EMB should look like you know that's a really interesting I love that word idiomatic because it really it gives you a sense of how um that you've reached a certain level right like when you you learn a language right like I I speak some Spanish but it's not very good it's certainly not idiomatic you know Spanish but I can be understood um but you wouldn't look at it and say well that is some lovely poetry right there you know that's"
+    },
+    {
+      "start": "25:17",
+      "startSec": 1517,
+      "end": "25:51",
+      "text": "Chipotle level Spanish um and I suspect I'm probably the same way in Ember like I can get it done but I don't know if it's idiomatic I don't know if it's if it's uh if it's correct and appropriate and and elegant correct yeah I mean in fact that's been one of the major issues with Ember is that um a lot of people believe that uh there is a very steep learning curve which I wouldn't say is incorrect I mean Ember is not uh something you can just um you know sit there and understand in 2 minutes it's something that takes a bit of thought but um this means that you know you do the thinking upfront uh once you learn the conventions you know you're super productive and when you stop fighting learning to to fight the framework and to work with it you are so much more"
+    },
+    {
+      "start": "25:59",
+      "startSec": 1559,
+      "end": "26:40",
+      "text": "productive and your team as a whole benefits from that approach mhm um I've heard a lot of people say that there's um concern that we're forgetting about JavaScript and we're focusing on the Frameworks like we there's there's a saying that no one writes JavaScript anymore they write jQuery how important is a real deep understanding of JavaScript when you're learning Ember very important I mean U basically Ember has a has a bunch of conventions and different concepts like um routable components uh a component a route data uh Ember data as models but underneath that all you know you still need to write JavaScript to get all these things working um and because Ember uh the Ember tooling is so strong Ember CLI already ships with um the Babel trans"
+    },
+    {
+      "start": "26:47",
+      "startSec": 1607,
+      "end": "27:28",
+      "text": "filer which for those not familiar with lets you write um the modern ecma script syntax in your uh in your application uh even though they might not necessar be supported by the browser yet mhm so Babel the JavaScript compiler Babel that's the one that takes uh you know ecmascript 2015 module syntax and then turns it into requirejs style AMD modules yeah exactly so uh I mean that ships by default so every Ember app today if you if you go use the Ember CLI you type Ember new you're going to get uh an application that's already bootstrapped to work with all the the best uh Technologies you know like the latest egma script you work with um whatever other uh Tech Library that it ships with um but yeah um and B is"
+    },
+    {
+      "start": "27:38",
+      "startSec": 1658,
+      "end": "28:11",
+      "text": "really very much about choosing the right tools and focusing on making those tools really good MH what do you think about I'm curious your opinion on typescript has anyone in the Ember Community thought about typescript and and being able to plug that kind of stuff in so I haven't had too much uh experience of typescript but uh that said um GL uh glimmer which is ember's rendering engine which is the one I described earlier about being similar to react um the second version of that is actually being written in typescript and I believe there are certain other components internal components to Ember that are going to be Rewritten in typescript uh because when it um I I had a talk with um some of the um frame the"
+    },
+    {
+      "start": "28:18",
+      "startSec": 1698,
+      "end": "28:52",
+      "text": "framework authors and basically um the reason they went with typescript is that you know it gives there is a lot of benefits to writing a framework with typ script maybe for an applic uh an ordinary application it might be Overkill you don't really need all those uh type safety and whatever that uh typescript brings but um for framework authors uh it's actually really good and there might even be potential for um an add-on an ember add-on that will let you write typescript in your Ember application and have that transpile down to regular JavaScript H um there was an interesting blog post U I think it was last year by a fellow named Paul yor who was talking about how he was switching from um angular to Ember and one of the"
+    },
+    {
+      "start": "29:01",
+      "startSec": 1741,
+      "end": "29:33",
+      "text": "things that he called out specifically was that he was reading uh some some source code I think he was looking at discourse the discourse Forum software which is another big Ember application and he was reading it and he said something didn't feel right and the thing that didn't feel right was that he was actually able to understand the code base for a project that he' never looked at before and that was a weird feeling and I thought that was such a funny thing to to call out from his from his blog post is there you know there's something about Ember that makes it eminently readable uh so I mean it all boils down back to this to what I I feel like I've been repeating myself that's"
+    },
+    {
+      "start": "29:41",
+      "startSec": 1781,
+      "end": "30:14",
+      "text": "good that's good because it's it's the consistency of the message though isn't it it's it's it's basically ember's Focus to Convention Rec configuration so Ember has very strong uh Concepts and you know I mean my talk about idiomatic Ember will describe um how how you how there is like a recommended way for writing an application and what that means is that a new developer that you on board to your team can very rapidly get started with an Ever application um you know at docyard which is uh we are a software consult a very small software consultancy in Boston um we work on a a lot of applications and you know at times I have to jump between projects but because we Ember share is such a strong philosophy of sharing you know I"
+    },
+    {
+      "start": "30:23",
+      "startSec": 1823,
+      "end": "30:53",
+      "text": "I can jump into a project and be confident that the code I'm to look at it's not something I've never seen before there are conventions I know where to look for all the models I know where to look for all the controllers all the components and I can very rapidly get started I don't have to think about you know oh how do I how do I make this build how do I you know do X because Ember basically takes out all those unexciting decisions for you I like that unexciting decisions right that's that's not what we want basically make no value to you like what buil to at the end of the day the build tool is just supposed to build something for you you know how it does it may not necessarily be the most important"
+    },
+    {
+      "start": "31:02",
+      "startSec": 1862,
+      "end": "31:34",
+      "text": "decision that you'll make as a developer interesting have you at dockyard found that you're writing Li shared libraries on top of Ember because sometimes people will pick a framework and then they'll write another framework on top of that framework and then share it within their consultancy or do you really write pure Ember most of the time um so a lot of the things we use a lot very frequently at dock we have extracted into add-ons um so these add-ons have been and very useful because once we've open sourced them we've actually gotten really good feedback from a lot of um people and some of our clients uh some of the the projects we built for our clients also use these uh add-ons so you know we have a motivation to keep these up to date"
+    },
+    {
+      "start": "31:43",
+      "startSec": 1903,
+      "end": "32:16",
+      "text": "and working all the time uh and it's not just our add-ons that we we use we also use a variety of add-ons that the community has built uh and we also find ourselves contributing back to them so it's this whole Community which is really open and the fact that you know I mean which other JavaScript framework can say that they have an add-on framework uh in hand that you can you can install an add-on as easily as typing one line into your command line I don't think any other framework today can can make that claim and Ember just yeah I mean and just makes that super simple very cool well I appreciate your time today yeah thank you so much for having me so folks can check you out on"
+    },
+    {
+      "start": "32:23",
+      "startSec": 1943,
+      "end": "33:03",
+      "text": "Twitter it's sugar pirate correct and sugar pirate. comom is your website and from there you can go and check out your talk at uh amberon 2015 as well as your your excellent uh slides over at speaker deck.com yes thank you very much um and um hopefully I'll see some of you at the 2016 embon in Portland Oregon this March I see I'm in Portland Oregon I need to figure out how to get a ticket to that that's fantastic thanks so much thank you very much for having me this has been another episode of Hansel minutes and we'll see you again next week a"
+    }
+  ]
+}

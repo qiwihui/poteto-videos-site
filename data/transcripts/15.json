@@ -1,0 +1,41 @@
+{
+  "id": "15",
+  "title": "Grok Bot Galaxy 直播构建游戏工作室实战回顾（@poteto X 视频，2026-09-23）",
+  "language": "en",
+  "sourceType": "whisper_x_video",
+  "sourceLabel": "本地 Whisper 语音转写（X 原片音频）",
+  "sourceUrl": "https://x.com/poteto/status/2102835770784694385",
+  "wordCount": 530,
+  "paragraphs": [
+    {
+      "start": "0:00",
+      "startSec": 0,
+      "end": "0:33",
+      "text": "We're going to build a company, we've got 72 hours, we haven't done anything. I mean, we've just spent the last 20 minutes of yapping. So the goal is to have an idea in day one. Build something people want. A mentality with a human touch. With a human touch. Most importantly, that's something we're going to try to build this week. So what we're working on is a restaurant pop-up. So we're going to do a pop-up in person in San Francisco. This is the merch, the ticketing, we would like the social piece, and then just find a venue. Yeah, you know what, let's do like what every startup has always pitched to every VC ever. Guys, we're going to start small."
+    },
+    {
+      "start": "0:33",
+      "startSec": 33,
+      "end": "1:11",
+      "text": "The addressable mark is everybody. Day two, Galaxy Live Stream. I think the team, we might have changed our minds overnight. Yeah, the agents told us to pivot, so we're pivoting. The most fun thing we could think of is making a gaming company. We're building a game studio. Have your boss face off against someone else. Grow your rating and get onto the leaderboard. Maybe tomorrow we'll come back and start playing with chat. We're back for day three. Today we're shipping our company. So we have basically like a card-based little battler game that we ended up with. A little cute art style that are inspired by our bots. And the concept of the game is basically that you choose your lineup"
+    },
+    {
+      "start": "1:11",
+      "startSec": 71,
+      "end": "1:49",
+      "text": "and then over the course of a couple of rounds are pitted head-to-head against another player. You have enough gold to buy the power-up to the Apple. Let's take a look at the charts. So we already have over 600 practice sessions. Time to get funding, guys. Up and to the right. It looks like we now have nine players who have made it onto the Platinum list. Over a thousand users will have logged in. Four to five hundred games per hour being played. Pretty good. That's pretty good, yeah. Yeah, so we just launched it. It was so bare bones. The UI barely worked. We have an army of graph bots that we've been using to build this game with. Putting us with game design, graphic design, whole coding engine here"
+    },
+    {
+      "start": "1:49",
+      "startSec": 109,
+      "end": "2:21",
+      "text": "that's helping us play test games. We have our first diamond player. Diamond player. Which is incredible. Something cool, I guess, about these cards is that they were all designed by Brock Imagine. But we didn't just build features, right? We also started to think about what it would take to build a business. We got a couple of monetization opportunities. Did we make a dollar? We made our first year Apple-sponsored dollar, right? This was never really about building a game. It wasn't even about building a game studio. We really just wanted to bring a way to show you all how you could use Brock Bot for all the stuff that you do. How you can just build and bring a team of bots to kind of help you accelerate your own work."
+    },
+    {
+      "start": "2:21",
+      "startSec": 141,
+      "end": "2:27",
+      "text": "Have fun using Brock Bot. Thank you. Have a good one. See ya. Bye."
+    }
+  ]
+}

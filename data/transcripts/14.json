@@ -1,0 +1,503 @@
+{
+  "id": "14",
+  "title": "用 Grok Bot 1 小时从零搭建公司实战切片（Grok Bot Galaxy 精华实操，54 分钟）",
+  "language": "en",
+  "sourceType": "youtube_caption",
+  "sourceLabel": "YouTube 官方页面字幕",
+  "sourceUrl": "https://www.youtube.com/watch?v=VM8HjHvsaqU",
+  "wordCount": 11659,
+  "paragraphs": [
+    {
+      "start": "0:00",
+      "startSec": 0,
+      "end": "0:31",
+      "text": "a super important and ultra important announcement I'm supposed to tell everybody. You have a chance to to like win something, right? Like so you want to you want to listen to this one. So, um you're gonna have to watch along, follow along in the live stream because our Grockbot Galaxy live stream challenge is now live. So, we're going to bring I know this is exciting. Uh I hear Woos time. The main things we wanted to cover were just kind of like the layout, how this is all going to work, um the uh contest, and now we can just like start talking a little bit about what we're planning to do. Um and I also want to give you guys a little bit more background on who we are, like what we do dayto-day because like you know that can uh that can be ambiguous and and it's never really clearly laid"
+    },
+    {
+      "start": "0:38",
+      "startSec": 38,
+      "end": "1:09",
+      "text": "out. So, our goal is to show you all basically how AI can like help you get more stuff done. And more importantly, like how AI can free up your time so that you're not bogged down by all like the menial tasks and the boring stuff that we all have to do every day that we've done for our entire lives, most of us, right? Whether that's like digging through Excel sheets or trying to figure out where that one message went that you think somebody sent you last night, but you can't quite remember. um or you know actually writing code and automating some of the the more manual parts of software um but not just software knowledge work making slides making designs and the key message I think really is that AI frees you up to do the"
+    },
+    {
+      "start": "1:19",
+      "startSec": 79,
+      "end": "1:44",
+      "text": "stuff you actually care about um and so maybe we could just go around and I'll like tell you a little bit more about myself. I'll give you like kind of a little intro and what I do and I would love to for the the rest of the team to share because I mean presumably if you're watching this you're going to be spending some time with us over the next uh [laughter] 72 hours trying to go from sort of really nothing to a fully functioning company and shortly we'll also like lay out exactly what we mean when we say like company right cuz there's actually a lot of confusion on this online it's like oh they're building a business I saw some quote like they're building a startup"
+    },
+    {
+      "start": "1:52",
+      "startSec": 112,
+      "end": "2:24",
+      "text": "they're building a multi-billion dollar We could maybe do all of that though. I don't know. [laughter] Yeah, someone told us Twitter handles streaming thiswhere. Matty P. That's That's all you got to know. Um, but I think this one was pretty cool. I set up Grockbot basically to do the process of like trying out new technologies. So, it goes on my Xbookmarks, finds like a a cool package or a cool technology. So, I'll like bookmark, oh, like here's a cool MPM package that can like make maps or make like a a rotating globe. And then it's like, okay, I have to find the time to sit down, spin up that repo, like actually have this thing running to like understand really what it is or read the"
+    },
+    {
+      "start": "2:32",
+      "startSec": 152,
+      "end": "3:03",
+      "text": "documentation or whatever. And so, this crockbot um looks at my ex bookmarks and finds things like that. It will fire up a cursor cloud agent to start building with that technology. And then I configured uh the repo using Rockbot actually to do preview deploys. I think using Cloudflare or something. Um, and so every morning I just get a message from the Grockbot and says, \"Hey, here's this technology that was in your bookmarks that you thought was cool and here's like an deployed version of it.\" Yeah. And I have a walkthrough on my on my Twitter page of like how to do that. So, uh, yeah, that was that was maybe my favorite. I like that a lot. I'm glad I asked. I feel like this is like [laughter] I always learn something anytime I talk to someone."
+    },
+    {
+      "start": "3:08",
+      "startSec": 188,
+      "end": "3:41",
+      "text": "The stuff I do with you like built bottle. [laughter] Um, okay. Well, I guess I'll go next. I'm Roshan. I um work on product at SpaceX and I don't know I feel like the product role has really changed in the last few months and and maybe year plus where I don't know depending on on sort of which philosophy you subscribe to everyone is sort of a builder now but uh I don't know I think a lot of what I spend my time thinking about is how to build the right things for customers and how to kind of bring that customer really crazy things I think like really random things. So, uh, a couple weeks back, I I tweeted out this kind of a joke where I said like,"
+    },
+    {
+      "start": "3:49",
+      "startSec": 229,
+      "end": "4:20",
+      "text": "uh, if you want to summon me on X, uh, just say potato potato potato potato and then like I will just appear and and say something. Uh, of course, I have I had to automate that because there's no way I could respond to so many mentions. So, I I used uh graphbot for that. Uh, also do a lot of engineering work um on graphbot. So, I think um coming on the live stream and talking to you all and working together, it's going to be really fun cuz usually I feel like I'm stuck in my my cave, my goblin cave [laughter] at home, you know, just coding. Uh I work on graph bot, so I'm really obsessed about performance and so I'm just constantly just working on making"
+    },
+    {
+      "start": "4:29",
+      "startSec": 269,
+      "end": "5:01",
+      "text": "the app faster and faster and faster. Uh so I really love doing that. We all thankful for this. Yeah. And another thing I really like or I've spent a lot of time on is setting up the Grockbot codebase so that anyone right like whether you're a PM or designer uh to contribute to the code and have it be good by default. So I'm looking forward to like setting something like up like that here too so that you know all three of us can be building and iterating really quickly together on uh well I don't even know what we're going to build but [laughter] I think it'll be a lot of fun. Yeah. Oh, I'm excited for that. It's because I love the Grockbot Devx just like coming in from the outside. It's super easy to understand the way you laid things out there. We have like, you"
+    },
+    {
+      "start": "5:10",
+      "startSec": 310,
+      "end": "5:30",
+      "text": "know, channels where if there's an issue, we just post what the issue is and like some cloud agent somewhere. And also usually you like it's kind of shocking how fast you like appear when issues. Yeah. I don't know. For me, it's like I think you want to make something useful. I don't know. I kind of go back to the build something people want mentality, right? I think we need to build something useful, something that people want. Maybe something we'd use ourselves. Yeah. you know, that's often a good way to like I think we'll have a lot of empathy for what we're doing if it's something that we'd want to build and use, you know, use ourselves to. What do you guys think?"
+    },
+    {
+      "start": "5:38",
+      "startSec": 338,
+      "end": "6:12",
+      "text": "Uh, I like the dog fooding part because like for me, one of the, you know, the thing, one of the things I really love about working on Grockbot is that I use it to work on itself. So, there's this really nice loop of being able to dog food your own product and make it better. You know, be the ultimate power user of your own thing. So, I feel like we definitely want to have something like that for our business idea. Uh but yeah, when it when it comes to a business, I guess I don't know. I think um it definitely involves uh maybe making a little bit of money. Oh, we should make money. Okay. [laughter] The team wants to make money. It's not a real business until we got to have, you know, see the dollar flowing into the bank account. That's going to be great."
+    },
+    {
+      "start": "6:18",
+      "startSec": 378,
+      "end": "6:43",
+      "text": "So, business dollars to bank accounts, uh building dog fooding, testing out the product, uh building something people want. Um yeah, if I was going to add anything, I would just say that um I think it's easy to forget, especially in like we're all terminally online. Like if you're watching the stream, you're part of like X, which is where people go. They want to know stuff, right? Like that's where X is people where people go. But that also means a lot of people are online a lot on X. I am the biggest I'm the most guilty of this. I'm on Twitter X way too much. Um but like what it means to build a business is ultimately to serve humans, right? and"
+    },
+    {
+      "start": "6:52",
+      "startSec": 412,
+      "end": "7:22",
+      "text": "uh they're you know even if agents well surf humans are agents potentially but the person asking the agent but you're more than welcome to follow along uh yeah so I think the process of like human connection is something we'll explore the process of like physicality like I don't know do we build a digital product do we build like a place where you can I don't know go buy like coffee beans and have them delivered to you do you like or do we create something in person like we're in San Francisco like Dreamforce is going on right now there are like 50,000 people in the here all excited. Wild never seen so many people in my life. [laughter] 50,000 additional people like in this block like the streets closed. It was hard to get here. The whole nine. Um and"
+    },
+    {
+      "start": "7:30",
+      "startSec": 450,
+      "end": "8:03",
+      "text": "so to me it would be really cool if we could like take something digital and then use that to manifest something in in the real world that even you all can interact with. Um and so like I think if I'm taking that away like that would 100% be my goal um for this week. But we don't know like is that possible? We'll be able to do it. I'm just talking and like I feel like we're wasting time. Uh so yeah, I don't know. I'm excited to see where it goes and and uh like we're gonna keep it super casual. You're gonna see us at our at our highs and at our lows and it's going to be absolutely hopefully hopefully entertaining. I don't know. Yeah. Yeah. Yeah. I don't know. I think that part of the fun is going to be, you know, we have 3 days, which is a lot of time, but also not much time. But I think we'll need to, you know, there'll be a bunch of stuff we have to set up."
+    },
+    {
+      "start": "8:12",
+      "startSec": 492,
+      "end": "8:43",
+      "text": "Like I'm just starting to think ahead to we probably need a Slack channel for our team to chat in and maybe our bots to chat in too. Um we need like a notion space. Yeah, we might Slack. Not I mean what do we use at work? Slack awesome tool. Notion awesome tool. Um maybe linear for tickets. Yeah, we could check out linear. Yeah or something like that. Do you like linear or how do you how do you like prioritize like work? Um, I think we we can try it, but I'm also want two two and a half thousand PRs of PAC into production. Uh, and I don't think I caused any bugs. I hope I hope I hope I didn't. Uh, so yeah, if you haven't tried out PAC yet, you can"
+    },
+    {
+      "start": "8:50",
+      "startSec": 530,
+      "end": "9:27",
+      "text": "go to the Grabbot marketplace and search for PAC and try it out and let me know what you think. I just did the math. 2500 PRs in a month is 83 PRs a day and we have three days. So um times three is 250 PRs can do more than PR count. Okay. You should have like a PR meter on the screen. [laughter] I think I have that. Actually, I'm not even going to open PRs. I'm going to merge to main. Oh yeah, there we go. It's not We'll call it We'll call it a commit meter. We'll have a commit meter somewhere on the screen. We don't need pull requests. [laughter] Oh my god, I'm like concerned. Uh the entire team is like, \"Oh boy.\" Uh no. [laughter] And I mean I feel like sometimes you say like 2000 PRs and people are like oh like that's just something they say on stream but like I've physically have like I've sat over"
+    },
+    {
+      "start": "9:35",
+      "startSec": 575,
+      "end": "10:03",
+      "text": "your shoulder and seen you do some of this stuff and it's like Grockbot the app is built by people at SpaceX that are using tools like this to rapidly iterate. And so hopefully um like we'll be able to show you that process and we'll be able to show you that product as it goes from like quite literally nothing or ideating right now to something that we're shipping to you all. Um so yeah. Yeah. I mean, we're talking about tools before, right? So, it sounds like we're gonna go Slack, notion kind of stack. We got um maybe linear if we decide we need that. We can just start shipping shipping directly to main. Um I mean, we're going to be here talking to each other. Uh what else do you really need? Any anything else? I mean,"
+    },
+    {
+      "start": "10:12",
+      "startSec": 612,
+      "end": "10:36",
+      "text": "we have some database tech maybe. Yeah, we'll need some like infra that we can set up. We're going to need the systems. So, we might need a database little bit and kind of let you interact with them a little bit. Uh and then yeah, we really I think we want to treat this like a separate business and entity, right? So I I have a GitHub or that I made that's a completely blank or nothing in it. No repos. Uh so we can use that if we like as our starting point. What's the what's the name of the GitHub or? It's called um Ship by Thursday. Ship by Thursday. Yeah. [laughter] Maybe we should open source some stuff too if people want to follow along. It's just github.com by Thursday. It's completely empty right now. So if you go there, you will see"
+    },
+    {
+      "start": "10:43",
+      "startSec": 643,
+      "end": "11:12",
+      "text": "nothing. Um but we could we'll need to put some stuff there. Maybe we'll like open source some Easter eggs. I don't know. Do you see? Yeah, we should. No, I'm a member of the or actually we literally haven't said any of this stuff. like we didn't do any work beforehand so like none of this exists. Uh but we will start to make things available as uh as possible. Um and yeah, our goal is to make this as like as real as as possible. Yeah. So we're starting with a completely blank slate, right? So we have uh a GitHub or we have Grockbot accounts with zero bots in them right [laughter] now. Brand new accounts. And so we'll walk you through from scratch, you know, like how we'd install Pstack to get set up for development. Maybe uh you know in a few minutes we can kind of do some"
+    },
+    {
+      "start": "11:20",
+      "startSec": 680,
+      "end": "11:48",
+      "text": "market research like Matt was talking about. Um you know I have some user research bots and we actually have a whole template of bots in our marketplace too. So we can find some useful ones there and kind of pull them in. I mean we need to also like hire like a founding engineer probably founding engineer bot. We just like hire the bot. We definitely need to hire hire a bot or two two bots intern bot. I'm actually also wondering as part of market research do we want to have our bots actually like kind of like the idea you had where you have your grothbot build something for you every day? Mhm. Like maybe we could have some quick throw away prototypes or something so we can visualize ideas something."
+    },
+    {
+      "start": "11:55",
+      "startSec": 715,
+      "end": "12:22",
+      "text": "Yeah. Yeah. I feel like you have we need to start like hiring bots. So maybe in that 45 minutes we'll like come up with a hiring plan, right? Yeah. I like that. I like that. We're going to we're going to need a bunch of bots. And uh we're going to bring you all along for it. We're not sharing our screens right now, but like we have everything hooked up so you'll be able to see exactly what we do. you'll be able to see like how we use the product in a clean demo environment. The one thing we did do before we got together is like we actually like downloaded Grockbot if you're starting a company. I guess you know that's the first thing and it's the only thing you have to do really."
+    },
+    {
+      "start": "12:27",
+      "startSec": 747,
+      "end": "12:58",
+      "text": "Um yeah and I'm excited. So uh a little bit about the session that's coming up and like some housekeeping stuff to recap if you're new to the new to the stream. We're going to build a company. We got 72 hours. We haven't done anything. I mean, we just spent the last 20 minutes yapping. We shouldn't be waiting. [laughter] We haven't done um if you're watching, there is currently the Crockpot Galaxy live stream challenge going on if you share a template um with us all and your template is like the most it's like if a lot of people like your template. Basically, you have a chance to win a trip to Starbase, like watch a Starship launch, which is pretty sick. Um runners up get a trip to Hawthorne where they"
+    },
+    {
+      "start": "13:06",
+      "startSec": 786,
+      "end": "13:33",
+      "text": "actually like build some of this cool stuff, which is also great. Um, and yeah, you know, when we think about a business, we think about something that that people want that creates value for people. That's what we're going to try to build with a human touch. With a human touch, most importantly, that's something we're going to try to build this week. We're going to bring in different guests. We're going to bring on guests of companies that we like, guests of people on the internet that we like. We're going to bring in SpaceX employees that are really great. They're all really great. I don't pick favorites, but we're going to bring in some especially great employees who are going to show us their workflows. We're just about 80,000ish viewers right now."
+    },
+    {
+      "start": "13:40",
+      "startSec": 820,
+      "end": "14:10",
+      "text": "And so, um, yeah, a lot of people out there who are really excited and we're really excited to hear from you and, uh, help, you know, ask for your help in crafting what we do here. So, yeah. And one thing, go ahead. Definitely recommend installing Grabbot if you haven't already signing up. We have a free trial, so you can you can try it out and maybe follow along with us, right, as we build and and show you some of our pro tips. We're going to tell you exactly how we do it. So, if you just download Rockbot, we're going to give you the plugins, the templates, all that stuff. And most importantly, stream, we're going live from 8:30 to 6:30. You'll have to check the schedule. Tune in here anytime."
+    },
+    {
+      "start": "14:14",
+      "startSec": 854,
+      "end": "14:41",
+      "text": "We're going to cut to workshops. So, if you download Grockot, if you like install the product, you're going to like be able to follow along with exactly how it works. If you were like, \"Oh man, I want to learn Grockbot, but I have to like pay for this course.\" Some No, no courses, no payment. All free. Just Just watch this stream. This is the course. Someone told us we got I got 25 seconds before we go live. But someone told us their boss said you are you have to watch this live stream all 30 hours. And I'm sorry you're probably watching right now. I'm sorry about that, but you're going to learn a lot. So we're going to go to Grockbot 101 with Roman and Amriita. Two of amazing, intelligent, beautiful, smart,"
+    },
+    {
+      "start": "14:51",
+      "startSec": 891,
+      "end": "15:34",
+      "text": "high achieving, functioning people that actually built Grockpot. So we're going to kick it over there and they're going to teach you a little bit about Grockpot. Cool. Are we we good? [clears throat] Well, you know that was uh Okay, we got the we got the nerves shaking out the types of products that really meet the moment. I think the ways that we need to change our ways and and how we do work dayto-day to really maximally get the most out of out of what AI can do inside of a company. And then I think what will come after that um is kind of this weird world of AI teammates and human teammates that collaborate together inside of companies and where you're not just delegating a discrete task and saying, \"Hey, go from point A"
+    },
+    {
+      "start": "15:42",
+      "startSec": 942,
+      "end": "16:14",
+      "text": "to point B. you're actually doing a lot more kind of what you would do with with an actual human colleague of they're not a collection of tasks that you kind of outsource, but they own outcomes and they have responsibilities and you trust them to kind of own a discrete part of a company. Um, and and kind of do that do that work for you. Um, and I think this is really where Grockbot originated from. And I want to talk a little bit about some of the product decisions that we made to to get there. So, if you haven't used Grockbot, this is what it looks like. And I think there were a few things that we chose to do with Grockbot that are a bit different from other AI tools on the market um that you maybe have have used before or familiar with."
+    },
+    {
+      "start": "16:23",
+      "startSec": 983,
+      "end": "16:58",
+      "text": "I think the first one is we really wanted Grockbot to feel a lot like you're working with teammates and colleagues. And so as a result, it feels kind of simple and chat-like and almost like you're messaging um you know your co-workers or teams of colleagues. So you have on the left all of these bots, in this case sales outbound and an inbox manager that each have specific roles um and different kind of lanes of work. And the idea is not that you create a chat for each task that you want to take on. You actually create a bot for a unit of work, but AI can take off of your plate. And I think it feels really different when you work with AI that can do those things versus can't. And the difference between getting kind of 90% of the way"
+    },
+    {
+      "start": "17:06",
+      "startSec": 1026,
+      "end": "17:41",
+      "text": "there of like almost having the job be done versus the thing just being done end to end kind of hands off. You trust that your bot can do it feels very different. Feels really magical. And then the last thing is everything runs in the cloud. It doesn't run on your computer. And I think there's we're kind of in this weird moment in AI right now where a lot of the workflows that people rely so much on AI for it runs on their local laptop which is kind of strange. And so if you're like asleep and your computer's closed, you know, the automation that you set up to run at 2 am doesn't fire, uh, and you wake up in the morning and you're confused and you want to kick something off from your phone, but it's tethered to your laptop back in your office. It's just all this weirdness. And we wanted to just jump"
+    },
+    {
+      "start": "17:49",
+      "startSec": 1069,
+      "end": "18:20",
+      "text": "right past that to a future where you have these very smart colleagues, these these teammates, these bots that live in the cloud and you can interact with them anywhere you work. It might be on your phone. It might be on your laptop. In the future, it might be something entirely different. Um, and that really informed all of the decisions we made for the product was those three things. Feels like interacting with teammates. Everything runs in the cloud and your bots have access to a computer that they can drive and manipulate just like you can. And I think part of the reason we really felt the the desire and the excitement to build something like Rockbot is from what we've seen in coding. And I think from the past two"
+    },
+    {
+      "start": "18:28",
+      "startSec": 1108,
+      "end": "18:59",
+      "text": "years, we've seen the job of a developer completely transform. Um, and I think a a very stark bot does it. You give us something even more ambitious and you just kind of keep going through that process until you you feel the limits of maybe where current AI capabilities are. And our bet is, you know, these models are going to keep getting smarter. We want to give them a safe environment [snorts] to run in to really maximally be useful uh to employees of of companies. So, it's very simple. It's always on, you know, it's this this this teammate in the cloud that you can always depend on and rely on and and never goes down. Even when you're asleep or when your computer is closed and it really finishes the work you give it"
+    },
+    {
+      "start": "19:07",
+      "startSec": 1147,
+      "end": "19:34",
+      "text": "outcomes, it delivers. And I think the next step of this will be how this works inside of Teams. I think right now AI is largely a single player game. You know, you work with your personal AI assistant on various things. I think we're really excited about what shared AI colleagues could look like and what the future of of internal tooling uh even becomes. So with that, very excited to pass it off to Amita to talk a bit more about concrete ways that people are using Grabbots and ways that we're using Grockbot. Amazing. Thank you, Roman. Um so you'll see on the agenda and also for the rest of the week, we have a lot of sessions about how to use Grockbot at the"
+    },
+    {
+      "start": "19:43",
+      "startSec": 1183,
+      "end": "20:13",
+      "text": "enterprise level. So you'll see graphbot for GTM, for engineering, for marketing, and then for admins. Uh today's session is going to take one of these actually and then do a live demo with you all so you can see exactly what Roman mentioned, which is agents acting as colleagues, agents using their own computer, and then also having memory and an ability to learn from what you've taught them. Um, one thing I do want to highlight is if you haven't registered for any of the sessions already, please go on to I think x.ai/galaxy. um and check out a little bit about them later. But what I want to do with you all today is I want to create a bot from scratch so you all can kind of see that"
+    },
+    {
+      "start": "20:21",
+      "startSec": 1221,
+      "end": "20:47",
+      "text": "you know workflow. Um and this is the bot we're going to create is data Dan. So I'm going to call data Dan. I'm just going to create him there. Um and when you create a bot actually what Grockbot will do is it will give some idea of maybe what you want to use the bot for just based on the name. So, if you create a bot called uh, you know, workflow builder, it'll automatically kind of have an idea of what it's meant to do. You'll notice here that it gives some options of what do you mainly want me for, which is great. But I'm going to start by actually asking it to create a Google form for me. And the reason I choose Google form is first of all, I"
+    },
+    {
+      "start": "20:56",
+      "startSec": 1256,
+      "end": "21:29",
+      "text": "don't know if anyone likes making Google forms. I certainly don't. Um, but it's the most common way to get a lot of data from your employees, from your customers, from, you know, if you're doing user research. You can do this similarly with Qualrixs or any other kind of formbased software. You can ask Grockbot to basically create it for you. So, what we're going to do is I'm just going to say, and I'm going to use voice mode here actually, so we can kind of see what that looks like. Create a Google form for me that asks two questions. The first is how many cups of coffee do you drink a day? And the second is what are your favorite coffee shops in San Francisco? And for the coffee shop options, maybe put"
+    },
+    {
+      "start": "21:35",
+      "startSec": 1295,
+      "end": "22:06",
+      "text": "Ritual, Fields, Sight Glass, and Blue Bottle. So, it's going to transcribe that. What's really cool about voice mode, and this is actually deployed internally right now, is we actually have a back and forth voice mode where Grock voice can actually talk back to you. Um, that should be out hopefully sometime with the bees are there already. Or you can ask Rockbot to set it up for you. Okay, so looks like the bot wants to run a task for me. This is a good example of how bots ask for approval. I'm just going to allow this for now, but I'll talk a little bit about bot approvals later and how you can actually set particular rules saying, \"Hey, I only want a bot to send an email after it"
+    },
+    {
+      "start": "22:15",
+      "startSec": 1335,
+      "end": "22:47",
+      "text": "asks me for permission or I only want the bot to send a Slack message to an external customer after I approve it.\" And this kind of makes it a lot easier for enterprises to control what the bot or can or cannot do in a big setting like this. So this is going to work on the Google form. While it's working, let me show you the other two agents that we'll be working with today. So email Ethan and Slide Sonia. You'll notice that Slide Sonia already has the slides that I'm going to be editing up on her computer, similar to what data Dan will be actually. And what's nice about, you know, slide Sonia is I'm able to basically edit the slides myself or I can actually teach her how to do a"
+    },
+    {
+      "start": "22:55",
+      "startSec": 1375,
+      "end": "23:30",
+      "text": "particular task. So you'll see here at the top teach a task. I can actually show slide Sonia for example if I want to create a slide that takes all the data from this Google form and you know adds an animation to it or makes it a particular color. I can actually show her how to do that. So, if I hit teach a task here, I can actually say, let's say I want to just teach her how to do an animation. I can hit this. I can go to insert and I can add animation here. And notice that this is me controlling the bot's computer. So, this is not the bot doing this on its own. This is me kind of controlling it. And I can say, okay, this is how you would do a kind of let's do a flyin average. How many coffee cups do you drink a day and your favorite coffee shop in San Francisco? And then"
+    },
+    {
+      "start": "23:39",
+      "startSec": 1419,
+      "end": "24:11",
+      "text": "we'll take all of that data, give it to Sonia, and then have email Ethan kind of consolidate all of that analysis and send it out to let's see who the top coffee shop owner is. And this is kind of a good way to see how you can take a very simple task that usually takes a lot of time. For example, an event planner at a company who needs to handle dietary restrictions for a 10,000 person on-site or a user researcher that wants to collect data from all of their different customers who are using Grockbot or any other tool. How you can basically do all of these tools within Grockbot and then have it kind of orchestrate that work for me. I'm going to go ahead and sit this one more time."
+    },
+    {
+      "start": "24:19",
+      "startSec": 1459,
+      "end": "24:56",
+      "text": "Um, while this is working, let me actually show you the approvals situation since we are seeing it here. You'll notice that in the settings um when you actually scroll down here, you will see a particular set of rules that you can allow Grockbot to basically do with or without your permission. So, what I'll actually show it is I'll say something like, \"Hey, I don't want you to reply emails for me unless you explicitly ask for my permission first.\" Or similarly, I want you to be able to create slides for me automatically without asking for my permission. Um, and so that makes it a lot easier for you to kind of granularly control what Grockbot can or cannot do, especially when it's doing longunning tasks that you want to be a little bit aware of or,"
+    },
+    {
+      "start": "25:03",
+      "startSec": 1503,
+      "end": "25:41",
+      "text": "you know, kind of cognizant of what it's doing. Give this a little more time while it's working. Um, one thing that I do want to say about Grockbot, you know, very explicit instructions because that makes it more consistent. And then if you ever want to add skills or routines, you can always add that to your bot as well. So while data Dana is working, I can add a routine to Sonia that says, you know, every morning at 9:00 a.m. I want you to summarize for me any changes that were made to this slide deck and uh let me know who made those changes. So, this is a slide deck that I've shared with a ton of my colleagues and I want to know, you know, if someone took out a slide, add a new part to a different slide, I can add ask Sonia to"
+    },
+    {
+      "start": "25:50",
+      "startSec": 1550,
+      "end": "26:19",
+      "text": "actually keep all of that context and then set up a routine for me that will send that information to me every day at 9:00 a.m. And you can set up routines across multiple bots. So, you can have a routine that says, \"Hey, slide Sonia, email Ethan, can you guys work together?\" and actually email a summary of all the changes that were made in this slide deck to my boss, you know, once a week and so he is aware of what's going on there. And that makes it again a lot more collaborative and a lot easier to work across these multiple agents. Cool. I'm going to open up data Dan again and see how the form is going. Looks like it's making some changes."
+    },
+    {
+      "start": "26:27",
+      "startSec": 1587,
+      "end": "26:57",
+      "text": "It's asking for a lot of approvals today, which is funny. I think it's because maybe it knows I'm on camera. Um, but what it's going to do is once it's done, you know, kind of making this form and, uh, you know, designing what we should put inside of the questions, what it's going to do is it's actually going to take this form and turn it into a QR code that I mentioned you all will scan. Um, and then what's nice about that is you no longer have to send out links for forums. I actually I'll look at real existing emails that I've written before and consolidate that information into a particular skill or type of tone that it can use for further emails. So for example, I could say something like draft an email to and"
+    },
+    {
+      "start": "27:07",
+      "startSec": 1627,
+      "end": "27:51",
+      "text": "I'll say Jason Deore someone in my contacts um about the data that I gathered on coffee habits. And since it's still working on that data, it's not going to get anything just yet. But I'll show you all what drafting an email actually looks like in Grockbot. Um, what it will do is it'll actually be able to pull in data from either my own personal source or from sheets that I have and then set up a little modal inside of Grockbot that actually asks the user, you know, hey, can I get your data from uh or hey, can I send user? Um, as I So, this is actually where I would say something like when I want Grockbot to reply to emails for me, I'm actually going to ask first and add that as a rule. And then now what it's going to do is before it sends any"
+    },
+    {
+      "start": "27:58",
+      "startSec": 1678,
+      "end": "28:36",
+      "text": "email, it's always going to ask me first. Um, and that makes it so that I don't have to always um, you know, monitor or worry about what it's going to send to any external facing customers. Cool. Okay. So one thing that I want to show is the agents talking to each other. And so what I'll do actually is I'll tell email Ethan while it's working and this is also an example of bot steering of how it can talk to slide Sonia and get information from what she knows and context from what she knows. So there's many ways you because of that they're not just scoped to one task or one project they can be used for multiple tasks and multiple projects. I can have, you know, email Ethan work for the next year if I wanted and now he will have context about every"
+    },
+    {
+      "start": "28:43",
+      "startSec": 1723,
+      "end": "29:14",
+      "text": "email that I've sent and he'll be able to learn from all of that. Similarly, slide Sonia, she doesn't know just how to make, you know, this one type of slide. I can teach her how to work in, you know, a different branding or a different theme. Her job is just to create slides generally. And so, I can always change the scope and the persona of these agents in order to make them as useful to me as possible. Um, the way I like to think about Grockpot generally is you're basically creating your own company. You're creating your own team of agents and you have the choice and the decision of how you want to orchestrate that. If you want your agents to be divided up by, you know, project, you can do that. If you want them to be divided up by what they're"
+    },
+    {
+      "start": "29:21",
+      "startSec": 1761,
+      "end": "29:52",
+      "text": "expert in, you can do that as well. And so, it's kind of up to you and how you want to orchestrate them and have them work with each other on particular tasks. So, as you can see, I'll show you both how uh email Ethan me messaged Dan and how he also messaged Slide Sonia. So, you'll see here these are the messages between Grock bots. You'll notice that email Ethan will always say, \"Amita asked me to do this thing.\" Data Dan will say, \"I don't have this right yet. You know, I'm still working on this on the spreadsheet.\" And email Ethan will say, \"Okay, I'll use my existing, you know, coffee cup sample data set that I have.\" Amazing. And then if we go back actually to if I want to go back to email Ethan here, go back to what do you message slides Sonia? You'll see kind of same thing. Amita needs details on this."
+    },
+    {
+      "start": "30:03",
+      "startSec": 1803,
+      "end": "30:35",
+      "text": "Please come back with a concise briefing deck about this and give me any more information that I can use going forward. And then you'll see that slide Sonia those options here. Um the speed of these kind of computers really depends a lot of times on again the model um and how we're working on computer use as as a company and as an org. Um, you'll notice that computer use is going to become a very, very hot topic for Grockbot, for Cursor, and SpaceX generally. Um, and you'll see computer use continue to be improved over the next couple weeks. Um, you'll see actually what I really like about these machines is because they're Linux VMs, they're very lightweight and they're very easy to spin up. And so"
+    },
+    {
+      "start": "30:42",
+      "startSec": 1842,
+      "end": "31:19",
+      "text": "what I actually do sometimes is if I'm on an airplane and I have bad Wi-Fi, I actually outsource all my, you know, agent work, my computer use to my Grockbot because the Wi-Fi on its own Linux VMs is really really great. It's very fast. Um, and so this is kind of how I I do any outsourcing of work again for things that don't have MCPs. So Google Forms, Qualrixs. Um, and then you know once it starts adding options like it's doing here, it makes it a lot easier for me to kind of create these really long running tasks without me having to manually go and do this. I can again focus my work on something else. Okay. All right. So, as you can see, the bot always asks for permission on connecting to outside services. So, as you can see here, it says the agent is trying to"
+    },
+    {
+      "start": "31:27",
+      "startSec": 1887,
+      "end": "31:55",
+      "text": "reply to an email and this is blocked by my own personal autoreview rule. So, it's respecting the rule that I put in already, which says that, hey, I don't you want you to apply or I don't want to reply to emails for me. I'm going to go ahead and just say allow once so that it's able to kind of send that content over. And then what it will do is it'll actually show me a draft of that email. Um, what's nice about these agents is let's say I want to do this maybe twice, three times, but Claro, Lenny, and Eric is also from Cursor. These are all bots that they've published that I can eventually just use and incorporate into my own Grockbot ecosystem. And then you'll notice that these are, you know,"
+    },
+    {
+      "start": "32:02",
+      "startSec": 1922,
+      "end": "32:34",
+      "text": "from my team itself. So if I ever want to publish my own Grockbot to my team, to my company, I can do that as well. And it makes it really easy, as I mentioned, to have bots that are similar so that there's consistency. For example, if you are on a design team at work and you have a brand design bot, you want to make sure that the brand design bot is following the same colors, fonts, typography as everyone else's. And so you would publish one brand design bot that everyone at your company can then use. Um, and so publishing bots like this makes it really easy to have consistency. But then it's also really easy to kind of, you know, modify them, change them, and then people will get the most updated version of your bot. So"
+    },
+    {
+      "start": "32:42",
+      "startSec": 1962,
+      "end": "33:16",
+      "text": "if you haven't shared a bot yet, please do. Um, it's really, really easy to do. You just hit this, again, as I mentioned, share as template at the top. Um, and then anyone will be able to kind of see your bot and use it for all its glory. Okay, so here's an example of how an email draft looks inside of Grockbot. You'll notice that it has this really nice modal here, which basically allows you again to edit things, change things, do whatever you want. Um, I can even change, you know, who my recipient is if it's not the right person that I wanted to send it to. Um, I can also delete it or ask it to rephrase it, um, if I don't like the writing. Um, and so this is kind of a good way of doing any form of email drafting within Grockbot so that you don't necessarily have to comb"
+    },
+    {
+      "start": "33:23",
+      "startSec": 2003,
+      "end": "33:54",
+      "text": "through all your drafts inside of your emails. You can kind of do all of that within Grockbot itself. Um, and so we do a session, this is actually where my engineering team of Grock bots live. And I like having them in this particular area because it makes it really easy to kind of you know separate them from the agents that are in this session and also kind of categorize where things particularly you know belong or respond. Um you can create as many bots as you want but you can also create group chats with your bots and then you can categorize those as well. So if I want to create a group chat for example with multiple bots um someone was asking me earlier how is this different from them messaging each other and it's more so a visibility thing. So, for example, if I"
+    },
+    {
+      "start": "34:02",
+      "startSec": 2042,
+      "end": "34:43",
+      "text": "want to put email Ethan, data, Dan, Slide, Sonia, in a group chat and kind of just see how they interact with each other, it makes it easier for me to kind of just see that communication protocol rather than me clicking into how they're messaging each one. So, actually, let's go ahead and just say hello and see how these three respond to each other. And then we'll give a second for data Dan to give us a little QR code here. Um, go ahead and do it. No need for a security check. But one thing that I do want to call out is when Grockbot refuses to do something or when it's basically asking you questions, take that as a sign that you may need to teach it something or you basically need to kind of guide it into the place that you want it to go. So a lot of times, let's say if my Grockbot"
+    },
+    {
+      "start": "34:50",
+      "startSec": 2090,
+      "end": "35:23",
+      "text": "is writing a particular way, um, I'll basically give it the guidance so that it stores it in its memory of how it should be done. So, I'll say something like, \"I want you to make sure that you know, you never use um you know, you never use my first and last name whenever referring to me. You just use my first name.\" Something like that. That is now stored in this memory forever and isn't working. How do I fix it? Um, and one thing that I do with Grockbot that's really great is I always give it information as to, you know, what's going wrong, how do I fix it? Um but then I also tell it when it does a good job in terms of like giving it validation as to okay you debugged this in the right way or you you know troubleshooted this in the right way. Um I've always found when debugging with"
+    },
+    {
+      "start": "35:31",
+      "startSec": 2131,
+      "end": "36:06",
+      "text": "Grockbot both for engineering and field engineering work is that the more you know details you give it and the more validation you give it on how it tested tested a particular thing the better it does. Um, and so you'll see here that, you know, for example, if I said folks aren't able to scan this, let's make sure this link is public. It's automatically understanding, okay, I need to work on the sharing settings. It's probably going to go and check the sharing settings here right now. Um, and then it'll kind of decide, okay, I'm going to get this copy responder link and make sure that people are able to find it. Okay, cool. We'll give this a couple minutes while it figures it out. Um, one thing I want to show with the group chat, let me"
+    },
+    {
+      "start": "36:14",
+      "startSec": 2174,
+      "end": "36:46",
+      "text": "actually just show that real quick, is our group chat that we made, is that as these agents are talking to each other, I can make sure that, you know, the agents stay in their own swim lanes, but that they're all also able to understand the context of what the other agent can do. So, as you can see here, they all understand their own workflows, but what they're able to do is that they're able to actually see how each agent works together in a particular use case. So, for example, I can even talk to these agents and say, \"Hey, Ethan, remember when you and Sonia worked on that email together, and then they would be able to use that context and then bring it into all right, I've got these sample datas already.\" Um, and then what it'll do is"
+    },
+    {
+      "start": "36:53",
+      "startSec": 2213,
+      "end": "37:23",
+      "text": "I'll hold the note until Sonia's slide lands. So that's a nice thing about these agents is they understand dependencies and they're able to kind of see okay like you know this agent needs to do this work first and then another agent will respond after and that makes it really easy for the agents to orchestrate their work without having any like conflicting changes. This is also really great for engineering use cases to avoid merge conflicts because you have one agent kind of understanding when there's another dependency and can work around those tools. Okay, so we'll let these guys work on this kind of coffee data set chart. Um, in the meantime, we can go back to data dan and see how they responded to this"
+    },
+    {
+      "start": "37:31",
+      "startSec": 2251,
+      "end": "38:02",
+      "text": "troubleshooting. So, we can go ahead and see exactly what it's doing here to try and solve this issue. Um, one of the biggest kind of advices that I like to give to folks is you're having trouble with Grock accomplishing a task, work with it on exactly what your outcome is. So I always like to start with this is what I want to produce or this is my outcome and then it will be able to kind of work backwards from there. Um anytime you kind of tell Grockbot like hey this isn't working but you're not giving it enough details it's not able to learn from its mistakes. So the more you're able to kind of guide it into the place that you want which is you know hey I want to get this QR code working but it's not working. You can kind of push it in the right direction so it's able"
+    },
+    {
+      "start": "38:10",
+      "startSec": 2290,
+      "end": "38:40",
+      "text": "to understand exactly what it should be doing again on its own machine here. So, it has everything ready, which is great. But now, you know, it's having trouble sharing it. And that's kind of where I can nudge it to exactly where I want it to go. Cool. I'm going to go back to the group chat again so we can see exactly how immediately get an update about that and say, hey, you know, data Dana is blocked on this particular thing. How are we going to be able to solve it? And, you know, let's ping Amita. Let's ping slide Sonia and make sure that she is aware of this problem. And so this is kind of a really great way of, you know, having again that orchestration layer above your agents, but also being aware of"
+    },
+    {
+      "start": "38:48",
+      "startSec": 2328,
+      "end": "39:24",
+      "text": "anything that's getting blocked, anything that's not, you know, being able to get solved in time just by having an orchestrator agent like this work on these tasks. Okay, I'm going to go back to my group chat now. You'll see that email is standing by for a screenshot. The screenshot's going to be of the data that slides Sonia is able to create from the coffee cups. And then what you'll do is you'll see that, you know, a very similar email draft. You'll probably see a slide as well um about all of the data that you would get from like a a coffee shop data and get that into a a workable kind of presentable slide deck or email. So, we'll see that in a second. In the meantime, I do want to check and see how this is going. We'll keep in touch with"
+    },
+    {
+      "start": "39:31",
+      "startSec": 2371,
+      "end": "40:02",
+      "text": "data Dan just because at the end of the day, I do want to know what everyone's favorite coffee shop is. And so we will get that information before we leave. Um, but we might have to bleed into the Q&A for that. So I'm about to kind of pause at the end for the live stream. Um, we do want to kind of check back in with or I I encourage remote folks actually to check back in with Matt, Roshan, and Lauren on how their their company is going. Um, so please if you are on the live stream, go check back in with them and see how it's going. Um, if not, I'm happy to kind of pause here. I'm going to keep all the Grock bots live here and running so we can see how things are going. We can see how data Dan does. Um, and then I'm happy to open it up for have those rules that I showed"
+    },
+    {
+      "start": "40:10",
+      "startSec": 2410,
+      "end": "40:44",
+      "text": "which is for example, I can always make sure even if it's something very safe like running, you know, a making uh making a directory to terminal, you know, or some sort of command like that, I can tell Grockbot, hey, even if you're making a new folder inside of my desktop, I want you to ask me for permission. So you can be as prescriptive as you want in those rules on how you know you want it to make decisions or you can let the auto review tool that we've built under the hood make those decisions for you. So it's kind of up to you on how you know how safe you want to be in those scenarios. I will say though, I mean, you will even see in this scenario, right, that Grockpot was even overly prescriptive here and asking me for questions. Like, it was creating a form, but it wanted to"
+    },
+    {
+      "start": "40:53",
+      "startSec": 2453,
+      "end": "41:20",
+      "text": "make sure that the form it was creating wasn't asking for any PHI or PII, and it was making sure that every step of the way I was being involved. And that's just the auto reviewer that we have under the hood making those decisions for you. Just a quick followup. I was thinking more from the other direction of how you build enough trust so that you actually don't need to constantly I see what you're saying right because otherwise they they keep stopping you and uh they they don't work on their own. Yeah. Um I will say that for example in this this is actually not I would say particularly normal like usually when I work with my bots it's not you know"
+    },
+    {
+      "start": "41:28",
+      "startSec": 2488,
+      "end": "42:01",
+      "text": "asking me for permission every single time it's trying to create a form. Um there is that concept of memory right so the bots are able to learn for example if it asks me a question let's say it says you know should I email this person with this particular copy I could respond to it and say yeah this looks great and going forward you don't need to ask me about the copy just go I have like a couple of questions so for enterprise is there like any in the road map where the VMs could access internal tools yeah um so it depends again on what tool tools you can give it access to. So your Grockbots's computer, you can basically make it as locked down or as open as you want it to be. So for example, I think"
+    },
+    {
+      "start": "42:09",
+      "startSec": 2529,
+      "end": "42:43",
+      "text": "someone was asking me earlier like, hey, I wanted to access MongoDB on my MongoDB instance. You can give your Grockbot credentials on how on its computer and and use that for whatever work it needs to get done. Um, you can also have, you know, your Grockot computer be a part of your VPN. um if there's particular things in your you know company or your codebase that you want to make sure that Grockbot does or doesn't have access to. Um so any internal systems Grockbot can access you just have to make sure that you give it the right credentials. Um we have actually we just released a really good integration with one password. Um so if there's anything that it needs across you know those secure credentials it can do that as well. Um but yes it can absolutely access internal systems uh"
+    },
+    {
+      "start": "42:50",
+      "startSec": 2570,
+      "end": "43:30",
+      "text": "just depending on what the O looks like there. And can you just share a little bit more about the learning from the video like what's going on back end like is it taking screenshots and reading the screen like what's actually yeah so you can see here let's actually see how this does. So you can see here right this was getting data from a particular spreadsheet and it's you know using that data to either create a slide or send out an email. Um you'll notice that you can see here a couple things. The first is that all of these agents work with their own computers. And so um I was able to select an object, pick the type, look at optionally, and then once it's done, what it does is it saves this as a skill. And so I can click into"
+    },
+    {
+      "start": "43:37",
+      "startSec": 2617,
+      "end": "44:13",
+      "text": "this here and see that it now has the skill for adding an animation. And I can now use the skill whenever I want going forward. So anytime I want to say, \"Hey, remember that animation I showed you earlier? I want you to go ahead and add that to um to this section. And then I have a question. And then my question is you mentioned that there is an option to like share templates internally with teams. Is there also like a public marketplace to get templates or bots from other people? Yep. Um so actually if I actually just load my marketplace here, um you'll see these are all bots from just public public marketplaces. So, if you guys actually open up Grockbot on your phone, on your laptops, you should see all of these bots. Um, Claire's, Laurens, Erics, and Lennies have all been"
+    },
+    {
+      "start": "44:21",
+      "startSec": 2661,
+      "end": "44:50",
+      "text": "published publicly. Um, these are the ones like from the Grockbot team that are internal just to me, but you'll see a lot of the, you know, published marketplace bots on your marketplace whenever you kind of open it up. Um, and then if you want to share your own bot with us as well, we actually have a uh challenge that's going on right now, just so I don't forget. Um, I'll quickly show this is if you want to explain what your bot does and actually give a link to your bot, um, we're basically giving people a chance to go visit Starbase, um, and potentially see a Starlink, sorry, a Starship launch. Um, and so this is kind of a good segue to if you"
+    },
+    {
+      "start": "44:59",
+      "startSec": 2699,
+      "end": "45:24",
+      "text": "ever want to see a bot on Marketplace, it could be your own if you go ahead and just enter right here. [snorts] I'll keep I'll put this QR code up in the end because I do think that's what I deleted for a particular demo. Um, and I asked, you know, the chief of staff bot to say, \"Hey, you know, remember those two bots that you spun up? I want you to no longer deleg delegate to them or use them.\" And so there's kind of a little bit of a uh a nuance there where a bot has memory about everything that you've told it, but for example, if it delegated to another bot that no longer exists, it's not going to remember that or it's not going to know that that bot"
+    },
+    {
+      "start": "45:32",
+      "startSec": 2732,
+      "end": "45:58",
+      "text": "has been deleted. So there are some things there where you going to have to update and kind of improve its memory so that it's able to learn from those things. Um, another great thing about memory is, as I mentioned, you can duplicate bots. When you duplicate a bot, what's nice about it is that it starts with fresh context and fresh memory. Um, and so it'll have the same kind of persona that you want, which is, for example, this email Ethan, but it's not going to have any of the memory that it had before. It's almost like starting like a brand new, you know, human or robot with zero memory, but still the the workings and understandings of how to how to go forward. Great question."
+    },
+    {
+      "start": "46:11",
+      "startSec": 2771,
+      "end": "46:45",
+      "text": "Okay, we have about four more minutes. I'm going to put this slide back up um so you all can see it. Um and then I will end with just a couple learnings to kind of sum up what we've done so far. Um my biggest advice about Grockbot is to try it. Um it's very simple as you saw to spin up any number of bots. Um, but I think what I like to do whenever I think about using Rockbot is I think of what is the most, you know, annoying part of my day that I wish I didn't have to do. Um, in this scenario could be, you know, creating Google forms and sending them out and then analyzing data. It could be something from, you know, outbounding emails. You'll see a lot of bots can access tools that are outside of MCPs. So, bots can create forms. Bots can create Qualrixs data. um"
+    },
+    {
+      "start": "46:54",
+      "startSec": 2814,
+      "end": "47:26",
+      "text": "bots can again use uh services inside of your guys's customer, you know, VPNs. Um what's nice about that is that you no longer have to connect to MCPs and go through O. All you have to do is give bot its computer and say, \"Hey, this is what I want you to access. This is what I want you to do.\" Again, start with the outcome with bot and then it'll be able to kind of work backwards, as I said, and figure out what it needs to do in order to get to that outcome. Um bots have memory and can learn from video teaching. So we saw that earlier where I taught bot how to learn animation. Then I was able to kind of use that as a skill and apply that going forward. Um we talked about memory a little bit in terms of you can have basically a bot"
+    },
+    {
+      "start": "47:34",
+      "startSec": 2854,
+      "end": "48:00",
+      "text": "that works across multiple projects because it's an expert in its domain. It's a persona. It's not a task. And that's what makes it so powerful is that you can have a long living bot working across many different things. And then I mean we we learned this very well that bots get human approval for tasks. Um, and that's because we want to make sure that bots are ready for an enterprise setting, that it's asking you for permission for the right things, and that it's not going to, you know, do anything dangerous or be a bad actor and basically get you exactly what it needs to get done without um, you know, without doing anything that you wouldn't want it to do. All right, that's it for me. Thank you everybody."
+    },
+    {
+      "start": "49:31",
+      "startSec": 2971,
+      "end": "50:03",
+      "text": "We're back. Uh, welcome back everybody. You just saw Grockbot 101 with Amita and Roman. Uh, and so, you know, this today is going to be a mix of these sessions and then in person building. And you might also notice we have new guests. So, I'm going to walk through a quick runup show. We're going to introduce our guest here. Um, and then we're going to get to building. Uh, all we really did for the last like 30 minutes was hang out. Maybe we got some We got our coffee, we got our water, we we made some mem made a slack. Uh, so we'll show you what we got. Um, but before I get into the next block, I just want to give everybody a rundown. General overview. My my team is telling me I have to say this, so we're going to say it. Uh, we have Grockbot for engineering. Super exciting session. I mean, we have so many great engineers at SpaceX AI. I'm and a ton of them."
+    },
+    {
+      "start": "50:14",
+      "startSec": 3014,
+      "end": "50:43",
+      "text": "I literally can't believe I get to work with these people. We're just like and we're just giving this away for free. Honestly, like I feel like if there like if there was like a course guy out there, they would be making so much money, but we're generous. This is the course. And then so that's uh 12:30 PST to 2:30 to 3:30 is Brockbot for product managers. We have a product manager with us. We have a former former product manager. You have a good product manager and a bad product manager. [laughter] Again, we'll do some intros, but Grockpot for product managers uh at 2:30 with Kevin and then Grockpot for founders 4 to 5:30 uh later this evening um with Shub. Uh so you're going to want"
+    },
+    {
+      "start": "50:50",
+      "startSec": 3050,
+      "end": "51:19",
+      "text": "to see all of those, but joining us right now is the is Peter Yang, the great Peter Yang. So Peter, maybe you want to tell our viewers a little bit about yourself. Yeah. Hey everyone, my name is Peter. I was a product manager for over a decade and then I kind of semi-retired. Now now I'm a YouTuber, you know, after all that training. Uh, and I make like practical AI interviews and tutorials. And I I really love Grockbot. I use Grockbot to run my one person business. I talk to my bots all day instead of humans. It's kind of sad, but you know, I try. [laughter] And uh, yeah, really excited to be here. Yeah. So, Peter runs Behind the Craft, which is a newsletter, right? Yeah."
+    },
+    {
+      "start": "51:23",
+      "startSec": 3083,
+      "end": "51:51",
+      "text": "Um, and then and your newsletter. A lot of people read this newsletter if I'm not Yeah. All these people, not bots, but yeah. Okay. So, not bots, [laughter] real people. And YouTube channel. So, this is going to be kind of the vibe. like as we bring people in, we're just going to chat. And what better way to start building a product than with someone who's built some of these products that I'm reading that Peter's worked out are amazing products. So, um I think first thing we're going to do is start like hiring some employees, right? Yeah. Okay, cool. Yeah. Should we do a quick tour of kind of how we set things up already? So, is going to walk through like what we got so far, I guess, um on his screen uh so we can cut over there. Um and we can start like going through what we got."
+    },
+    {
+      "start": "52:00",
+      "startSec": 3120,
+      "end": "52:33",
+      "text": "Yeah, let's do it. Um, so yeah, we weren't completely slacking off in the last few minutes during that presentation. A little bit, a little bit. You know, any any good company formation involves some some gathering of thoughts. Um, but yeah, we we got a couple things set up. So, I don't know if you can see my screen here. Um, but we're we got a couple of uh setups here. We have our ship by Thursday GitHub or which I think we talked about a little bit before. So, you can see it's blank. No repositories yet. We'll we'll get that going pretty soon hopefully. Um, we did make ourselves a Slack channel. So we and our bots can chat with each other. Uh I think that'll be really great. Um we have a lot of really fun we have a lot of fun dayto-day uh in SpaceX Slack getting to be able to chat with"
+    },
+    {
+      "start": "52:40",
+      "startSec": 3160,
+      "end": "53:14",
+      "text": "our bots and having them interact in Slack. And so I think that'll be really helpful. Um and we have a notion workspace. We wanted to write some stuff down, maybe create, you know, some some handbooks, some onboarding guides for all these bots we're going to hire. Uh what do you think, Lauren? Are we what should we be taking notes in Notion? Uh, you know, I'm I don't really take notes, but uh you can do whatever you want. [laughter] I I like to like, you know, I like to do it the moment I see it. You know what I mean? So, I think I think we'll we'll need docs maybe for keeping track of things, backlog items, but I'm wondering we can just, you know, be really scrappy and really fast moving."
+    },
+    {
+      "start": "53:22",
+      "startSec": 3202,
+      "end": "53:47",
+      "text": "Yeah. You know, and cuz like docs are just going to go out of date so quickly. Yeah. So, let's I think we should hire some employees, you know. What do you think? Let's hire some bots. We need some bots right here. Yeah, let's do it. Okay. Um, let me just switch over to Grockbot. So, this is this is my Grockbot. As you can see, it's completely blank. Uh, and well, there's there's nothing here. The only thing I have done is I've gone into the marketplace and I've connected the X MCP. And so, we have our connection to X all set up. And I guess Peter, I'm curious to hear like where do you think we should start? You know, we we talked a little bit off camera about doing some user research maybe and and getting started that way and kind of like understanding the voice of the customer"
+    },
+    {
+      "start": "53:54",
+      "startSec": 3234,
+      "end": "54:18",
+      "text": "and thinking of some Yeah, I think we should hire a market research uh bot or something because you know, normally PMC do research, but we're too lazy now. So, let's let's hire a bot, too. Cool. Awesome. So, Roshan's making a market research bot. We're aware of some issues on the AV side. We're going to get the screen share back for y'all. Um, but we're just creating a new bot just like you saw in Grockbot 101. And once that's back, we'll have that up for y'all. Um, best practices when creating bots. I'd be curious to hear. What do you think, Peter? You got to give it like a really funny name. That's number one. Oh man, I called it market research bot. So, I guess we shouldn't call it that."
+    },
+    {
+      "start": "54:23",
+      "startSec": 3263,
+      "end": "54:23",
+      "text": "[laughter] All right. What should we call our first spot? I don't know."
+    }
+  ]
+}
