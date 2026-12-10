@@ -1,20 +1,29 @@
-# Lauren Tan (@poteto) Video Archive & Transcripts
+# Lauren Tan (@poteto) Agent Engineering Field Manual & Video Archive
 
-> Structured Chinese summaries, full transcripts, and categorized index for all 54 public talks, podcasts, live demos, and bilingual mirrors of Lauren Tan (@poteto), curated from https://x.com/star_flow_ai/status/2130256713039413434.
+> Comprehensive Chinese & primary-source English archive for Lauren Tan (@poteto): 55 videos (18 primary transcripts, 26 readable entries), 8 X long-form articles, 39 X prompt posts, pstack v0.15.51 (60 skills & 24 principles), interactive Prompt Clinic, High Output Management mapping, 12 vocabulary terms, and verified facts ledger.
 
 - Canonical URL: https://poteto.qiwihui.com/
+- Prompt Clinic & Overview: https://poteto.qiwihui.com/#overview
+- Videos & Transcripts (55): https://poteto.qiwihui.com/#videos
+- X Prompts (39): https://poteto.qiwihui.com/#prompts
+- X Long-Form Articles (8): https://poteto.qiwihui.com/#articles
+- pstack & Grove Management: https://poteto.qiwihui.com/#pstack
+- Vocabulary & Verified Facts: https://poteto.qiwihui.com/#reference
 - Full Reference Text: https://poteto.qiwihui.com/llms-full.txt
-- Machine Catalog JSON: https://poteto.qiwihui.com/data/catalog.json
-- Coverage: 54 total videos, 17 primary transcripts (25 entries linked with readable transcript/notes), 54 structured Chinese summaries.
+- JSON Datasets: https://poteto.qiwihui.com/data/catalog.json, https://poteto.qiwihui.com/data/articles.json, https://poteto.qiwihui.com/data/prompts.json, https://poteto.qiwihui.com/data/pstack.json, https://poteto.qiwihui.com/data/clinic.json, https://poteto.qiwihui.com/data/knowledge.json
 
-## Sections
+## 8 X Long-Form Articles
 
-- **2026 Grok Bot 与 AI Agent 工程演讲、播客及深度访谈** (10 videos)
-- **Grok Bot Galaxy 72 小时直播与 X 原生实战演示视频** (9 videos)
-- **中文社区高赞双语字幕镜像（Bilibili / YouTube）** (11 videos)
-- **早期工程生涯技术演讲、播客与编程直播（2015 - 2025）** (24 videos)
+- [用 Grok Bot 自动化各类事务 (Automate Anything with Grok Bot)](https://poteto.qiwihui.com/#a=2123159537016533493): 明确目标并对齐流程与数据源后，普通人也能用 Grok Bot 自动完成电脑工作。
+- [编码已死，编码永生 (Coding is dead, long live Coding)](https://poteto.qiwihui.com/#a=2103571281014861957): 手写代码的工艺正在消逝，但编程精神留在模型权重中并向更多自然语言创造者开放。
+- [pstack 完全指南第二篇 调研、规划、原型与架构 (The Complete Guide to pstack Pt. 2)](https://poteto.qiwihui.com/#a=2097732320606507506): 用反问复述与历史检索补齐上下文，以可运行原型和竞争式架构替代空洞的计划文档。
+- [pstack 完全指南第一篇 验证是一切的基础 (The Complete Guide to pstack Pt. 1)](https://poteto.qiwihui.com/#a=2094457600259842065): 把验证建为基础设施，用专用 CLI、功能地图与云代理支撑高频高质量交付。
+- [值得信赖的自动化循环 (Loops You Can Trust)](https://poteto.qiwihui.com/#a=2069824386283319343): 借管理杠杆解决验证瓶颈，以逐级停线与实证留痕构建可信赖的自动循环。
+- [我如何使用 Cursor (How I Use Cursor)](https://poteto.qiwihui.com/#a=2058975157503570132): 先用 pstack 做深单点严谨工程，再把可信修复扩至云端机器人 Benny。
+- [编码已死，工程永生 (Coding is Dead, Long Live Engineering)](https://poteto.qiwihui.com/#a=2014823103239749881): 模型已非瓶颈，工程师正转向构建上下文外围系统并像管理工厂一样调度软件生产。
+- [deepcoding 先置入上下文再让 Agent 写代码 (deepcoding)](https://poteto.qiwihui.com/#a=2014257661035094246): 逆转先写后改的痛苦金字塔，写代码前先注入高信噪比上下文防止模型污染窗口。
 
-## Featured 2026 Talks & Interviews
+## Featured 2026 Videos
 
 - [#01 Latent Space 深度访谈｜Deep Dive on Grok Bot 1.0（YouTube 原标题：Why Bots are Hot，2026-12-04，63 分钟）](https://poteto.qiwihui.com/#v=01): 剖析 Grok Bot 1.0 多人会议协作，梳理连接器阶梯与技能防污染设计。
 - [#02 AI Engineer CODE 大会演讲｜All Code Is Slop (Except Mine)（2026-11-14，18 分钟）](https://poteto.qiwihui.com/#v=02): 单月 3000 个 PR 靠倒置信任金字塔，用框架硬约束与多维验证替代人工审阅。
@@ -26,3 +35,4 @@
 - [#08 本人 X 平台演讲录像｜Here's how I shipped 2,500 PRs last month to production（原定伦敦 Cursor Compile 演讲，2026-09-21，38 分钟）](https://poteto.qiwihui.com/#v=08): 先建验证与代码底座信任再扩并行，靠米其林厨房模式月交两千 PR。
 - [#09 Maven 实战工作坊｜How Cursor Turned AI Agents Into Better Engineers（2026-08-12，59 分钟）](https://poteto.qiwihui.com/#v=09): Maven 工作坊详解 Feature Map 验证、隐蔽评测与五层代码硬约束。
 - [#10 MTS 直播专访｜Are Agents About to Replace Software Engineering?（2026-08-13，28 分钟）](https://poteto.qiwihui.com/#v=10): Grok Bot 发布次日现场演示，结合 Grok 4.6 数据阐明工程师转向底座建设。
+- [#55 Perfology 深度专访｜How a SpaceX AI Engineer Builds a Team of AI Agents（2026-11，55 分钟）](https://poteto.qiwihui.com/#v=55): 构建验证闭环与强 CI 架构约束，实现月合入上千 PR 且可控迭代。

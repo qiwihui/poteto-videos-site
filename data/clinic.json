@@ -1,0 +1,118 @@
+{
+  "total": 8,
+  "items": [
+    {
+      "id": "01",
+      "tag": "意图对齐",
+      "symptom": "需求比较散或者口述了一大堆背景，担心 Agent 理解歪了直接闷头白干一小时。",
+      "diagnosis": "她最常用的开工起手式是在动任何代码前先让模型复述意图，该条 X 原帖获得 13.6k 赞。把隐含假设摆到台面上核对一次，能直接拦截早期方向性返工。",
+      "promptEn": "restate in your own words what you think my goals are and what the problem i'm trying to solve is",
+      "pstackSkills": [
+        "/in-your-own-words"
+      ],
+      "principle": "Foundational Thinking",
+      "sourceId": "2104744961904394699",
+      "sourceLabel": "X 原帖 (13.6k 赞)"
+    },
+    {
+      "id": "02",
+      "tag": "提示词放大",
+      "symptom": "提示词写得太客气太保守，Agent 只交出表面能跑的局部补丁，达不到专业工程师的水准。",
+      "diagnosis": "她在获 39.9k 赞的高赞推文里提出提示词应该显得有点疯狂，直接要求百倍提速或把修过的 Bug 全转成属性测试。配合 /sharpen 追问一线专家会从什么原始材料下手并做实验定夺，能把任务深度拉满。",
+      "promptEn": "I want a deeper version of this task, not a bigger one. Before rewriting it, do four things:\n\n1. Say what a top professional in this field would do here that I'm not asking for.\n2. Name the rawest material they would start from instead of what has already been digested for me.\n3. Name the specific methods and tools they would use.\n4. Say what, other than you or me, would show the result is right.\n\nThen rewrite my prompt to ask for exactly that.\n\nHave the rewritten prompt ask the agent to prototype any choice an experiment can settle and recommend an option based on what it observed. Leave product or preference choices that no experiment can settle for me to make.",
+      "pstackSkills": [
+        "/sharpen"
+      ],
+      "principle": "Build the Lever",
+      "sourceId": "2126754224843473374",
+      "sourceLabel": "X 原帖 (39.9k 赞)"
+    },
+    {
+      "id": "03",
+      "tag": "词汇扩容",
+      "symptom": "脑子里大概知道想要什么交互手感和系统特性，却叫不出专业名词导致来回返工。",
+      "diagnosis": "在获 14.7k 赞的原帖中她指出人只能向模型索要自己想象得出的东西，例如游戏手感里的土狼时间和命中停顿或分布式里的线性一致性。先用 /reframe 从代码和相邻领域抽取出 8 到 12 个专业术语再重写需求，能一次对齐实现规格。",
+      "promptEn": "Teach the operator the expert words for what they are building. Start from their own files, code and description, not a summary.\n\n1. Give 8 to 12 terms, ranked by how much each would change what gets built. For each, give the word and its meaning in one plain sentence, the part of their description it names, one real project, paper or system that uses it that way, with a link, and what it lets them ask an agent for.\n2. Pick 2 or 3 neighboring fields that solved the same shape of problem under other names. For each, say what carries over, where the analogy breaks, and which terms come back.\n3. Name what they didn't mention but should care about.\n4. Rewrite their description with the new words.",
+      "pstackSkills": [
+        "/reframe"
+      ],
+      "principle": "Model the Domain",
+      "sourceId": "2128224903812006072",
+      "sourceLabel": "X 原帖 (14.7k 赞)"
+    },
+    {
+      "id": "04",
+      "tag": "实证验真",
+      "symptom": "Agent 自己跑完单测就口头汇报已经修好，实际打开界面或运行程序照样报错。",
+      "diagnosis": "她在获 9.3k 赞的实证推文里指出，必须在提示词里要求模型用真实运行结果来证明而非口头自夸。搭配 /create-verification-skill 建好操作指引与功能地图，就能让 Agent 像真实用户一样跑通流程并交付截图或日志。",
+      "promptEn": "Verify every output by checking the real thing directly: run the feature, read the actual value, inspect the diff. Proxies (file mtimes, self-reports, cached output, \"it compiles\") do not count. When a check fails, suspect the observation method before the system.",
+      "pstackSkills": [
+        "/create-verification-skill",
+        "/maintain-verification-skill"
+      ],
+      "principle": "Prove It Works",
+      "sourceId": "2127183911050690606",
+      "sourceLabel": "X 原帖 (9.3k 赞)"
+    },
+    {
+      "id": "05",
+      "tag": "环境加固",
+      "symptom": "同一种低级错误已经在对话里纠正过三四遍，换个新会话 Agent 还是照犯不误。",
+      "diagnosis": "她在获 4.4k 赞的原帖里指出，反复口头纠偏属于微观管理，根因在于代码库环境允许这种错误通过编译。用 /correct 与 /architect 翻查提交记录定位高频陷阱，优先用架构、强类型和报错即指明改法的 lint 把错误封死。",
+      "promptEn": "/poteto-mode create a new Project agent to refactor and rearchitect my repo so that our architecture is more agent friendly. it should use both the /correct and /architect skill to look through past commits and find the most common pitfalls that agents fall into, whether its with code quality, performance, or bugs. if relevant you can also use the /recall skill to find past conversations for context. it should make a high level plan for me to review. it should also answer its own open questions by prototyping rather than defer to me. come back to me with a plan backed by real data.",
+      "pstackSkills": [
+        "/correct",
+        "/architect"
+      ],
+      "principle": "Fix Root Causes",
+      "sourceId": "2106542593656111276",
+      "sourceLabel": "X 原帖 (4.4k 赞)"
+    },
+    {
+      "id": "06",
+      "tag": "文本清债",
+      "symptom": "仓库里 AGENTS.md、规则和技能文档越写越长，模型反而经常忽略指令甚至表现变差。",
+      "diagnosis": "她在获 23.9k 赞的审计长帖里指出，多余的非结构化文本会污染上下文并拖低模型评测分数。运行 /no-prose 把能编码检查的规则全部迁进类型、lint 和测试，再对剩余文本做三组盲测消融，凡是拿不出 2 分以上实测提升的文字一律删除。",
+      "promptEn": "Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.\n\n1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:\n   - Restates code or types (delete)\n   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)\n   - Irreducible judgment call (candidate to keep, only if concise)\n\n2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.\n\n3. Run a blinded ablation eval before keeping any remaining instructions/skills:\n   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.\n   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).\n   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:\n     - A: full current instructions/skills\n     - B: domain-only instructions\n     - C: minimal root instructions only (0 skills/extra docs)\n   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).\n   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.\n\n4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.",
+      "pstackSkills": [
+        "/no-prose",
+        "/no-comments"
+      ],
+      "principle": "Encode Lessons in Structure",
+      "sourceId": "2128595523787431957",
+      "sourceLabel": "X 原帖 (23.9k 赞)"
+    },
+    {
+      "id": "07",
+      "tag": "通宵自治",
+      "symptom": "想把大改动交给 Agent 夜间自动跑完，但醒来面对一堆提交和未知风险不敢合入。",
+      "diagnosis": "她在获 1.5k 赞的云端 Agent 帖中指出，想让人睡觉时让 Agent 自动合代码，必须先备齐独立执行环境与验证群。配合 /figure-it-out 与 /show-me-your-work 逐轮记录带证据路径的决策日志，醒后再用 /bro 一键汇总待办。",
+      "promptEn": "You own the exit condition. Define done, then drive to it without stopping. State the exit condition as a checkable predicate before the first iteration (tests green, repro fixed, all N PRs merged, pixel-diff zero). Checkpoint every iteration via the show-me-your-work skill, a row for what changed and whether the predicate moved. Stop when the predicate is met.",
+      "pstackSkills": [
+        "/figure-it-out",
+        "/show-me-your-work",
+        "/swarm",
+        "/bro"
+      ],
+      "principle": "Never Block on the Human",
+      "sourceId": "2087977008253071816",
+      "sourceLabel": "X 原帖 (1.5k 赞)"
+    },
+    {
+      "id": "08",
+      "tag": "陌生代码库",
+      "symptom": "刚接手一个完全陌生的模块或老仓库，没摸清全局数据流向和隐含状态前不敢动手改代码。",
+      "diagnosis": "她在获 5.0k 赞的原帖中推荐先找出应用里所有隐式状态机并用 /statechart 画出核心路径。再配合 pstack 的 /how 与 /why 只读摸清模块归属、运行流向和历史设计取舍，建立可靠心智模型后再切入修改。",
+      "promptEn": "You are writing an architectural explanation for a senior engineer. Explore the codebase and write an explanation that a senior engineer unfamiliar with this area could read and walk away with a solid mental model. They should understand the architecture well enough to start working in it confidently. You have read-only access to the codebase.",
+      "pstackSkills": [
+        "/how",
+        "/why",
+        "/teach",
+        "/statechart"
+      ],
+      "principle": "Minimize Reader Load",
+      "sourceId": "2119521036660314339",
+      "sourceLabel": "X 原帖 (5.0k 赞)"
+    }
+  ]
+}

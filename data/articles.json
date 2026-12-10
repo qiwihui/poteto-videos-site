@@ -1,0 +1,259 @@
+{
+  "total": 8,
+  "items": [
+    {
+      "id": "2123159537016533493",
+      "num": 1,
+      "title": "Automate Anything with Grok Bot",
+      "titleZh": "用 Grok Bot 自动化各类事务",
+      "date": "2026-11-18",
+      "likes": 19931,
+      "retweets": 2197,
+      "bookmarks": 37715,
+      "views": 3670015,
+      "wordCount": 2216,
+      "paragraphCount": 67,
+      "url": "https://x.com/poteto/status/2123159537016533493",
+      "articleUrl": "https://x.com/i/article/2122921713864171520",
+      "file": "data/articles/2123159537016533493.json",
+      "tldr": "明确目标并对齐流程与数据源后，普通人也能用 Grok Bot 自动完成电脑工作。",
+      "overview": "这篇长文面向非技术用户，说明如何将日常工作拆解为目标与流程两个部分并交给 Grok Bot 自动执行。作者强调不要把填表或发邮件等过程步骤误当成最终目标，而应先对齐业务结果。具体做法包括用语音口述完整流程、逐步追问补齐隐性判断标准、打通反馈数据源与唯一标识，以及通过 Routines 设定定时或事件触发。",
+      "keyPoints": [
+        "自动化分为目标与流程两层，创建新机器人 Potato 后应先说明增收或降本等业务目标，也可让机器人反过来通过提问访谈帮你明确目标，再一起优化实现路径。",
+        "用 Grok Bot 的语音听写一次性口述操作步骤、注意事项、常用工具、核验方式以及信息与反馈来源，先让机器人用通俗英语复述计划并确认，之后再连接各类应用执行。",
+        "通过具体异常案例与一次一问的对话方式教会机器人隐性判断标准，例如当邮件与预约系统时间冲突时该采信哪一端，以及如何追踪待确认信息以免重复下单。",
+        "为机器人接入邮件或 Yelp 评价等反馈渠道以实现自我改进，需要时可直接让 Grok Bot 开发记录到店、接车、施工与完工时间的轻应用，并用客户邮箱、订单号或工号等唯一标识串联跨系统数据。",
+        "脱离人工手动触发需要配置 Routines，由新邮件、Slack 或 Teams 消息或固定周期自动唤醒机器人执行任务，初学者也可直接安装机器人设计助手 Dr Eggbot 来生成高质量配置。"
+      ],
+      "topics": [
+        "Grok Bot",
+        "Routines",
+        "Dr Eggbot",
+        "工作流自动化"
+      ],
+      "evidenceScope": "基于 X 原创长文全文"
+    },
+    {
+      "id": "2103571281014861957",
+      "num": 2,
+      "title": "Coding is dead, long live Coding",
+      "titleZh": "编码已死，编码永生",
+      "date": "2026-09-25",
+      "likes": 2841,
+      "retweets": 226,
+      "bookmarks": 2650,
+      "views": 197769,
+      "wordCount": 457,
+      "paragraphCount": 9,
+      "url": "https://x.com/poteto/status/2103571281014861957",
+      "articleUrl": "https://x.com/i/article/2103566873501835264",
+      "file": "data/articles/2103571281014861957.json",
+      "tldr": "手写代码的工艺正在消逝，但编程精神留在模型权重中并向更多自然语言创造者开放。",
+      "overview": "这是一篇 457 词的短文，回应工程师群体对 AI 取代手写代码乐趣的失落情绪。作者结合自己高中接触 marquee 标签入行的经历表示理解，同时指出前代程序员的知识已沉淀在模型权重、语言与框架之中。她认为自然语言编程将让过去受限于技术门槛的人群也能参与创造，从而带来更大规模的软件产出。",
+      "keyPoints": [
+        "作者认同 Thorsten Ball 关于手写代码如同意大利手工制鞋的比喻，承认亲手打磨每行代码的触感与解决问题的乐趣正在消退，并认为这种失落感值得尊重。",
+        "当前 AI 工具的受益者归功于前代工程师积累的语言、框架与知识体系，这些工程经验已经以另一种形式保存在当今模型的权重之内。",
+        "自然语言表达意图与目标的门槛大幅下降，作者对从未接触过编程的新一代创造者能够造出比过去更快、更高质量的产品感到期待。",
+        "对作者本人而言，过去受限于个人编码能力而无法实现的构想，如今只要组织好提示词与上下文就能交由 Agent 落地，因此她对编程的热爱反而超过以往。"
+      ],
+      "topics": [
+        "AI 编程",
+        "自然语言编程",
+        "软件文化"
+      ],
+      "evidenceScope": "基于 X 原创长文全文"
+    },
+    {
+      "id": "2097732320606507506",
+      "num": 3,
+      "title": "The Complete Guide to pstack Pt. 2",
+      "titleZh": "pstack 完全指南第二篇 调研、规划、原型与架构",
+      "date": "2026-09-09",
+      "likes": 6166,
+      "retweets": 515,
+      "bookmarks": 11635,
+      "views": 782448,
+      "wordCount": 3213,
+      "paragraphCount": 109,
+      "url": "https://x.com/poteto/status/2097732320606507506",
+      "articleUrl": "https://x.com/i/article/2094940651607715840",
+      "file": "data/articles/2097732320606507506.json",
+      "tldr": "用反问复述与历史检索补齐上下文，以可运行原型和竞争式架构替代空洞的计划文档。",
+      "overview": "作为 pstack 指南的第二篇，本文系统介绍在验证技能就绪后如何开展调研、设计与规划。作者认为常规的计划模式往往过度规定实现细节却缺少实证依据，导致代理照着长文档产生虚幻进度感。因此她主张用 /teach、/how、/why 与 /recall 整理问题背景，再通过 README 驱动开发、多分支原型实测以及多模型竞争式 /architect 流程用代码做规划。",
+      "keyPoints": [
+        "针对前沿模型常见的意图理解不足与上下文缺失两大失败模式，先用间接提示让 Agent 用自己的话复述 Slack 讨论中的本质问题，再用 /how 派发快速子代理追踪运行时机制，用 /why 并行检索 Git、Linear、Notion、Slack、Datadog、Sentry 与数仓证据，并用 /recall 提取过往对话上下文。",
+        "开发共享框架或工具库时采用 README 驱动开发与 /technical-writing 技能，按 Diátaxis 框架严格区分教程、操作指南、参考手册和原理解析四类文档并配合 /unslop 去除套话，使文档成为 Agent 可对照验证的明确靶标。",
+        "放弃空泛的文字计划评审，改用 /poteto-mode 内置 23 个剧本中的原型剧本，在应用内放置开关同时生成两到三个可交互变体，调用 /control-app 采集截图、视频与真实耗时，用实测数据选出最佳方案。",
+        "涉及跨边界设计时调用 /architect 走完五步闭环，先摸底现状，再并发调度多家族模型给出调用示例与类型签名，由跨模型裁判合成最优架构后填充逻辑，一旦实现中发现需要绕道或强制类型转换便推倒重来。",
+        "大型改造在设计定型后才启用多阶段执行剧本，要求每项任务都必须具备单元测试之外的真实运行证明，并通过结构校验脚本检查计划格式，执行时拆分为小型独立 PR，大型项目临时提交到仓库的计划文件在完工后统一删除。"
+      ],
+      "topics": [
+        "pstack",
+        "上下文工程",
+        "原型验证",
+        "软件架构",
+        "Diátaxis"
+      ],
+      "evidenceScope": "基于 X 原创长文全文"
+    },
+    {
+      "id": "2094457600259842065",
+      "num": 4,
+      "title": "The Complete Guide to pstack Pt. 1",
+      "titleZh": "pstack 完全指南第一篇 验证是一切的基础",
+      "date": "2026-08-31",
+      "likes": 8297,
+      "retweets": 781,
+      "bookmarks": 19425,
+      "views": 1334831,
+      "wordCount": 2708,
+      "paragraphCount": 73,
+      "url": "https://x.com/poteto/status/2094457600259842065",
+      "articleUrl": "https://x.com/i/article/2094151284949688320",
+      "file": "data/articles/2094457600259842065.json",
+      "tldr": "把验证建为基础设施，用专用 CLI、功能地图与云代理支撑高频高质量交付。",
+      "overview": "这是 pstack 系列指南的第一篇，解释作者如何在保证质量的前提下每月向生产环境交付 2000 个 PR。核心观点是验证能力不是普通技能，而是能让全员和非工程师都能安全贡献代码的团队基础设施。文章详细介绍了用 /create-verification-skill 生成控制 CLI、用 Feature Map 压缩界面导航知识，以及从本地 worktree 转向 Cursor Cloud Agents 的工程路径。",
+      "keyPoints": [
+        "以验证闭环解除人工瓶颈，作者在 Grok Bot 团队每天合入数百个 PR 的同时不停机重构代码库核心架构，证明只要 Agent 能自证修改正确，产出量与代码质量可以同步提升。",
+        "安装 pstack 与 Dr Eggbot 后运行 /create-verification-skill，优先选用具备成熟调试接口的技术栈，例如 Web 与 Electron 接入 Chrome DevTools Protocol，iOS 接入模拟器，必要时通过 lldb 或开发期旁路包自建观测能力。",
+        "贯彻 Build the Lever 原则，把应用操作、数据库填充、鉴权测试和环境拉起封装成对 Agent 友好的可组合 CLI，具备子命令渐进披露、--dry-run 安全试跑、可指导纠错的报错文案、详尽帮助文本以及 JSON 结构化输出。",
+        "放弃受本地硬盘和端口限制、通常最多并发约 10 个的 git worktree，改用基于环境快照秒级启动的 Cursor Cloud Agents，在 Grok Bot 中以协调者角色派发云代理执行 /poteto-mode 与 /swarm 并回传视频截图证据。",
+        "在验证技能目录下建立 Feature Map，即 references/features/README.md，作为节省 Token 的物化记忆记录全站功能入口与交互方式，并通过每日例行任务运行 /maintain-verification-skill 防止文档随产品迭代过期。"
+      ],
+      "topics": [
+        "pstack",
+        "Agent 验证",
+        "Feature Map",
+        "Cloud Agents",
+        "CLI 工具链"
+      ],
+      "evidenceScope": "基于 X 原创长文全文"
+    },
+    {
+      "id": "2069824386283319343",
+      "num": 5,
+      "title": "Loops You Can Trust",
+      "titleZh": "值得信赖的自动化循环",
+      "date": "2026-06-24",
+      "likes": 1406,
+      "retweets": 146,
+      "bookmarks": 3229,
+      "views": 323177,
+      "wordCount": 2834,
+      "paragraphCount": 69,
+      "url": "https://x.com/poteto/status/2069824386283319343",
+      "articleUrl": "https://x.com/i/article/2066965659259686912",
+      "file": "data/articles/2069824386283319343.json",
+      "tldr": "借管理杠杆解决验证瓶颈，以逐级停线与实证留痕构建可信赖的自动循环。",
+      "overview": "作者将 Andy Grove 在高产出管理中的三分钟煮蛋模型迁移到 AI 编程，指出验证才是制约整个研发吞吐量的最长工序。文章结合她在 Cursor 解决 Agents Window 崩溃、搭建四段式自动修 bug 流水线 benny 以及推进 UI 库向 StyleX 迁移的一手实战，阐述如何让 Agent 在无人看管下可靠运转。核心方法包括赋权每道工序随时喊停、用脚本取代不确定的模型判断，以及把失败教训沉淀为工具与校验器。",
+      "keyPoints": [
+        "把 Agent 当作能力出众却有失忆症的新员工，作者入职 Cursor 第二天面对 Agents Window 在 4GB 内存上限前崩溃的难题，迅速开发 /control-glass 让 Agent 接入 CDP 抓取 CPU 与堆快照，再用 worktree 隔离端口和状态实现安全并发。",
+        "基于 Cursor Automations 搭建四阶段开源维护流水线 benny，在 Slack 中依次完成多模态分诊、云端桌面连续两次稳定复现录屏、人工把关后由修复代理提草稿 PR，以及验证在途 PR，且任一环节判定风险过高或非缺陷均可直接停线拦截。",
+        "坚持信任但要核实原则，所有能用确定性脚本完成的工作都不交给模型自由发挥，长程任务使用 /show-me-your-work 生成只追加的 TSV 决策日志并由异构模型复核，代码迁移则先手工做通一例再沉淀为 codemod 与校验脚本。",
+        "从一次性近 40 万行含验证产物的 UI 库 StyleX 迁移吸取教训，尽管生成 CSS 从逾 3 万行降至约 6000 行且像素对齐，内测仍暴露出 z-index 与全局样式冲突，遂重构为每日自动迁移一个叶子组件的增量循环，覆盖亮暗及高对比度主题与全部交互态截图比对，在最低成本环节拦截回归。"
+      ],
+      "topics": [
+        "Agent 循环",
+        "Cursor Automations",
+        "benny",
+        "StyleX 迁移",
+        "高产出管理"
+      ],
+      "evidenceScope": "基于 X 原创长文全文"
+    },
+    {
+      "id": "2058975157503570132",
+      "num": 6,
+      "title": "How I Use Cursor",
+      "titleZh": "我如何使用 Cursor",
+      "date": "2026-05-25",
+      "likes": 2471,
+      "retweets": 215,
+      "bookmarks": 4383,
+      "views": 581456,
+      "wordCount": 2049,
+      "paragraphCount": 60,
+      "url": "https://x.com/poteto/status/2058975157503570132",
+      "articleUrl": "https://x.com/i/article/2057201109002059776",
+      "file": "data/articles/2058975157503570132.json",
+      "tldr": "先用 pstack 做深单点严谨工程，再把可信修复扩至云端机器人 Benny。",
+      "overview": "作者讲述自己从月费 200 美元的 Claude Code 重度用户转投 Cursor 的使用体验，并首次正式开源个人工程技能集 pstack。她指出在没有建立工程严谨度前盲目并发多个代理只会加速制造低质代码，正确次序是先求深度再做广度。文中还展示了基于 Cursor Automations 搭建的内部维护机器人 Benny 雏形，演示如何把 Slack 内测反馈自动转化为复现视频与带证据的 PR。",
+      "keyPoints": [
+        "两天的现场面试体验让作者发现 Cursor 相比终端工具的三项优势，即同一会话内按前端与系统任务热切换 Opus 与 Codex 等多模型、快速且不显著损伤智能的上下文压缩，以及内置浏览器与 Design Mode 等图形界面能力。",
+        "批评各类仅在 CLI 外壳上套壳的并发编排器只暴露了人工仍在充当调度者的隐性需求，在缺乏信任与验证的前提下横向铺开并发只会成倍放大返工与 Token 浪费。",
+        "开源插件 pstack 以总控技能 /poteto-mode 为核心路由各类任务剧本，并提供 /how、/why、/architect、/arena、/interrogate、/tdd、/unslop、/reflect、/figure-it-out、/show-me-your-work 与 /automate-me 等按需技能，追求用最少代码产生最大工程价值。",
+        "结合 Cursor Automations 打造运维机器人 Benny 承接内部 Slack 测试版报错，先综合截图视频、Git 提交与 Notion 文档做分诊建单，再调用 /orchestrate 派发云代理通过 CDP 操控桌面复现、抓取修复前后的 CPU 追踪与视频并提交审核 PR。"
+      ],
+      "topics": [
+        "Cursor",
+        "pstack",
+        "多模型协作",
+        "Benny",
+        "Agent 编排"
+      ],
+      "evidenceScope": "基于 X 原创长文全文"
+    },
+    {
+      "id": "2014823103239749881",
+      "num": 7,
+      "title": "Coding is Dead, Long Live Engineering",
+      "titleZh": "编码已死，工程永生",
+      "date": "2026-01-23",
+      "likes": 92,
+      "retweets": 16,
+      "bookmarks": 86,
+      "views": 20458,
+      "wordCount": 737,
+      "paragraphCount": 18,
+      "url": "https://x.com/poteto/status/2014823103239749881",
+      "articleUrl": "https://x.com/i/article/2014803131457273859",
+      "file": "data/articles/2014823103239749881.json",
+      "tldr": "模型已非瓶颈，工程师正转向构建上下文外围系统并像管理工厂一样调度软件生产。",
+      "overview": "这篇文章讨论行业对 AI 杀死软件工程以及大模型写代码不好用的两极争议，提出 2026 年用不好 AI 本质上是上下文工程能力不足。作者引用 Ryan Dahl 关于人类手写语法时代终结的观点，强调工程思考反而比以往更重要，开发者需要把自己积累的系统设计经验包装成规则、技能与检索工具加载给代理。她用游戏 Factorio 做比喻，指出软件工程师正在从手持铁镐挖矿转为设计、重构和维护自动化产线。",
+      "keyPoints": [
+        "认同 Ryan Dahl 的判断即直接编写语法的工作正在结束，但反驳 AI 无法胜任生产代码的说法，指出模型本身已足够强大，真正制约产出质量的是开发者提供的规则、技能、内部检索与提示方式。",
+        "将 Agent 视为融合了个人及同事工程经验的数字分身，举例提到自己认识的一位顶尖工程师教会 Claude 理解复杂项目后，成功解开了困扰团队一年多的顽固缺陷。",
+        "围绕 Claude Code 或 Codex 构建配套约束与工具链成为新的工程能力分水岭，老一代工程师需要主动完成心智模型转换并持续学习这套方法。",
+        "以 Factorio 类比软件工程转型，程序员不再亲自敲打底层逻辑矿石，而是搭建无人机、铁轨与自动化产线并持续优化系统架构，否则工厂就会频繁故障并迫使人不断救火。"
+      ],
+      "topics": [
+        "上下文工程",
+        "Agent 工具链",
+        "Factorio 类比",
+        "软件工程转型"
+      ],
+      "evidenceScope": "基于 X 原创长文全文"
+    },
+    {
+      "id": "2014257661035094246",
+      "num": 8,
+      "title": "deepcoding",
+      "titleZh": "deepcoding 先置入上下文再让 Agent 写代码",
+      "date": "2026-01-22",
+      "likes": 47,
+      "retweets": 6,
+      "bookmarks": 39,
+      "views": 11846,
+      "wordCount": 705,
+      "paragraphCount": 13,
+      "url": "https://x.com/poteto/status/2014257661035094246",
+      "articleUrl": "https://x.com/i/article/2014236287847575552",
+      "file": "data/articles/2014257661035094246.json",
+      "tldr": "逆转先写后改的痛苦金字塔，写代码前先注入高信噪比上下文防止模型污染窗口。",
+      "overview": "作者针对大型代码库中常见的 vibecoding 挫败感，提出并命名了一种名为 deepcoding 的逆向工作流。传统方式只给出模糊终态并在代码生成后反复纠偏，往往越改越痛苦。deepcoding 则要求在动手写代码前先把高信噪比的上下文、规范与相关路径一次性导入窗口。文中还介绍了她为此开发的 Claude Code 插件如何用子代理隔离搜索噪音并交互式生成高密度规格说明。",
+      "keyPoints": [
+        "将 vibecoding 归类为只描述粗略终态、事后再补齐中间实现细节的提示方式，它适合快速原型与灵感探索，但在充满历史包袱的大型仓库中会演变为越修越烦的痛苦金字塔。",
+        "deepcoding 通过逆转流程在编码前前置上下文与规范，其原理在于大模型严格依赖窗口内已有 token 生成后续内容，提前锁定高信号资料能减少代理盲目 grep，避免它把 React 中滥用 useEffect 等坏模式拉进当前上下文进而复制出低质量代码。",
+        "为降低手工编写高密提示的门槛，作者制作了 Claude Code 插件，通过自定义子代理在隔离上下文中检索内部文档、帖子与代码变更，并结合 AskUserQuestion 与 TodoWrite 交互式补全高质量规格说明。",
+        "擅长把控代码品味的资深工程师在采用先置上下文方式时效果尤为突出，能否精准管理上下文窗口并决定投入多少信噪比内容将长期是一项核心工程技能。"
+      ],
+      "topics": [
+        "deepcoding",
+        "上下文管理",
+        "子 Agent 隔离",
+        "Claude Code 插件"
+      ],
+      "evidenceScope": "基于 X 原创长文全文"
+    }
+  ]
+}

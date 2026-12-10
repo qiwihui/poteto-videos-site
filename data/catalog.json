@@ -7,13 +7,13 @@
     "subjectUrl": "https://x.com/poteto",
     "speakingIndexUrl": "https://www.no.lol/speaking/",
     "generatedAt": "2026-12-08T11:02:33.000Z",
-    "totalVideos": 54
+    "totalVideos": 55
   },
   "sections": [
     {
       "id": "sec-1-ai-2026",
       "title": "2026 Grok Bot 与 AI Agent 工程演讲、播客及深度访谈",
-      "count": 10
+      "count": 11
     },
     {
       "id": "sec-2-galaxy-x",
@@ -2990,6 +2990,62 @@
         "file": null
       },
       "hasTranscript": false
+    },
+    {
+      "id": "55",
+      "num": 55,
+      "sectionId": "sec-1-ai-2026",
+      "title": "Perfology 深度专访｜How a SpaceX AI Engineer Builds a Team of AI Agents（2026-11，55 分钟）",
+      "originalTitle": "How a SpaceX AI Engineer Builds a Team of AI Agents",
+      "channelName": "Perfology",
+      "date": "2026-11",
+      "duration": "55 分钟",
+      "durationSeconds": 3300,
+      "platform": "youtube",
+      "primaryUrl": "https://www.youtube.com/watch?v=7jeWwLvx0F0",
+      "youtubeId": "7jeWwLvx0F0",
+      "officialPageUrl": null,
+      "slidesUrl": null,
+      "nololUrl": null,
+      "extraUrls": [],
+      "mirrorOf": null,
+      "mirrors": [],
+      "tags": [
+        "AI Agent",
+        "YouTube"
+      ],
+      "isFeatured": true,
+      "summary": {
+        "tldr": "构建验证闭环与强 CI 架构约束，实现月合入上千 PR 且可控迭代。",
+        "overview": "Lauren Tan 回顾了加入 Cursor 五个月来如何建立对 Agent 的信任并提高代码合并吞吐量。她指出仅靠规则和评审提示无法阻止代码库退化，必须先建立基于真实运行环境的验证工具，再通过严格的框架约束和 CI 检查把人为规范转为硬性拦截。",
+        "keyPoints": [
+          "Lauren 加入 Cursor 五个月后从严密盯防少数本地 Agent 发展到让 Agent 自动合并 PR，上个月合并约 1000 个 PR，当月截至 12 日已合并近 800 个 PR，有时清晨醒来直接在主分支审阅已落地的 20 个 PR。",
+          "入职首周面对 Cursor Agents Window 即将发布的性能难题，她构建了基于 CDP 的 control-glass 技能采集性能追踪与堆快照，并建立 feature-map 记录界面入口、快捷键与 DOM 选择器，让 Agent 能把 Slack 上仅附带问号截图的模糊反馈定位到具体功能。",
+          "pstack 中的 eval 剧本通过隐藏评估目录名称防止子 Agent 察觉受测并在多模型间交叉评判，还可结合 /loop 持续迭代提升分数，日常维护则由运行在云端独立桌面环境中的 Benny 自动复现 Slack 缺陷报告并确认主分支修复状态。",
+          "针对原型期绿地项目容易滑向快捷拼凑架构的问题，她投入超过 600 个 PR 将 Grok Bot 重构到自研 Electron 框架 Dune，在 CI 中封禁 useEffect 与无用代码注释，检查主进程与渲染进程间的依赖导入以保住 16 毫秒帧预算，并把单个功能收拢到同一目录以适应较弱模型。",
+          "前端架构重构虽消耗大量 Token，但当日发布的 Grok 4.6 在保持与 4.5 相同单价的同时提升智能水平，严格的 CI 边界让产品经理、设计师和 GTM 成员也能在 Grok Bot 中直接提交高质量代码。"
+        ],
+        "topics": [
+          "Grok Bot",
+          "Dune",
+          "pstack",
+          "Agent 验证",
+          "CI 硬约束"
+        ],
+        "evidenceScope": "基于完整逐字稿"
+      },
+      "transcript": {
+        "status": "full",
+        "refId": "55",
+        "sourceType": "youtube_caption",
+        "sourceLabel": "YouTube 官方页面字幕",
+        "sourceUrl": "https://www.youtube.com/watch?v=7jeWwLvx0F0",
+        "language": "en",
+        "wordCount": 10280,
+        "segmentCount": 74,
+        "file": "data/transcripts/55.json"
+      },
+      "hasTranscript": true
     }
   ]
 }

@@ -1,0 +1,493 @@
+{
+  "trustPyramid": {
+    "title": "信任 Agent 的反金字塔",
+    "subtitle": "Agent 天然倾向抄写代码库里已经存在的模式并走最短路径，文档规则很容易被遗忘或挤压上下文。把纠偏精力自上而下投进确定性代码结构与静态检查，才能在不靠人工逐行审查的前提下放开并行规模。",
+    "layers": [
+      {
+        "level": "L1 最优先投资",
+        "name": "代码库与 API 架构",
+        "share": "最大比重",
+        "mechanism": "用目录边界、强类型和单一合法路径重构代码库，使最省事的写法就是正确写法，从结构上消除一类错误。",
+        "examples": [
+          "Dune 按功能单目录聚合",
+          "Electron 主进程与渲染进程分目录隔离",
+          "产品代码全面禁用 useEffect"
+        ]
+      },
+      {
+        "level": "L2 确定性防线",
+        "name": "静态分析、Lint 与形式化检查",
+        "share": "高比重",
+        "mechanism": "把重复出现的缺陷写进编译器检查、依赖图规则、Lint 报错指引和 TLA+ 模型检查，让 CI 红灯直接告诉 Agent 正确修法。",
+        "examples": [
+          "禁止跨层导入的依赖图门禁",
+          "除极少数外部说明外禁止代码注释",
+          "虚拟化与通知状态机的 TLA+ / Lean 校验"
+        ]
+      },
+      {
+        "level": "L3 判断力补充",
+        "name": "规则、Skills 与运行时验证",
+        "share": "适度精简",
+        "mechanism": "只把机器无法硬性判定、确实需要推理与权衡的部分留在规则、Skills 与应用控制 CLI 中，并用消融测试裁掉无效文本。",
+        "examples": [
+          "/create-verification-skill 驱动真实界面取证",
+          "通过 disable-model-invocation 按需加载技能",
+          "用 /no-prose 消融裁剪无贡献文档"
+        ]
+      },
+      {
+        "level": "L4 人工审查",
+        "name": "人工代码评审与抽样复核",
+        "share": "最小比重",
+        "mechanism": "当团队日均产出数百个 PR 时逐行人肉审查不可持续，人工精力集中到主干提交抽检、决策日志复核与产品体验判断。",
+        "examples": [
+          "早晨复核昨晚自动合入主干的提交",
+          "只审录像、截图与状态机跃迁图",
+          "通过内部试用决定功能去留"
+        ]
+      }
+    ]
+  },
+  "trustLadder": [
+    {
+      "level": "Lv.1",
+      "title": "单兵盯防微操",
+      "agents": "1 到 5 个本地会话",
+      "bottleneck": "人类亲自充当 Agent 与浏览器、终端之间的传话筒，每改几行就要手动跑一遍并贴回报错截图。",
+      "unlock": "制作应用控制 CLI 与 /create-verification-skill，让 Agent 自己启动程序、点击交互并采集真实轨迹。"
+    },
+    {
+      "level": "Lv.2",
+      "title": "本地隔离自证",
+      "agents": "5 到 10 个本地 Worktree",
+      "bottleneck": "多个本地 Worktree 争抢磁盘空间、开发端口与浏览器用户目录，机器算力成为并行的硬天花板。",
+      "unlock": "迁往每个实例自带独立虚拟机、浏览器与代码快照的云端 Agent，彻底解除本机资源耦合。"
+    },
+    {
+      "level": "Lv.3",
+      "title": "云端并发提速",
+      "agents": "10 到 50 个云端隔离实例",
+      "bottleneck": "写代码很快但架构缺少硬防线，Agent 反复复制代码库里的临时补丁，导致大量返工与合并审查积压。",
+      "unlock": "按照信任反金字塔重构架构、封装强约束框架并把反复纠正的问题全部固化为 CI 与 Lint 规则。"
+    },
+    {
+      "level": "Lv.4",
+      "title": "夜间队列托管",
+      "agents": "50 到 100+ 个项目子 Agent",
+      "bottleneck": "虽然单任务可通宵跑通，仍需人类在 Slack、X 或监控面板之间来回搬运上下文并手动拉起会话。",
+      "unlock": "引入外环 Bot、Webhook 与事件自动化，让报错反馈自动分诊、复现、修补并把证据贴回协作群。"
+    },
+    {
+      "level": "Lv.5",
+      "title": "外环自治与主干抽检",
+      "agents": "数百个并发子 Agent",
+      "bottleneck": "执行产能充裕之后，真正的瓶颈变成团队产品路线对齐、目标函数定义以及对用户体验的取舍品味。",
+      "unlock": "人类专职充当代码库园丁与米其林主厨，按日巡检防线、审核可逆边界并决定什么该做与什么该砍。"
+    }
+  ],
+  "groveManagement": {
+    "title": "《格鲁夫给经理人的第一课》与 Agent 管理",
+    "intro": "格鲁夫在《高产出管理》中用三分钟水煮蛋早餐工厂拆解限制步骤、在制品控制与管理杠杆率。作者把这套制造与管理框架直接映射到把 Agent 当作能力极强却带失忆症的新同事来带队，从单点盯人转向搭建一套自我检验、自带防线的运行系统。",
+    "pillars": [
+      {
+        "title": "限制步骤决定全线节奏",
+        "groveConcept": "早餐工厂里水煮蛋要三分钟，烤吐司和煮咖啡再快也无法让整份早餐提前上桌。",
+        "agentMapping": "软件交付的限制步骤是人工复现与验收，给 Agent 接上控制 CLI 与调试协议就是先缩短最慢的那根柱子。"
+      },
+      {
+        "title": "在最低价值阶段拦截缺陷",
+        "groveConcept": "坏掉的鸡蛋必须在进锅前挑出扔掉，绝不能等整盘做好端到顾客面前再重做。",
+        "agentMapping": "40 万行的大迁移 PR 导致每次排查代价极高，拆成每日单组件并先过类型与视觉对比才能低成本止损。"
+      },
+      {
+        "title": "黑盒建模与在制品隔离",
+        "groveConcept": "把工序看成输入经过转换变成输出的黑盒，控制同时在制的盘数以免相互阻塞。",
+        "agentMapping": "共用构建和端口的本地会话会彼此踩踏，每个任务独占 Worktree 或云端虚拟机才能安全提高并发度。"
+      },
+      {
+        "title": "每个环节有权拉停产线",
+        "groveConcept": "生产线任何工位发现原料不达标时立即停线，防止不良品流入后续高成本工序。",
+        "agentMapping": "分诊 Agent 判为正常行为、复现 Agent 无法重现或修复 Agent 评估风险过高时直接终止，避免后续浪费。"
+      },
+      {
+        "title": "高杠杆率工具化投入",
+        "groveConcept": "经理人的产出等于下属产出之和，培训和制度建设对全队产出有长期乘数效应。",
+        "agentMapping": "人类亲自做通第一例后让 Agent 写出 Codemod、校验脚本和可复用技能，一次编写让后续百千次运行免费继承。"
+      },
+      {
+        "title": "用实证指标替代口头汇报",
+        "groveConcept": "好指标必须指向真实产出、成对出现以防单一指标被钻空子，不听感觉看数字。",
+        "agentMapping": "拒绝“我已修复”的空洞总结，要求同时提交失败与通过的测试、前后对比录像及 decisions.tsv 决策轨迹。"
+      },
+      {
+        "title": "按任务成熟度动态放权",
+        "groveConcept": "格鲁夫提出任务相关成熟度（TRM）模型，同一个下属面对陌生任务和熟手任务需要截然不同的管理尺度。",
+        "agentMapping": "不能因为模型聪明就在缺少防线的生疏模块直接放任自动合入，必须随验证手段与约束完备度阶梯放权。"
+      }
+    ],
+    "trmModes": [
+      {
+        "id": "low",
+        "label": "低成熟度（新领域或探索期）",
+        "style": "高频对齐加结构化指令",
+        "cadence": "每跨一步前先确认理解与边界，不放任多步骤连续改代码",
+        "skills": [
+          "/in-your-own-words",
+          "/how",
+          "/why",
+          "/architect"
+        ],
+        "checklist": [
+          "先让 Agent 复述需求与背景，确认未跑偏再动手",
+          "只读走读代码链路与历史动机，严禁边猜边改",
+          "遇到无先例方案先做两到三个抛弃式原型并排对比"
+        ]
+      },
+      {
+        "id": "medium-low",
+        "label": "中低成熟度（验证基建起步）",
+        "style": "明确目标加固定节点核验",
+        "cadence": "按小单元切分改动，每完成一个单元立即在真实界面或命令行取证",
+        "skills": [
+          "/poteto-mode",
+          "/tdd",
+          "/create-verification-skill",
+          "/blast-radius"
+        ],
+        "checklist": [
+          "先补齐本地复现脚本或控制 CLI 再推进功能开发",
+          "能低成本单测复现的故障坚持先写失败测试后修复",
+          "对存疑的小改动运行 /blast-radius 实测影响面"
+        ]
+      },
+      {
+        "id": "medium-high",
+        "label": "中高成熟度（硬约束已就位）",
+        "style": "契约放权加阶段抽检",
+        "cadence": "写死可证伪的完成定义后交由后台长跑，人工只看决策表与阶段产物",
+        "skills": [
+          "/figure-it-out",
+          "/show-me-your-work",
+          "/swarm",
+          "/interrogate"
+        ],
+        "checklist": [
+          "睡前或离席前明确写出通过/失败的机器可检判据",
+          "启用 decisions.tsv 与异构模型交叉复核关键取舍",
+          "核心状态机或并发逻辑用形式化工具补齐边界证明"
+        ]
+      },
+      {
+        "id": "high",
+        "label": "高成熟度（自治流水线运行）",
+        "style": "指标监控加园丁巡检",
+        "cadence": "事件或发布自动触发修补与验证，人类按天抽检主干提交并加固代码库防线",
+        "skills": [
+          "/correct",
+          "/no-prose",
+          "/maintain-verification-skill",
+          "/ketchup"
+        ],
+        "checklist": [
+          "每天定时运行 /maintain-verification-skill 保持特性地图与代码同步",
+          "每周用 /correct 巡检新合入代码，把重复人工意见升格为 Lint 规则",
+          "仅在双门可逆路径启用自动合入，数据与鉴权等单向操作仍保留人工闸门"
+        ]
+      }
+    ],
+    "checklist": [
+      "先亲手完整做一遍任务，摸清好结果长什么样再教给 Agent。",
+      "把人类依赖的调试协议、性能面板和日志原封不动接进 Agent 工具链。",
+      "让流水线的每一关都必须自证过关，不达标时有权当场停线。",
+      "坚持阅读执行轨迹，把重复出现的错误模式改写成脚本、Lint 或技能。",
+      "只在人工陪跑多次稳定验证后，才把循环交出去做无人值守自主运行。"
+    ]
+  },
+  "glossary": [
+    {
+      "term": "coyote time",
+      "termZh": "土狼时间（离地宽容帧）",
+      "domain": "游戏手感",
+      "definition": "源自平台跳跃游戏的设计手法，角色刚走下平台边缘后的几十到一百多毫秒内仍允许起跳。用来容忍人类在临界时刻略微偏晚的按键输入，让操作显得跟手而不是被判定坑掉。",
+      "promptUsage": "Add an 80ms coyote time window after the player steps off a ledge so late jump inputs still trigger."
+    },
+    {
+      "term": "hitstop",
+      "termZh": "顿帧（命中定格）",
+      "domain": "游戏手感",
+      "definition": "在动作或格斗游戏攻击命中的瞬间，让攻击方与受击方动画同时极短暂暂停数帧。通过短促的节奏断层放大打击力量感，并给玩家留出视觉确认命中的时间。",
+      "promptUsage": "Trigger a 4-frame hitstop on melee impact by freezing both character simulation timelines while keeping camera shake active."
+    },
+    {
+      "term": "impact frame",
+      "termZh": "冲击帧（高对比闪帧）",
+      "domain": "游戏手感",
+      "definition": "常见于动画与动作游戏的极端视觉技巧，在重击命中的一两帧内将画面切为黑白反色或强轮廓剪影。配合顿帧使用能瞬间抓住注意力，强调爆发瞬间的视觉冲击。",
+      "promptUsage": "Insert a 2-frame high-contrast monochrome impact frame on critical hits before returning to normal rendering."
+    },
+    {
+      "term": "perceived latency",
+      "termZh": "感知延迟",
+      "domain": "前端交互",
+      "definition": "用户主观感受到的系统等待时长，往往并不等于后端真实的请求耗时。通过即时反馈、骨架占位、过渡动效与预加载把等待拆解或提前掩盖，能让界面体验明显更顺滑。",
+      "promptUsage": "Reduce perceived latency on route transitions by prefetching data on hover and rendering a stable skeleton immediately."
+    },
+    {
+      "term": "optimistic UI",
+      "termZh": "乐观更新界面",
+      "domain": "前端交互",
+      "definition": "在网络请求尚未返回成功之前，前端先假定操作会顺利通过并立即更新本地界面状态。若后端最终返回失败或冲突，再配合清晰提示把界面回滚到一致状态。",
+      "promptUsage": "Implement optimistic UI for toggling favorites with an immediate state update and automatic rollback plus error toast on failure."
+    },
+    {
+      "term": "graceful degradation",
+      "termZh": "优雅降级",
+      "domain": "前端交互",
+      "definition": "当部分依赖服务不可用、硬件能力受限或局部模块出错时，系统仍能保住核心路径可继续使用。而不是让一条次要功能报错拖垮整个页面或应用。",
+      "promptUsage": "Ensure graceful degradation when the recommendation service times out so the core checkout flow remains usable."
+    },
+    {
+      "term": "progressive disclosure",
+      "termZh": "渐进式披露",
+      "domain": "前端交互",
+      "definition": "初始界面只呈现当前任务最核心的信息与高频操作，把低频设置和复杂细节折叠到次级入口中。同时降低了普通用户的认知负荷和工具接口的上下文占用。",
+      "promptUsage": "Use progressive disclosure in the settings panel and CLI subcommands so advanced flags stay hidden until expanded or queried."
+    },
+    {
+      "term": "information scent",
+      "termZh": "信息嗅觉",
+      "domain": "前端交互",
+      "definition": "界面上的文案标签、图标和排版线索在用户点击前就能准确传达前方会通往什么内容。强信息嗅觉让用户以及操作界面的 Agent 不必盲点试错就能一次找对入口。",
+      "promptUsage": "Improve information scent across the sidebar navigation so labels and descriptions let users predict each destination before clicking."
+    },
+    {
+      "term": "liveness",
+      "termZh": "活性（好事终将发生）",
+      "domain": "分布式与形式化验证",
+      "definition": "形式化验证与并发系统中的重要属性，指在满足公平调度前提下系统预期的好结果最终一定会出现，不会永远卡死或无限空转。区别于只保证坏事不发生的安全性属性。",
+      "promptUsage": "Model the retry queue in TLA+ and check a liveness property proving every queued job eventually completes or enters dead-letter."
+    },
+    {
+      "term": "deadlock freedom",
+      "termZh": "无死锁性",
+      "domain": "分布式与形式化验证",
+      "definition": "并发或分布式系统中所有参与方都不会陷入互相等待对方释放资源而全部无法前进的永久僵局。模型检查器可以通过穷举状态转移图来验证或找出最短死锁路径。",
+      "promptUsage": "Verify deadlock freedom across the worker pool and lease renewal state machine under arbitrary message reordering."
+    },
+    {
+      "term": "linearizability",
+      "termZh": "线性一致性",
+      "domain": "分布式与形式化验证",
+      "definition": "并发数据结构与存储系统最强的一类单对象一致性模型，要求所有并发读写操作看上去都在各自调用与返回之间的某个瞬时点原子生效。一旦某次读取看见新值，后续所有读取都不能退回旧值。",
+      "promptUsage": "Write a property test and TLA+ spec asserting linearizability for concurrent compare-and-swap updates on the session store."
+    },
+    {
+      "term": "vacuously true",
+      "termZh": "空真（前提永假导致恒成立）",
+      "domain": "分布式与形式化验证",
+      "definition": "在逻辑断言或测试中，因为前置条件从未被触发而使蕴含式或校验直接通过，给人一种一切正常的错觉。编写形式化属性或验证脚本时，必须先在故意破坏的代码上确认它确实能报错。",
+      "promptUsage": "Prove the invariant is not vacuously true by mutating the code to violate the precondition and confirming the check fails."
+    }
+  ],
+  "factsLedger": [
+    {
+      "value": "11,000",
+      "label": "团队单月生产 PR 数",
+      "context": "Lauren Tan 在访谈开篇提及团队上月向生产环境合入 11,000 个 PR。",
+      "scope": "公开访谈自述",
+      "videoId": "01",
+      "timestamp": "0:00",
+      "sourceTitle": "Latent Space 深度访谈 · 2026-11"
+    },
+    {
+      "value": "< 20%",
+      "label": "万级 PR 中新功能占比",
+      "context": "在单月 11,000 个 PR 中新功能只占不到两成，其余超过八成用于打磨体验、修 Bug、提升稳定性与性能。",
+      "scope": "公开访谈自述",
+      "videoId": "01",
+      "timestamp": "15:41",
+      "sourceTitle": "Latent Space 深度访谈 · 2026-11"
+    },
+    {
+      "value": "100",
+      "label": "单环境技能数量实用上限",
+      "context": "超过约 100 个技能会挤占前置上下文窗口并导致描述被截断，pstack 采用 disable-model-invocation 避免默认全量注入。",
+      "scope": "播客对谈口述",
+      "videoId": "01",
+      "timestamp": "22:35",
+      "sourceTitle": "Latent Space 深度访谈 · 2026-11"
+    },
+    {
+      "value": "10 至 15 个",
+      "label": "作者日常活跃 Bot 数量",
+      "context": "经历早期泛滥期后收敛为 10 到 15 个长期保留且各司其职的专职 Bot，彼此可在 Slack 线程协作。",
+      "scope": "公开访谈自述",
+      "videoId": "01",
+      "timestamp": "32:32",
+      "sourceTitle": "Latent Space 深度访谈 · 2026-11"
+    },
+    {
+      "value": "3,000",
+      "label": "作者单月个人生产 PR 数",
+      "context": "演讲前一个月个人向生产环境合入 3,000 个 PR，背后花了约 6 个月建立验证工具与代码库约束。",
+      "scope": "公开演讲整理稿",
+      "videoId": "02",
+      "timestamp": "",
+      "sourceTitle": "AI Engineer CODE 大会演讲 · 2026-11-14"
+    },
+    {
+      "value": "227",
+      "label": "单月实际合入 PR 的贡献人数",
+      "context": "Grok Bot 团队在 10 月约有 227 人至少贡献了 1 个 PR，团队保持约每天发布一个稳定客户端版本的节奏。",
+      "scope": "公开演讲整理稿",
+      "videoId": "02",
+      "timestamp": "",
+      "sourceTitle": "AI Engineer CODE 大会演讲 · 2026-11-14"
+    },
+    {
+      "value": "0.5%",
+      "label": "高吞吐期生产 PR 回滚率",
+      "context": "随团队产出升至单月 11,000 个 PR，生产变更的回滚比例反而下降并稳定在约 0.5%（不含后续补丁修复）。",
+      "scope": "公开演讲整理稿",
+      "videoId": "02",
+      "timestamp": "",
+      "sourceTitle": "AI Engineer CODE 大会演讲 · 2026-11-14"
+    },
+    {
+      "value": "3 → 300",
+      "label": "每日待审同事 PR 量级变化",
+      "context": "2024 年入职团队一天只需看约 3 个同事 PR，2026 年已接近每天 300 个，迫使审查转向静态防线与抽样。",
+      "scope": "公开演讲整理稿",
+      "videoId": "02",
+      "timestamp": "",
+      "sourceTitle": "AI Engineer CODE 大会演讲 · 2026-11-14"
+    },
+    {
+      "value": "70%",
+      "label": "日常 Token 投入验证的比例",
+      "context": "演讲引述另一位工程师在遭遇漏测故障半年后，将约 70% 的日常 Token 预算直接投入各类验证环。",
+      "scope": "公开演讲引用",
+      "videoId": "02",
+      "timestamp": "",
+      "sourceTitle": "AI Engineer CODE 大会演讲 · 2026-11-14"
+    },
+    {
+      "value": "7% / 15%",
+      "label": "Harness 优化带来的额度提升",
+      "context": "团队对执行底座做性能与上下文优化后，用户套餐整体可用额度提升 7%，定时任务运行额度提升最高 15%。",
+      "scope": "直播答疑口述",
+      "videoId": "04",
+      "timestamp": "13:24",
+      "sourceTitle": "Grok Bot X 直播答疑 · 2026-11-13"
+    },
+    {
+      "value": "7 周",
+      "label": "Grok Bot 从首行代码到上线周期",
+      "context": "核心团队将 Grok Bot 从第一行原型代码推进到正式对外发布共用约 7 周。",
+      "scope": "公开访谈自述",
+      "videoId": "05",
+      "timestamp": "0:00",
+      "sourceTitle": "Y Combinator Lightcone 访谈 · 2026-11-14"
+    },
+    {
+      "value": "200 条",
+      "label": "单条 Slack 线程交付功能消息数",
+      "context": "Lauren 与两位同事在一条 200 条消息的公共 Slack 线程中调度 Bot 完成整个功能，全程未打开编辑器。",
+      "scope": "公开访谈自述",
+      "videoId": "05",
+      "timestamp": "25:09",
+      "sourceTitle": "Y Combinator Lightcone 访谈 · 2026-11-14"
+    },
+    {
+      "value": "4,000+",
+      "label": "作者后期单月 PR 产出规模",
+      "context": "Grok Bot 核心成员 Roman Ugarte 在 YC 访谈中提到 Lauren 月均发起和推进 PR 已超 4,000 个。",
+      "scope": "公开访谈同队口述",
+      "videoId": "05",
+      "timestamp": "52:15",
+      "sourceTitle": "Y Combinator Lightcone 访谈 · 2026-11-14"
+    },
+    {
+      "value": "16ms / 8ms",
+      "label": "Electron 渲染线程单帧耗时红线",
+      "context": "桌面端 60fps 要求单帧不超 16ms、120fps 不超 8ms，Dune 靠依赖图检查静态禁止渲染层导入主进程代码。",
+      "scope": "直播专访自述",
+      "videoId": "06",
+      "timestamp": "28:20",
+      "sourceTitle": "Matt Pocock 直播专访 · 2026-10-03"
+    },
+    {
+      "value": "8 个 × 10,000+ 行",
+      "label": "Grok Bot 重构前巨型文件规模",
+      "context": "早期快速原型期曾留下至少 8 个万行以上文件，成为后来按功能目录拆分的直接诱因。",
+      "scope": "直播专访自述",
+      "videoId": "06",
+      "timestamp": "31:25",
+      "sourceTitle": "Matt Pocock 直播专访 · 2026-10-03"
+    },
+    {
+      "value": "600+",
+      "label": "重构 Grok Bot 为 Dune 架构的 PR 数",
+      "context": "通过超过 600 个 PR 把早年无护栏原型代码库全部重写并迁入强约束的 Dune 框架。",
+      "scope": "直播专访自述",
+      "videoId": "06",
+      "timestamp": "36:30",
+      "sourceTitle": "Matt Pocock 直播专访 · 2026-10-03"
+    },
+    {
+      "value": "50 至 1,000 行",
+      "label": "原子化 PR 的常见改动规模",
+      "context": "不设硬性行数封顶，但鼓励拆成 50 到 1,000 行的独立 PR 以保留清晰 Git 历史并降低回滚风险。",
+      "scope": "直播专访自述",
+      "videoId": "06",
+      "timestamp": "39:02",
+      "sourceTitle": "Matt Pocock 直播专访 · 2026-10-03"
+    },
+    {
+      "value": "99%",
+      "label": "被认定为历史噪音的代码注释比例",
+      "context": "Agent 会把旧注释里的临时变通当成常规写法复制到全库，因此除极少数外部 quirk 说明外一律禁用注释。",
+      "scope": "直播专访自述",
+      "videoId": "06",
+      "timestamp": "41:29",
+      "sourceTitle": "Matt Pocock 直播专访 · 2026-10-03"
+    },
+    {
+      "value": "10 个",
+      "label": "自动合入流程单 PR 验证子 Agent 数",
+      "context": "高规格全自动流会为每个 PR 派出多达 10 个验证 Agent 模拟真实用户进行交互模糊测试，亦可按预算调低至 1 个。",
+      "scope": "直播专访自述",
+      "videoId": "06",
+      "timestamp": "53:00",
+      "sourceTitle": "Matt Pocock 直播专访 · 2026-10-03"
+    },
+    {
+      "value": "1 至 5 个",
+      "label": "人工盯防阶段的并行会话上限",
+      "context": "缺乏自动化验证与防线时，人肉盯防和反复纠偏通常只能勉强维持 1 到 5 个并行对话。",
+      "scope": "公开演讲自述",
+      "videoId": "08",
+      "timestamp": "5:04",
+      "sourceTitle": "X 平台个人演讲（2,500 PR）· 2026-09-21"
+    },
+    {
+      "value": "80%",
+      "label": "Dune 单目录内闭环的日常改动占比",
+      "context": "每个功能所有相关代码内聚在同一目录，Agent 约 80% 的日常改动只需在该目录内完成，无需满仓检索。",
+      "scope": "工作坊分享自述",
+      "videoId": "09",
+      "timestamp": "46:05",
+      "sourceTitle": "Maven 实战工作坊 · 2026-08-12"
+    },
+    {
+      "value": "70.8% / $2.81",
+      "label": "Grok 4.6 xhigh 基准得分与单任务成本",
+      "context": "Cursor Bench 3.2 榜单显示 Grok 4.6 xhigh 得分 70.8% 且单任务平均成本 2.81 美元，对比 Fable 5 Max 得分 70.5% 成本为 17.32 美元。",
+      "scope": "公开基准测试数据（访谈引用）",
+      "videoId": "10",
+      "timestamp": "23:53",
+      "sourceTitle": "MTS 直播专访 · 2026-08-13"
+    }
+  ]
+}
